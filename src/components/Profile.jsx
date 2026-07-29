@@ -5,6 +5,7 @@ import { formatTime, gardens } from '../data/questions';
 import { vibeAccent } from '../theme/palettes';
 import { portrait } from '../utils/portrait';
 import { getQuestionMeta } from '../data/questionMeta';
+import ScanCard from './ScanCard';
 
 export default function Profile() {
   const navigate = useNavigate();
@@ -114,6 +115,9 @@ export default function Profile() {
               </div>
             </div>
           )}
+
+          {/* The Scan — where all the answers are going */}
+          <ScanCard />
 
           {/* Your Portrait — plain sentences, no scores */}
           {answers.length > 0 && (
