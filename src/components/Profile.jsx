@@ -5,6 +5,7 @@ import { formatTime, gardens } from '../data/questions';
 import { vibeAccent } from '../theme/palettes';
 import { portrait } from '../utils/portrait';
 import { getQuestionMeta } from '../data/questionMeta';
+import ConstellationCard from './ConstellationCard';
 import ScanCard from './ScanCard';
 
 export default function Profile() {
@@ -115,6 +116,9 @@ export default function Profile() {
               </div>
             </div>
           )}
+
+          {/* Your constellations — the sky your answers draw */}
+          <ConstellationCard />
 
           {/* The Scan — where all the answers are going */}
           <ScanCard />
