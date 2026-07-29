@@ -1,19 +1,91 @@
-import React, { useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useCilantro } from '../context/CilantroContext';
+import { supabase } from '../lib/supabase';
 import QuestionCard from './QuestionCard';
+
+// The daily set rolls over on the *local* calendar day (see dateKey in
+// CilantroContext). Build the reading's date the same way — an ISO/UTC date
+// would ask for tomorrow's reading on a late-night finish.
+const pad = (n) => String(n).padStart(2, '0');
+const localDateKey = (d = new Date()) =>
+  `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
 
 export default function Daily30() {
   const navigate = useNavigate();
-  const { dailyQuestions, dailyAnswered, dailyStreak, handleDaily30Answer } = useCilantro();
+  const { dailyQuestions, dailyAnswered, dailyStreak, handleDaily30Answer, user } = useCilantro();
 
   const [questionIndex, setQuestionIndex] = useState(dailyAnswered.count);
   const [localTransitioning, setLocalTransitioning] = useState(false);
 
+  // ── Today's reading — the payoff for finishing the set ──
+  const [reading, setReading] = useState(null);
+  const [readingLoading, setReadingLoading] = useState(false);
+  const [readingError, setReadingError] = useState(null); // 'busy' | 'failed'
+  const requestedRef = useRef(null);
+
+  const isComplete = dailyAnswered.count >= 30;
+
+  useEffect(() => {
+    if (!isComplete || !supabase || !user?.id) return;
+
+    // One ask per user per day. The server is idempotent (it returns the
+    // stored reading), but revisiting the screen shouldn't ping it again.
+    const key = `${user.id}:${localDateKey()}`;
+    if (requestedRef.current === key) return;
+    requestedRef.current = key;
+
+    let cancelled = false;
+    let settled = false;
+    setReadingLoading(true);
+    setReadingError(null);
+
+    (async () => {
+      try {
+        const { data: { session } } = await supabase.auth.getSession();
+        const token = session?.access_token;
+        if (!token) throw new Error('no session');
+
+        const res = await fetch('/api/daily-reading', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${token}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({ date: localDateKey() }),
+        });
+        if (cancelled) return;
+
+        if (!res.ok) {
+          setReadingError(res.status === 429 ? 'busy' : 'failed');
+          return;
+        }
+
+        const data = await res.json();
+        if (cancelled) return;
+        // 'created' | 'cached' | 'unsaved' all carry a body worth showing.
+        // 'empty' carries none — in that case say nothing at all.
+        if (data?.body) setReading(String(data.body));
+      } catch {
+        if (!cancelled) setReadingError('failed');
+      } finally {
+        settled = true;
+        if (!cancelled) setReadingLoading(false);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+      // StrictMode tears the first effect down mid-flight; release the guard
+      // so the remount can ask again instead of stranding "reading your day…".
+      if (!settled && requestedRef.current === key) requestedRef.current = null;
+    };
+  }, [isComplete, user?.id]);
+
   // Already completed
-  if (dailyAnswered.count >= 30) {
+  if (isComplete) {
     return (
-      <div className="min-h-screen bg-canvas flex flex-col items-center justify-center px-6 retint">
+      <div className="min-h-screen bg-canvas flex flex-col items-center justify-center px-6 py-12 retint">
         <div className="max-w-sm w-full text-center">
           <div className="text-4xl mb-4">🎉</div>
           <h2 className="text-2xl font-rounded font-semibold text-deep mb-2 retint">Daily 30 Complete!</h2>
@@ -27,6 +99,29 @@ export default function Daily30() {
               </span>
             </p>
           )}
+
+          {readingLoading && (
+            <p className="mb-8 text-xs text-sub opacity-55">reading your day…</p>
+          )}
+
+          {reading && (
+            <div className="bg-card border-2 border-ink rounded-chunk shadow-chunk retint p-6 mb-8 text-left">
+              <h3 className="text-xs text-sub font-rounded font-semibold uppercase tracking-wide mb-4">
+                today's reading
+              </h3>
+              <p className="text-sm text-sub leading-relaxed whitespace-pre-line">{reading}</p>
+              <p className="mt-4 text-[11px] text-sub opacity-55">from today's answers</p>
+            </div>
+          )}
+
+          {readingError && (
+            <p className="mb-8 text-xs text-sub opacity-70">
+              {readingError === 'busy'
+                ? 'the reading is busy — check back in a bit.'
+                : "today's reading couldn't come through — it'll be here tomorrow."}
+            </p>
+          )}
+
           <button
             onClick={() => navigate('/')}
             className="py-4 px-11 bg-deep text-canvas font-rounded font-semibold rounded-[18px] shadow-ledge transition-all hover:translate-y-[2px] hover:shadow-ledge-sm active:scale-[0.98] retint"
