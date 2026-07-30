@@ -623,6 +623,31 @@ export function CilantroProvider({ children }) {
     insertAnswerRow(newAnswer, 'free');
   }, [insertAnswerRow]);
 
+  // ── Answer a question outside the free-play rotation (topic play) ──
+  // Mirrors handleAnswer minus the currentQuestion/transition machinery: the
+  // caller owns its own queue and pacing. A first answer recorded here is a
+  // first answer — no `revisited` flag — and it earns seeds like any other.
+  const answerQuestion = useCallback((question, answer) => {
+    if (!question) return;
+    earnSeeds(question.difficulty ?? 1);
+    const { resurfaced, _echo, id: questionSlug, ...questionFields } = question;
+    const newAnswer = {
+      ...questionFields,
+      id: crypto.randomUUID(),
+      ...(questionSlug ? { questionSlug } : {}),
+      answer,
+      timestamp: new Date().toISOString(),
+    };
+    setAnswers((prev) => [...prev, newAnswer]);
+    insertAnswerRow(newAnswer, 'free');
+
+    // Answering resolves any pending skip for this question.
+    if (skippedQuestions.some((s) => s.text === question.text)) {
+      setSkippedQuestions((prev) => prev.filter((s) => s.text !== question.text));
+      deleteSkip(question.text);
+    }
+  }, [earnSeeds, insertAnswerRow, skippedQuestions, deleteSkip]);
+
   // ── Garden methods ──
   // Simplification (Jul 2026): every garden is open — no unlock gate in the UI.
   // The gardenUnlocks state + unlockGarden/peekGarden + garden_states.unlocked
@@ -859,7 +884,7 @@ export function CilantroProvider({ children }) {
     currentQuestion, isTransitioning,
     handleAnswer, handleSkip,
     // Answers
-    answers, changeAnswer, reanswer,
+    answers, changeAnswer, reanswer, answerQuestion,
     skippedQuestions, answerSkipped,
     // Seeds
     seeds, seedAnimation, earnSeeds, showSeedAnimation,

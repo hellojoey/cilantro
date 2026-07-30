@@ -8,6 +8,7 @@ import Home from './components/Home';
 import Profile from './components/Profile';
 import Gardens from './components/Gardens';
 import GardenDetail from './components/GardenDetail';
+import TopicPlay from './components/TopicPlay';
 import Daily30 from './components/Daily30';
 import Insights from './components/Insights';
 import Graphs from './components/Graphs';
@@ -80,6 +81,7 @@ export default function Cilantro() {
       <Route path="/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
       <Route path="/gardens" element={<ProtectedRoute><Gardens /></ProtectedRoute>} />
       <Route path="/gardens/:gardenId" element={<ProtectedRoute><GardenDetail /></ProtectedRoute>} />
+      <Route path="/explore/:tag" element={<ProtectedRoute><TopicPlay /></ProtectedRoute>} />
       <Route path="/daily30" element={<ProtectedRoute><Daily30 /></ProtectedRoute>} />
       <Route path="/insights" element={<ProtectedRoute><Insights /></ProtectedRoute>} />
       <Route path="/graphs" element={<ProtectedRoute><Graphs /></ProtectedRoute>} />
