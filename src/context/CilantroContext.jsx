@@ -1,6 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { questions, gardens, getDailyQuestions, SEEDS } from '../data/questions';
 import { gardenCoverage } from '../utils/gardenCoverage';
+import { buildDrawPool, eligibleDraws, unseenDraws, poolEntryByText } from '../utils/drawPool';
 import { getEchoCandidate, ECHO_FREQUENCY } from '../utils/insights';
 import { supabase, isSupabaseConfigured } from '../lib/supabase';
 import { migrateLocalData } from '../lib/migrateLocal';
@@ -101,6 +102,23 @@ const friendlyAuthError = (error) => {
   return error?.message || 'Something went wrong. Please try again.';
 };
 
+// ── The free-play draw pool ──
+// The 2,000-question bank PLUS every garden's branch questions (roots excluded —
+// the root is earned inside its garden, never dealt at random). Built once at
+// module load: neither the bank nor the gardens change at runtime.
+//
+// A garden question dealt here plays and records exactly like a bank question —
+// same card, `source: 'free'`, no gardenId — carrying its slug so garden
+// coverage still sees it (utils/gardenCoverage.js matches on slug first).
+const FREE_PLAY_POOL = buildDrawPool(questions, gardens);
+
+// item slug → the garden that authored it. Lets a free-play answer credit the
+// garden's stored progress (and, for a rootless garden, its completion bonus)
+// without the answer row itself pretending to be garden play.
+const GARDEN_BY_ITEM_SLUG = new Map(
+  gardens.flatMap((g) => g.items.map((item) => [item.id, g]))
+);
+
 export function CilantroProvider({ children }) {
   // ── Theme state (device pref, stays in localStorage) ──
   const [darkMode, setDarkMode] = useState(() => loadFromStorage('darkMode', false));
@@ -138,7 +156,9 @@ export function CilantroProvider({ children }) {
   const [dailyAnswered, setDailyAnswered] = useState({ count: 0, date: null });
 
   // ── Transient state (not persisted) ──
-  const [usedQuestions, setUsedQuestions] = useState([]);
+  // Ids already dealt this session (pool entry ids, not array indices — the pool
+  // mixes two sources, so positional bookkeeping would be meaningless).
+  const [dealtIds, setDealtIds] = useState([]);
   const [currentQuestion, setCurrentQuestion] = useState(null);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [seedAnimation, setSeedAnimation] = useState(null);
@@ -475,7 +495,7 @@ export function CilantroProvider({ children }) {
       (s) => s.skippedAt && now - new Date(s.skippedAt).getTime() > RESURFACE_AFTER_MS
     );
     for (const skip of ripe) { // oldest first (load order is created_at asc)
-      const q = questions.find((x) => x.text === skip.text);
+      const q = poolEntryByText(FREE_PLAY_POOL, skip.text);
       if (q) return q;
     }
     return null;
@@ -490,6 +510,8 @@ export function CilantroProvider({ children }) {
 
     freePlayCount.current += 1;
     if (freePlayCount.current % ECHO_FREQUENCY === 0) {
+      // Echo stays bank-only: it deliberately re-asks something already
+      // answered, and a garden item has a garden flow for that.
       const echo = getEchoCandidate(answers, questions);
       if (echo) {
         return {
@@ -499,18 +521,67 @@ export function CilantroProvider({ children }) {
       }
     }
 
-    let available = questions.filter((_, i) => !usedQuestions.includes(i));
+    const skippedTexts = skippedQuestions.map((s) => s.text);
+    let available = eligibleDraws(FREE_PLAY_POOL, { answers, skippedTexts, usedIds: dealtIds });
     if (available.length === 0) {
-      // Pool exhausted: give ripe skips one more look before recycling everything.
+      // Session run dry: give ripe skips one more look, then clear the dealt set
+      // and start the rotation over. Only when literally everything is answered
+      // or skipped does the whole pool come back.
       if (resurfaceable) return { ...resurfaceable, resurfaced: true };
-      setUsedQuestions([]);
-      available = [...questions];
+      setDealtIds([]);
+      available = unseenDraws(FREE_PLAY_POOL, { answers, skippedTexts });
+      if (available.length === 0) available = FREE_PLAY_POOL;
     }
-    const randomIndex = Math.floor(Math.random() * available.length);
-    const questionIndex = questions.indexOf(available[randomIndex]);
-    setUsedQuestions((prev) => [...prev, questionIndex]);
-    return available[randomIndex];
-  }, [usedQuestions, answers, getResurfaceCandidate]);
+    const pick = available[Math.floor(Math.random() * available.length)];
+    setDealtIds((prev) => (pick.id ? [...prev, pick.id] : prev));
+    return pick;
+  }, [dealtIds, answers, skippedQuestions, getResurfaceCandidate]);
+
+  // Shared completion accounting for a freshly-recorded garden item answer.
+  // Progress + completion derive from coverage (not an index), so it is correct
+  // no matter which branch/order the item was answered in — or whether it was
+  // answered inside the garden at all. The completion seed bonus fires exactly
+  // once, when the LAST remaining item of a ROOTLESS garden becomes answered;
+  // rooted gardens pay out on the root answer instead (see
+  // handleGardenRootAnswer). "Was complete before" is derived from coverage
+  // prior to the new answer so a bonus is never double-awarded.
+  //
+  // Defined above the free-play handlers on purpose: they call it too, so a
+  // garden question finished out in the rotation still credits its garden.
+  const finishGardenItem = useCallback((garden, newAnswer) => {
+    const before = gardenCoverage(garden, answers);
+    const after = gardenCoverage(garden, [...answers, newAnswer]);
+
+    setGardenCompletions((prev) => ({ ...prev, [garden.id]: after.answered }));
+
+    const rootless = !garden.root;
+    const wasComplete = before.total > 0 && before.answered === before.total;
+    const nowComplete = after.total > 0 && after.answered === after.total;
+
+    upsertGardenState(garden.id, {
+      unlocked: true,
+      progress: after.answered,
+      completed_at: rootless && nowComplete ? new Date().toISOString() : null,
+    });
+
+    if (rootless && nowComplete && !wasComplete) {
+      const totalDifficulty = garden.items.reduce((sum, item) => sum + item.difficulty, 0);
+      const bonus = totalDifficulty * SEEDS.GARDEN_COMPLETION_MULTIPLIER;
+      setSeeds((prev) => prev + bonus);
+      showSeedAnimation(`+${bonus} bonus!`);
+      return true;
+    }
+    return false;
+  }, [answers, showSeedAnimation, upsertGardenState]);
+
+  // A free answer whose slug belongs to a garden item is still that item being
+  // met. The answer ROW stays a plain free answer (no gardenId — coverage does
+  // not need one); this only keeps the garden's stored progress and its
+  // completion bonus honest. No-op for the ~2,000 bank questions.
+  const creditGardenItem = useCallback((questionSlug, newAnswer) => {
+    const garden = questionSlug ? GARDEN_BY_ITEM_SLUG.get(questionSlug) : null;
+    if (garden) finishGardenItem(garden, newAnswer);
+  }, [finishGardenItem]);
 
   // ── Answer a free-play question ──
   const handleAnswer = useCallback((answer) => {
@@ -531,6 +602,7 @@ export function CilantroProvider({ children }) {
     };
     setAnswers((prev) => [...prev, newAnswer]);
     insertAnswerRow(newAnswer, 'free');
+    creditGardenItem(questionSlug, newAnswer);
 
     // Answering resolves any pending skip for this question.
     if (skippedQuestions.some((s) => s.text === currentQuestion.text)) {
@@ -542,7 +614,7 @@ export function CilantroProvider({ children }) {
       setCurrentQuestion(getNewQuestion());
       setIsTransitioning(false);
     }, 400);
-  }, [currentQuestion, earnSeeds, getNewQuestion, insertAnswerRow, skippedQuestions, deleteSkip]);
+  }, [currentQuestion, earnSeeds, getNewQuestion, insertAnswerRow, skippedQuestions, deleteSkip, creditGardenItem]);
 
   // ── Skip a free-play question ("not right now" — re-queues for later) ──
   const handleSkip = useCallback(() => {
@@ -565,7 +637,9 @@ export function CilantroProvider({ children }) {
   const answerSkipped = useCallback((text, answer) => {
     const skip = skippedQuestions.find((s) => s.text === text);
     if (!skip) return;
-    const q = questions.find((x) => x.text === text);
+    // Pool lookup, not bank lookup: a skipped garden question must keep its slug
+    // so answering it here still covers the garden item.
+    const q = poolEntryByText(FREE_PLAY_POOL, text);
     earnSeeds(q?.difficulty ?? 1);
 
     const newAnswer = {
@@ -579,10 +653,11 @@ export function CilantroProvider({ children }) {
     };
     setAnswers((prev) => [...prev, newAnswer]);
     insertAnswerRow(newAnswer, 'free');
+    creditGardenItem(q?.id, newAnswer);
 
     setSkippedQuestions((prev) => prev.filter((s) => s.text !== text));
     deleteSkip(text);
-  }, [skippedQuestions, earnSeeds, insertAnswerRow, deleteSkip]);
+  }, [skippedQuestions, earnSeeds, insertAnswerRow, deleteSkip, creditGardenItem]);
 
   // ── Change an answer (free) ──
   // Simplification (Jul 2026): flipping an answer no longer costs seeds.
@@ -640,13 +715,14 @@ export function CilantroProvider({ children }) {
     };
     setAnswers((prev) => [...prev, newAnswer]);
     insertAnswerRow(newAnswer, 'free');
+    creditGardenItem(questionSlug, newAnswer);
 
     // Answering resolves any pending skip for this question.
     if (skippedQuestions.some((s) => s.text === question.text)) {
       setSkippedQuestions((prev) => prev.filter((s) => s.text !== question.text));
       deleteSkip(question.text);
     }
-  }, [earnSeeds, insertAnswerRow, skippedQuestions, deleteSkip]);
+  }, [earnSeeds, insertAnswerRow, skippedQuestions, deleteSkip, creditGardenItem]);
 
   // ── Garden methods ──
   // Simplification (Jul 2026): every garden is open — no unlock gate in the UI.
@@ -698,39 +774,6 @@ export function CilantroProvider({ children }) {
     (gardenId) => gardenCoverageMap[gardenId] || null,
     [gardenCoverageMap]
   );
-
-  // Shared completion accounting for a freshly-recorded garden item answer.
-  // Progress + completion derive from coverage (not an index), so it is correct
-  // no matter which branch/order the item was answered in. The completion seed
-  // bonus fires exactly once, when the LAST remaining item of a ROOTLESS garden
-  // becomes answered; rooted gardens pay out on the root answer instead (see
-  // handleGardenRootAnswer). "Was complete before" is derived from coverage
-  // prior to the new answer so a bonus is never double-awarded.
-  const finishGardenItem = useCallback((garden, newAnswer) => {
-    const before = gardenCoverage(garden, answers);
-    const after = gardenCoverage(garden, [...answers, newAnswer]);
-
-    setGardenCompletions((prev) => ({ ...prev, [garden.id]: after.answered }));
-
-    const rootless = !garden.root;
-    const wasComplete = before.total > 0 && before.answered === before.total;
-    const nowComplete = after.total > 0 && after.answered === after.total;
-
-    upsertGardenState(garden.id, {
-      unlocked: true,
-      progress: after.answered,
-      completed_at: rootless && nowComplete ? new Date().toISOString() : null,
-    });
-
-    if (rootless && nowComplete && !wasComplete) {
-      const totalDifficulty = garden.items.reduce((sum, item) => sum + item.difficulty, 0);
-      const bonus = totalDifficulty * SEEDS.GARDEN_COMPLETION_MULTIPLIER;
-      setSeeds((prev) => prev + bonus);
-      showSeedAnimation(`+${bonus} bonus!`);
-      return true;
-    }
-    return false;
-  }, [answers, showSeedAnimation, upsertGardenState]);
 
   // ── Garden answer (for question items) ──
   const handleGardenAnswer = useCallback((garden, item, answer) => {

@@ -1,16 +1,21 @@
 {
   "id": "goat",
   "name": "The GOAT",
-  "description": "LeBron or Jordan is the surface. What does 'best' even mean?",
+  "description": "You've argued this for years. What's your actual position?",
   "icon": "🐐",
   "color": "#D97706",
   "seedCost": 150,
   "tier": 1,
-  "root": null,
+  "root": {
+    "id": "goat-root",
+    "text": "Is there really a greatest of all time?",
+    "vibe": "decision",
+    "difficulty": 3
+  },
   "branches": [
     {
-      "key": "opening",
-      "name": "the questions",
+      "key": "rings",
+      "name": "rings",
       "items": [
         {
           "id": "goat-seed-01",
@@ -27,19 +32,67 @@
           "difficulty": 3
         },
         {
-          "id": "goat-seed-03",
-          "contentType": "question",
-          "text": "Does dominating a weaker era count for less?",
-          "vibe": "knowledge",
-          "difficulty": 3
-        },
-        {
           "id": "goat-seed-04",
           "contentType": "question",
           "text": "Would six-for-six in the Finals settle it for you?",
           "vibe": "decision",
           "difficulty": 3
         },
+        {
+          "id": "goat-rings-1",
+          "contentType": "question",
+          "text": "Do you dock a player's legacy if their title came with a superteam around them?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-rings-2",
+          "contentType": "question",
+          "text": "Is a Finals loss on the resume worse than never getting there at all?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-rings-3",
+          "contentType": "question",
+          "text": "Have you changed your GOAT pick because of a single championship run?",
+          "vibe": "memory",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-rings-4",
+          "contentType": "question",
+          "text": "Would one historic collapse erase an otherwise perfect resume for you?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "goat-rings-5",
+          "contentType": "question",
+          "text": "Do you remember a legend's losses as vividly as their championships?",
+          "vibe": "memory",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-rings-6",
+          "contentType": "question",
+          "text": "Does winning it without a true second star impress you more than winning with one?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-rings-7",
+          "contentType": "question",
+          "text": "Would a player with zero championships still make your personal GOAT list?",
+          "vibe": "decision",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "numbers",
+      "name": "numbers",
+      "items": [
         {
           "id": "goat-seed-05",
           "contentType": "question",
@@ -55,6 +108,144 @@
           "difficulty": 3
         },
         {
+          "id": "goat-numbers-1",
+          "contentType": "question",
+          "text": "Do you believe there's a record that will never be broken?",
+          "vibe": "knowledge",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-numbers-2",
+          "contentType": "question",
+          "text": "Would you adjust a legend's stats to account for a slower, easier era?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-numbers-3",
+          "contentType": "question",
+          "text": "Does a gaudy stat line in garbage time cheapen it for you?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-numbers-4",
+          "contentType": "question",
+          "text": "Do advanced analytics change your GOAT case more than the classic box score?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-numbers-5",
+          "contentType": "question",
+          "text": "Have you ever looked up a stat mid-argument to prove your GOAT case?",
+          "vibe": "humor",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-numbers-6",
+          "contentType": "question",
+          "text": "Do you discount stats piled up on a bad team with nothing on the line?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-numbers-7",
+          "contentType": "question",
+          "text": "Is a career built on showing up for every single game underrated in the numbers?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-numbers-8",
+          "contentType": "question",
+          "text": "Would you trust an advanced stat that contradicted what your eyes saw?",
+          "vibe": "truth",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "eras",
+      "name": "eras",
+      "items": [
+        {
+          "id": "goat-seed-03",
+          "contentType": "question",
+          "text": "Does dominating a weaker era count for less?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "goat-seed-10",
+          "contentType": "question",
+          "text": "Will someone alive today make this whole debate obsolete?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "goat-eras-1",
+          "contentType": "question",
+          "text": "Would your childhood favorite still dominate if they played today?",
+          "vibe": "nostalgia",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-eras-2",
+          "contentType": "question",
+          "text": "Do today's athletes benefit from training and medicine old legends never had?",
+          "vibe": "knowledge",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-eras-3",
+          "contentType": "question",
+          "text": "Should a rule change that favors today's style count against the old guard?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-eras-4",
+          "contentType": "question",
+          "text": "Is the league deeper and more competitive today than it was decades ago?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-eras-5",
+          "contentType": "question",
+          "text": "Does nostalgia make the players you grew up on look better than they were?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "goat-eras-6",
+          "contentType": "question",
+          "text": "Have you ever caught yourself grading an old highlight on a curve?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-eras-7",
+          "contentType": "question",
+          "text": "Do rule changes that opened up scoring make recent numbers less impressive to you?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-eras-8",
+          "contentType": "question",
+          "text": "Would a dominant player from a rougher, more physical era struggle to adjust to today's rules?",
+          "vibe": "perspective",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "aura",
+      "name": "aura",
+      "items": [
+        {
           "id": "goat-seed-07",
           "contentType": "question",
           "text": "Can the GOAT be someone you'd never want as a teammate?",
@@ -69,6 +260,68 @@
           "difficulty": 3
         },
         {
+          "id": "goat-aura-1",
+          "contentType": "question",
+          "text": "Have you ever gotten chills watching a highlight you've seen a hundred times?",
+          "vibe": "wonder",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-aura-2",
+          "contentType": "question",
+          "text": "Do you believe some athletes have a gear that only shows up when everything is on the line?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-aura-3",
+          "contentType": "question",
+          "text": "Did an opponent's reputation ever beat them before the game even started?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-aura-4",
+          "contentType": "question",
+          "text": "Is there a competitor you wouldn't want walking into the room against you?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-aura-5",
+          "contentType": "question",
+          "text": "Do you believe killer instinct is something you either have or don't?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "goat-aura-6",
+          "contentType": "question",
+          "text": "Have you ever felt a game was over the moment a certain player touched the ball?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-aura-7",
+          "contentType": "question",
+          "text": "Does a legend's trash talk add to their legend for you?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-aura-8",
+          "contentType": "question",
+          "text": "Is there a single moment burned into your memory that alone could justify someone's GOAT case?",
+          "vibe": "wonder",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "mirror",
+      "name": "the mirror",
+      "items": [
+        {
           "id": "goat-seed-09",
           "contentType": "question",
           "text": "Is your GOAT pick really about who you grew up watching?",
@@ -76,13 +329,75 @@
           "difficulty": 3
         },
         {
-          "id": "goat-seed-10",
+          "id": "goat-mirror-1",
           "contentType": "question",
-          "text": "Will someone alive today make this whole debate obsolete?",
+          "text": "Would you publicly change your GOAT pick if new evidence came out tomorrow?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-mirror-2",
+          "contentType": "question",
+          "text": "Is your pick the same one you'd have made ten years ago?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-mirror-3",
+          "contentType": "question",
+          "text": "Would you defend your pick to a room full of people who disagree?",
+          "vibe": "decision",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-mirror-4",
+          "contentType": "question",
+          "text": "Do you root for your pick's highlights more than you actually watch the game itself?",
+          "vibe": "fandom",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-mirror-5",
+          "contentType": "question",
+          "text": "Would your pick change if you'd been born in a different country?",
           "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-mirror-6",
+          "contentType": "question",
+          "text": "Is loyalty to the player you grew up with stronger than loyalty to the facts?",
+          "vibe": "honesty",
           "difficulty": 3
+        },
+        {
+          "id": "goat-mirror-7",
+          "contentType": "question",
+          "text": "Do you want the GOAT to be someone you'd actually enjoy having dinner with?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "goat-mirror-8",
+          "contentType": "question",
+          "text": "Would it bother you if your pick was proven wrong by every objective measure?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "goat-mirror-9",
+          "contentType": "question",
+          "text": "Do you actually want this argument to end?",
+          "vibe": "honesty",
+          "difficulty": 2
         }
       ]
     }
+  ],
+  "tags": [
+    "sports",
+    "fandom",
+    "legacy",
+    "opinions"
   ]
 }

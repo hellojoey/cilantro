@@ -2,6 +2,7 @@ import React from 'react';
 import { Link } from 'react-router-dom';
 import { CARD, LIFT, ENTER, enterDelay, TINTS } from './wallStyle';
 import { hashPick } from '../../utils/wallData';
+import { joinedLabel } from '../../utils/gardenCoverage';
 
 // A garden as key art — the streaming-service hero tile.
 //
@@ -14,9 +15,14 @@ import { hashPick } from '../../utils/wallData';
 //
 // Coverage is shown only once the garden is started, and the percent comes
 // straight from wallData.gardenProgress — no rounding into a false 100%.
-export default function GardenTile({ garden, progress, index = 0 }) {
+//
+// `joined` (optional) is the tag-join into the question bank. It is shown as a
+// separate, quieter line BELOW the progress copy on purpose: those questions are
+// the garden's territory, not part of the arc the percent measures.
+export default function GardenTile({ garden, progress, joined = null, index = 0 }) {
   const tint = TINTS[hashPick(`garden:${garden.id}`, TINTS.length)];
   const { percent, done, total, started, complete } = progress;
+  const joinedLine = joinedLabel(joined, { short: true });
 
   return (
     <Link
@@ -77,6 +83,11 @@ export default function GardenTile({ garden, progress, index = 0 }) {
         ) : (
           <p className="text-xs font-rounded font-semibold text-deep retint">
             {total > 0 ? `${total} to explore` : 'open the garden'}
+          </p>
+        )}
+        {joinedLine && (
+          <p className="mt-1 text-[10px] leading-snug text-sub opacity-70 retint tabular-nums">
+            {joinedLine}
           </p>
         )}
       </div>

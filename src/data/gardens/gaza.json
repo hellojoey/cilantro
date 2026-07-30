@@ -6,11 +6,16 @@
   "color": "#475569",
   "seedCost": 400,
   "tier": 3,
-  "root": null,
+  "root": {
+    "id": "gaza-root",
+    "text": "Could anything change your mind about this war?",
+    "vibe": "decision",
+    "difficulty": 3
+  },
   "branches": [
     {
-      "key": "opening",
-      "name": "the questions",
+      "key": "what-you-know",
+      "name": "what you know",
       "items": [
         {
           "id": "gaza-seed-01",
@@ -20,19 +25,218 @@
           "difficulty": 3
         },
         {
-          "id": "gaza-seed-02",
+          "id": "gaza-seed-08",
           "contentType": "question",
-          "text": "Have you changed your mind about anything in this war since it began?",
-          "vibe": "reflection",
+          "text": "Is \"it's complicated\" an honest answer for you, or an escape?",
+          "vibe": "honesty",
           "difficulty": 3
         },
+        {
+          "id": "gaza-know-01",
+          "contentType": "question",
+          "text": "Could you name when this current war began, without looking it up?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-02",
+          "contentType": "question",
+          "text": "Have you read a primary document from either side, in its own words, rather than someone else's summary of it?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-03",
+          "contentType": "question",
+          "text": "Could you find Gaza, Israel, and the West Bank on a blank map?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-04",
+          "contentType": "question",
+          "text": "Do you know how the casualty numbers you've seen in the news are actually counted?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-05",
+          "contentType": "question",
+          "text": "Have you compared more than one casualty count and looked at where they disagree?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-06",
+          "contentType": "question",
+          "text": "Do you know which group currently controls Gaza day to day?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-alt-05",
+          "contentType": "question",
+          "text": "Do you know what UNRWA is and what it does?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-08",
+          "contentType": "question",
+          "text": "Could you name the political coalition currently in power in Israel?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-09",
+          "contentType": "question",
+          "text": "Could you name one hostage or one prisoner held in this war, by name?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-10",
+          "contentType": "question",
+          "text": "Do you know what the word \"corridor\" refers to in coverage of this war?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-11",
+          "contentType": "question",
+          "text": "Have you sought out a news source that people around you would call biased, just to see what it says?",
+          "vibe": "courage",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-12",
+          "contentType": "question",
+          "text": "Could you explain what people mean by \"the blockade,\" and roughly when it began?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-13",
+          "contentType": "question",
+          "text": "Has any international court or body ruled on part of this war, as far as you know?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-14",
+          "contentType": "question",
+          "text": "Have you read the actual text of a resolution or ruling about this conflict, rather than just a headline about it?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-15",
+          "contentType": "question",
+          "text": "Do you know what year outside powers first proposed dividing this land?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-16",
+          "contentType": "question",
+          "text": "Could you explain what \"occupation\" means as a legal term, apart from how it gets used in arguments?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-17",
+          "contentType": "question",
+          "text": "Have you fact-checked a claim from a source you already agree with, not just ones you don't?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-18",
+          "contentType": "question",
+          "text": "Could you describe, in a sentence, what \"the Nakba\" refers to?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-19",
+          "contentType": "question",
+          "text": "Could you describe, in a sentence, what \"October 7\" refers to?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-20",
+          "contentType": "question",
+          "text": "Do you know roughly how many hostages were taken on October 7, without looking it up?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-21",
+          "contentType": "question",
+          "text": "Do you know roughly how many people have died in this war, without looking it up?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-22",
+          "contentType": "question",
+          "text": "Have you watched footage from this war that the outlets you usually follow didn't show you?",
+          "vibe": "courage",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-23",
+          "contentType": "question",
+          "text": "Do you know what \"proportionality\" means in the laws of war?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-24",
+          "contentType": "question",
+          "text": "Could you explain, in your own words, what a two-state solution actually proposes?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-25",
+          "contentType": "question",
+          "text": "Could you explain, in your own words, what a one-state solution actually proposes?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-know-26",
+          "contentType": "question",
+          "text": "Have you ever changed a factual claim you made about this war after checking it?",
+          "vibe": "reflection",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "where-it-comes-from",
+      "name": "where it comes from",
+      "items": [
         {
           "id": "gaza-seed-03",
           "contentType": "question",
           "text": "Does where you get your news decide what you believe about Gaza?",
           "vibe": "truth",
           "difficulty": 3
-        },
+        }
+      ]
+    },
+    {
+      "key": "how-far-back",
+      "name": "how far back",
+      "items": []
+    },
+    {
+      "key": "both-peoples",
+      "name": "both peoples",
+      "items": [
         {
           "id": "gaza-seed-04",
           "contentType": "question",
@@ -40,6 +244,36 @@
           "vibe": "empathy",
           "difficulty": 3
         },
+        {
+          "id": "gaza-seed-07",
+          "contentType": "question",
+          "text": "Do you separate a people from their government?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "gaza-seed-09",
+          "contentType": "question",
+          "text": "Would you feel differently about this war if you knew someone living it?",
+          "vibe": "empathy",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "the-words",
+      "name": "the words",
+      "items": []
+    },
+    {
+      "key": "the-lines",
+      "name": "the lines",
+      "items": []
+    },
+    {
+      "key": "what-it-costs-you",
+      "name": "what it costs you",
+      "items": [
         {
           "id": "gaza-seed-05",
           "contentType": "question",
@@ -53,26 +287,18 @@
           "text": "Does this war belong in your voting decisions?",
           "vibe": "decision",
           "difficulty": 3
-        },
+        }
+      ]
+    },
+    {
+      "key": "after",
+      "name": "after",
+      "items": [
         {
-          "id": "gaza-seed-07",
+          "id": "gaza-seed-02",
           "contentType": "question",
-          "text": "Do you separate a people from their government?",
-          "vibe": "perspective",
-          "difficulty": 3
-        },
-        {
-          "id": "gaza-seed-08",
-          "contentType": "question",
-          "text": "Is \"it's complicated\" an honest answer for you, or an escape?",
-          "vibe": "honesty",
-          "difficulty": 3
-        },
-        {
-          "id": "gaza-seed-09",
-          "contentType": "question",
-          "text": "Would you feel differently about this war if you knew someone living it?",
-          "vibe": "empathy",
+          "text": "Have you changed your mind about anything in this war since it began?",
+          "vibe": "reflection",
           "difficulty": 3
         },
         {
@@ -84,5 +310,12 @@
         }
       ]
     }
+  ],
+  "tags": [
+    "conflict",
+    "empathy",
+    "beliefs",
+    "news",
+    "grief"
   ]
 }

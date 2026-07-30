@@ -6,52 +6,202 @@
   "color": "#6366F1",
   "seedCost": 300,
   "tier": 3,
-  "root": null,
+  "root": {
+    "id": "afterlife-root",
+    "text": "Do you believe some part of you continues after your body dies?",
+    "vibe": "mortality",
+    "difficulty": 3
+  },
   "branches": [
     {
-      "key": "opening",
-      "name": "the questions",
+      "key": "body",
+      "name": "the body",
       "items": [
         {
-          "id": "afterlife-seed-01",
+          "id": "afterlife-body-1",
           "contentType": "question",
-          "text": "Do you believe some part of you continues after your body dies?",
-          "vibe": "mortality",
-          "difficulty": 3
-        },
-        {
-          "id": "afterlife-seed-02",
-          "contentType": "question",
-          "text": "Do you live as if this life is the only one you get?",
-          "vibe": "mortality",
-          "difficulty": 3
-        },
-        {
-          "id": "afterlife-seed-03",
-          "contentType": "question",
-          "text": "Would you want to know, for certain, what happens after death?",
+          "text": "Do you think consciousness is something your brain produces and nothing more?",
           "vibe": "truth",
           "difficulty": 3
         },
+        {
+          "id": "afterlife-body-2",
+          "contentType": "question",
+          "text": "Would a complete map of your brain explain everything about who you are?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-body-3",
+          "contentType": "question",
+          "text": "Do you believe near-death experiences are evidence of something beyond the brain?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-body-4",
+          "contentType": "question",
+          "text": "Have you heard a near-death account that changed how you think about death?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-body-5",
+          "contentType": "question",
+          "text": "Do you trust science to eventually explain what happens to consciousness when we die?",
+          "vibe": "trust",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-body-6",
+          "contentType": "question",
+          "text": "Is 'we don't know' a satisfying enough answer for you about what happens after death?",
+          "vibe": "acceptance",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-body-7",
+          "contentType": "question",
+          "text": "Would you trust a machine that claimed to detect awareness after the heart stops?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-body-8",
+          "contentType": "question",
+          "text": "Has anything you've read about the brain ever changed your beliefs about the afterlife?",
+          "vibe": "growth",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-body-9",
+          "contentType": "question",
+          "text": "Do you think there are questions about death that science will never be able to answer?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-body-10",
+          "contentType": "question",
+          "text": "Do you believe some experiences go beyond what any brain scan could capture?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-body-11",
+          "contentType": "question",
+          "text": "Do you think a person who's had a near-death experience knows something you don't?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-body-12",
+          "contentType": "question",
+          "text": "Do you think 'you' are really just a pattern in the brain that stops when it stops?",
+          "vibe": "truth",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "faiths",
+      "name": "the faiths",
+      "items": [
+        {
+          "id": "afterlife-seed-08",
+          "contentType": "question",
+          "text": "Is your belief about the afterlife the one you were raised with?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-faiths-1",
+          "contentType": "question",
+          "text": "Do you believe in a literal heaven?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-2",
+          "contentType": "question",
+          "text": "Do you believe in a literal hell?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-3",
+          "contentType": "question",
+          "text": "Do you believe people are reincarnated after they die?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-4",
+          "contentType": "question",
+          "text": "Do you believe death is simply the end, with nothing after?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-faiths-5",
+          "contentType": "question",
+          "text": "Do you consider yourself spiritual even if you're not religious?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-6",
+          "contentType": "question",
+          "text": "Do you think good and bad deeds are settled in an afterlife?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-faiths-7",
+          "contentType": "question",
+          "text": "Would you feel like a hypocrite performing religious rites you don't fully believe in?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-faiths-8",
+          "contentType": "question",
+          "text": "Have you kept a belief about the afterlife mostly to yourself?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-9",
+          "contentType": "question",
+          "text": "Would you want a religious funeral, even if your beliefs don't fully match it?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-faiths-10",
+          "contentType": "question",
+          "text": "Have you switched your belief about the afterlife as an adult?",
+          "vibe": "growth",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-faiths-11",
+          "contentType": "question",
+          "text": "Do you think a person can be good without believing in any afterlife?",
+          "vibe": "truth",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "departed",
+      "name": "the departed",
+      "items": [
         {
           "id": "afterlife-seed-04",
           "contentType": "question",
           "text": "Have you ever felt the presence of someone who's gone?",
           "vibe": "wonder",
-          "difficulty": 3
-        },
-        {
-          "id": "afterlife-seed-05",
-          "contentType": "question",
-          "text": "Does the idea of simply not existing frighten you?",
-          "vibe": "fear",
-          "difficulty": 3
-        },
-        {
-          "id": "afterlife-seed-06",
-          "contentType": "question",
-          "text": "Would your life change if you knew there was nothing after?",
-          "vibe": "decision",
           "difficulty": 3
         },
         {
@@ -62,17 +212,93 @@
           "difficulty": 3
         },
         {
-          "id": "afterlife-seed-08",
+          "id": "afterlife-departed-1",
           "contentType": "question",
-          "text": "Is your belief about the afterlife the one you were raised with?",
-          "vibe": "identity",
+          "text": "Have you ever felt like a loved one who died sent you a sign?",
+          "vibe": "wonder",
           "difficulty": 3
         },
         {
-          "id": "afterlife-seed-09",
+          "id": "afterlife-departed-2",
           "contentType": "question",
-          "text": "Is being remembered enough of an afterlife for you?",
-          "vibe": "legacy",
+          "text": "Do you keep something of a person who died as if it still connects you to them?",
+          "vibe": "memory",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-departed-3",
+          "contentType": "question",
+          "text": "Have you dreamed about someone after they died in a way that felt like more than a dream?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-4",
+          "contentType": "question",
+          "text": "Have you asked a person who died for help or guidance since they've been gone?",
+          "vibe": "solace",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-5",
+          "contentType": "question",
+          "text": "Do you believe the dead can hear you?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-6",
+          "contentType": "question",
+          "text": "Have you talked to someone who's gone about something you never got to say?",
+          "vibe": "solace",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-7",
+          "contentType": "question",
+          "text": "Would you visit a medium to try to reach someone who's died?",
+          "vibe": "curiosity",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-departed-8",
+          "contentType": "question",
+          "text": "Has grief ever felt like the closest thing you've had to proof of an afterlife?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-9",
+          "contentType": "question",
+          "text": "Have you felt closer to a person after they died than you did before they died?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-departed-10",
+          "contentType": "question",
+          "text": "Do you find it easier to be honest with someone once they're gone?",
+          "vibe": "honesty",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "fear",
+      "name": "the fear",
+      "items": [
+        {
+          "id": "afterlife-seed-03",
+          "contentType": "question",
+          "text": "Would you want to know, for certain, what happens after death?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-seed-05",
+          "contentType": "question",
+          "text": "Does the idea of simply not existing frighten you?",
+          "vibe": "fear",
           "difficulty": 3
         },
         {
@@ -81,8 +307,258 @@
           "text": "Have you made peace with not knowing?",
           "vibe": "acceptance",
           "difficulty": 3
+        },
+        {
+          "id": "afterlife-fear-1",
+          "contentType": "question",
+          "text": "Have you ever chosen not to learn more about death because you were afraid of what you'd find?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-fear-2",
+          "contentType": "question",
+          "text": "Is it okay for a belief to be useful even if you can't prove it's true?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-fear-3",
+          "contentType": "question",
+          "text": "Do you avoid thinking about your own death when you can?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-fear-4",
+          "contentType": "question",
+          "text": "Has fear of death ever stopped you from doing something you wanted to do?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-fear-5",
+          "contentType": "question",
+          "text": "Would you keep believing something comforting about death even if you learned it wasn't true?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-fear-6",
+          "contentType": "question",
+          "text": "Do you think about your own death often?",
+          "vibe": "mortality",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-fear-7",
+          "contentType": "question",
+          "text": "Would you take a pill that erased your fear of death, if one existed?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-fear-8",
+          "contentType": "question",
+          "text": "Do you try to confront the idea of your own death instead of avoiding it?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-fear-9",
+          "contentType": "question",
+          "text": "Have you ever felt relief, not fear, when thinking about death?",
+          "vibe": "peace",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "living",
+      "name": "the way you live",
+      "items": [
+        {
+          "id": "afterlife-seed-02",
+          "contentType": "question",
+          "text": "Do you live as if this life is the only one you get?",
+          "vibe": "mortality",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-seed-06",
+          "contentType": "question",
+          "text": "Would your life change if you knew there was nothing after?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-1",
+          "contentType": "question",
+          "text": "Have you written down what you want done with your body after you die?",
+          "vibe": "decision",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-living-2",
+          "contentType": "question",
+          "text": "Have you told someone what kind of funeral you want?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-living-3",
+          "contentType": "question",
+          "text": "Have you put off something important because you assumed you'd have more time?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-4",
+          "contentType": "question",
+          "text": "Does thinking about your own death make you want to live differently right now?",
+          "vibe": "intention",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-5",
+          "contentType": "question",
+          "text": "Have you forgiven someone sooner because you knew either of you could die first?",
+          "vibe": "forgiveness",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-6",
+          "contentType": "question",
+          "text": "Do you say 'I love you' more because you know it won't last forever?",
+          "vibe": "love",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-living-7",
+          "contentType": "question",
+          "text": "Would you take more risks if you were certain something came after this life?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-8",
+          "contentType": "question",
+          "text": "Have you said goodbye to someone as if it might be the last time, just in case?",
+          "vibe": "love",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-9",
+          "contentType": "question",
+          "text": "Would knowing you had one year left change how you spend today?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-living-10",
+          "contentType": "question",
+          "text": "Do your daily habits look like the habits of someone who believes this life is all there is?",
+          "vibe": "honesty",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "echo",
+      "name": "the echo",
+      "items": [
+        {
+          "id": "afterlife-seed-09",
+          "contentType": "question",
+          "text": "Is being remembered enough of an afterlife for you?",
+          "vibe": "legacy",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-1",
+          "contentType": "question",
+          "text": "Do you want children, or already have them, partly so something of you continues?",
+          "vibe": "legacy",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-2",
+          "contentType": "question",
+          "text": "Have you created something you hope outlives you?",
+          "vibe": "creation",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-echo-3",
+          "contentType": "question",
+          "text": "Does it matter to you whether you're remembered after you're gone?",
+          "vibe": "legacy",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-echo-4",
+          "contentType": "question",
+          "text": "Would you be at peace being forgotten within a generation?",
+          "vibe": "acceptance",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-5",
+          "contentType": "question",
+          "text": "Do you think about how you'll be remembered when you make hard decisions?",
+          "vibe": "reflection",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-6",
+          "contentType": "question",
+          "text": "Have you written or recorded something specifically for people to have after you're gone?",
+          "vibe": "memory",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-echo-7",
+          "contentType": "question",
+          "text": "Do you feel like your parents or grandparents live on through you?",
+          "vibe": "legacy",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-echo-8",
+          "contentType": "question",
+          "text": "Have you done something specifically so you'd be remembered for it?",
+          "vibe": "ambition",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-9",
+          "contentType": "question",
+          "text": "Do you think about who will keep your photos and belongings after you're gone?",
+          "vibe": "memory",
+          "difficulty": 2
+        },
+        {
+          "id": "afterlife-echo-10",
+          "contentType": "question",
+          "text": "Would knowing you'll be completely forgotten change how you're living now?",
+          "vibe": "legacy",
+          "difficulty": 3
+        },
+        {
+          "id": "afterlife-echo-11",
+          "contentType": "question",
+          "text": "Do you feel like part of a person continues in the work they left behind?",
+          "vibe": "legacy",
+          "difficulty": 2
         }
       ]
     }
+  ],
+  "tags": [
+    "mortality",
+    "grief",
+    "meaning",
+    "beliefs",
+    "legacy"
   ]
 }

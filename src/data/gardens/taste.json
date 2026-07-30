@@ -1,0 +1,328 @@
+{
+  "id": "taste",
+  "name": "Everyone Thinks They Have Good Taste.",
+  "description": "You judge everyone's. Time to check yours.",
+  "icon": "🍷",
+  "color": "#BE123C",
+  "seedCost": 160,
+  "tier": 1,
+  "root": {
+    "id": "taste-root",
+    "text": "Is there such a thing as bad taste?",
+    "vibe": "perspective",
+    "difficulty": 3
+  },
+  "branches": [
+    {
+      "key": "pleasures",
+      "name": "the guilty pleasures",
+      "items": [
+        {
+          "id": "taste-seed-01",
+          "contentType": "question",
+          "text": "Is there a show you rewatch and enjoy every time, snob opinions be damned?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-02",
+          "contentType": "question",
+          "text": "Do you think \"guilty pleasure\" is a real category?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-03",
+          "contentType": "question",
+          "text": "Have you ever turned off a song fast because someone walked in?",
+          "vibe": "vulnerability",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-04",
+          "contentType": "question",
+          "text": "Would you buy a book with an embarrassing cover in public?",
+          "vibe": "courage",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-05",
+          "contentType": "question",
+          "text": "Do you feel the need to justify liking something before you admit you like it?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-06",
+          "contentType": "question",
+          "text": "Have you ever lied about loving something popular, just to seem above it?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-07",
+          "contentType": "question",
+          "text": "Is the thing you're most embarrassed to love also one of the things you love the most?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "taste-seed-08",
+          "contentType": "question",
+          "text": "Would your guilty pleasure survive becoming everyone's favorite?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-09",
+          "contentType": "question",
+          "text": "Do you keep any favorite things secret from people whose opinion you care about?",
+          "vibe": "vulnerability",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-10",
+          "contentType": "question",
+          "text": "Have you ever apologized before recommending something you love?",
+          "vibe": "humility",
+          "difficulty": 1
+        }
+      ]
+    },
+    {
+      "key": "snob",
+      "name": "the snob test",
+      "items": [
+        {
+          "id": "taste-seed-11",
+          "contentType": "question",
+          "text": "Would you judge a first date by their coffee order?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-12",
+          "contentType": "question",
+          "text": "Have you side-eyed someone's bookshelf or record collection when visiting their home?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-13",
+          "contentType": "question",
+          "text": "Do you feel a quiet thrill when someone likes something you introduced them to first?",
+          "vibe": "playful",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-14",
+          "contentType": "question",
+          "text": "Have you gone quiet about loving something the moment it got popular?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-15",
+          "contentType": "question",
+          "text": "Does having no opinion feel safer to you than having a bad one?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-16",
+          "contentType": "question",
+          "text": "Do you soften your opinion of something once you learn someone you respect loves it?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-17",
+          "contentType": "question",
+          "text": "Have you ever picked a restaurant to impress someone rather than to actually eat well?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-18",
+          "contentType": "question",
+          "text": "Do you perform having good taste more than you actually feel it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "taste-seed-19",
+          "contentType": "question",
+          "text": "Have you ever lost a little respect for someone over what they ordered?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-20",
+          "contentType": "question",
+          "text": "Do you trust your first impression of someone's taste more than getting to know them?",
+          "vibe": "perspective",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "borrowed",
+      "name": "the borrowed",
+      "items": [
+        {
+          "id": "taste-seed-21",
+          "contentType": "question",
+          "text": "Would your taste survive if you deleted every recommendation algorithm you use?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-22",
+          "contentType": "question",
+          "text": "Is there a favorite of yours you can trace directly back to a parent or sibling?",
+          "vibe": "identity",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-23",
+          "contentType": "question",
+          "text": "Have you ever adopted a favorite thing just because someone you admired loved it?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-24",
+          "contentType": "question",
+          "text": "Would you know your own taste if no one was ever going to see it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "taste-seed-25",
+          "contentType": "question",
+          "text": "Has an algorithm ever introduced you to a new favorite before a person did?",
+          "vibe": "curiosity",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-26",
+          "contentType": "question",
+          "text": "Do you think most of what you like, you'd have found on your own eventually?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-27",
+          "contentType": "question",
+          "text": "Have you ever kept liking something specifically to prove it wasn't just a phase?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-28",
+          "contentType": "question",
+          "text": "Would you still call it your taste if a machine predicted it before you felt it?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "taste-seed-29",
+          "contentType": "question",
+          "text": "Do you think the people closest to you shaped more of your taste than you did?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-30",
+          "contentType": "question",
+          "text": "Is there a taste of yours you've never actually questioned where it came from?",
+          "vibe": "reflection",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "dealbreakers",
+      "name": "the deal-breakers",
+      "items": [
+        {
+          "id": "taste-seed-31",
+          "contentType": "question",
+          "text": "Would a truly terrible taste in home decor ever be a dealbreaker for you?",
+          "vibe": "playful",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-32",
+          "contentType": "question",
+          "text": "Have you ever lost interest in someone after learning their favorite book?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-33",
+          "contentType": "question",
+          "text": "Does someone's taste in food tell you something real about who they are?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-34",
+          "contentType": "question",
+          "text": "Have you ever been more attracted to someone because of what they were reading?",
+          "vibe": "playful",
+          "difficulty": 1
+        },
+        {
+          "id": "taste-seed-35",
+          "contentType": "question",
+          "text": "Does a person's style tell you something true about their character?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-36",
+          "contentType": "question",
+          "text": "Would finding out someone hates your favorite thing change how you see them?",
+          "vibe": "vulnerability",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-37",
+          "contentType": "question",
+          "text": "Have you ever ended things with someone partly over taste, even if you wouldn't admit it out loud?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "taste-seed-38",
+          "contentType": "question",
+          "text": "Do you think you can actually tell someone's character from their favorite show?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-39",
+          "contentType": "question",
+          "text": "Is there a taste difference you know would end a relationship for you?",
+          "vibe": "decision",
+          "difficulty": 2
+        },
+        {
+          "id": "taste-seed-40",
+          "contentType": "question",
+          "text": "Does loving the same \"bad\" thing as someone else make you feel closer to them?",
+          "vibe": "connection",
+          "difficulty": 1
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "music",
+    "movies",
+    "food",
+    "style",
+    "books"
+  ]
+}

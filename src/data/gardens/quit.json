@@ -1,0 +1,404 @@
+{
+  "id": "quit",
+  "name": "Would You Quit Tomorrow?",
+  "description": "What work is for — and what it's taken.",
+  "icon": "🔥",
+  "color": "#EA580C",
+  "seedCost": 200,
+  "tier": 2,
+  "root": {
+    "id": "quit-root",
+    "text": "Would you keep working if you never had to?",
+    "vibe": "decision",
+    "difficulty": 3
+  },
+  "branches": [
+    {
+      "key": "ladder",
+      "name": "the ladder",
+      "items": [
+        {
+          "id": "quit-ladder-01",
+          "contentType": "question",
+          "text": "Is there a job above yours that you actually want?",
+          "vibe": "ambition",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-ladder-02",
+          "contentType": "question",
+          "text": "Would you take a promotion that meant doing less of what you actually enjoy?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-ladder-03",
+          "contentType": "question",
+          "text": "Do you know what winning looks like in the work you do?",
+          "vibe": "clarity",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-ladder-04",
+          "contentType": "question",
+          "text": "Have you ever turned down more responsibility on purpose?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-ladder-05",
+          "contentType": "question",
+          "text": "Would you take a smaller role for a calmer life?",
+          "vibe": "priority",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-ladder-06",
+          "contentType": "question",
+          "text": "Do you compare your progress to people who started where you did?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-ladder-07",
+          "contentType": "question",
+          "text": "Is there a ceiling you've quietly stopped pushing against?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-ladder-08",
+          "contentType": "question",
+          "text": "Would you still want to rise if no one ever found out?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-ladder-09",
+          "contentType": "question",
+          "text": "Would you trade a bigger title for more control over your own time?",
+          "vibe": "priority",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-ladder-10",
+          "contentType": "question",
+          "text": "Have you ever felt prouder of a title than of the work behind it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "meaning",
+      "name": "the meaning",
+      "items": [
+        {
+          "id": "quit-meaning-01",
+          "contentType": "question",
+          "text": "Should work have to mean something?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-02",
+          "contentType": "question",
+          "text": "Would you be embarrassed to tell a stranger exactly what you do all day?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-meaning-03",
+          "contentType": "question",
+          "text": "Do you believe the work itself should matter, not just the outcome?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-04",
+          "contentType": "question",
+          "text": "Would you still feel useful if what you do vanished tomorrow?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-05",
+          "contentType": "question",
+          "text": "Do you need to believe in what you're doing to do it well?",
+          "vibe": "purpose",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-meaning-06",
+          "contentType": "question",
+          "text": "Have you ever felt more like yourself doing unpaid work than paid work?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-07",
+          "contentType": "question",
+          "text": "Have you ever lied about what you do because the truth felt small?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-08",
+          "contentType": "question",
+          "text": "Is there dignity in work you'd never choose for yourself?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-meaning-09",
+          "contentType": "question",
+          "text": "Have you ever felt worthless on a day you got nothing done?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-meaning-10",
+          "contentType": "question",
+          "text": "Are you proud of how you answer 'what do you do'?",
+          "vibe": "identity",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "cost",
+      "name": "the cost",
+      "items": [
+        {
+          "id": "quit-cost-01",
+          "contentType": "question",
+          "text": "Has work taken something from you that you didn't agree to give?",
+          "vibe": "boundaries",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-02",
+          "contentType": "question",
+          "text": "Have you missed something important in someone else's life because of work?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-03",
+          "contentType": "question",
+          "text": "Has work ever cost you your health and you kept going anyway?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-04",
+          "contentType": "question",
+          "text": "Would the people who love you say work has taken too much of you?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-05",
+          "contentType": "question",
+          "text": "Have you ever cried about work somewhere no one could see?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-06",
+          "contentType": "question",
+          "text": "Is there a relationship that's thinner because of what you gave to work?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-07",
+          "contentType": "question",
+          "text": "Would you recognize burnout in yourself before someone else pointed it out?",
+          "vibe": "clarity",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-08",
+          "contentType": "question",
+          "text": "Has work ever made you a worse partner, parent, or friend for a while?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-cost-09",
+          "contentType": "question",
+          "text": "Have you skipped something that mattered to your health for something that didn't?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-cost-10",
+          "contentType": "question",
+          "text": "Have you ever kept working past the point it was doing you any good?",
+          "vibe": "persistence",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "dream-job",
+      "name": "the dream job",
+      "items": [
+        {
+          "id": "quit-dream-01",
+          "contentType": "question",
+          "text": "Do you believe a dream job actually exists?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-dream-02",
+          "contentType": "question",
+          "text": "Has turning a hobby into work ever ruined it for you?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-dream-03",
+          "contentType": "question",
+          "text": "Would you risk loving something less by making it your job?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-dream-04",
+          "contentType": "question",
+          "text": "Do you think 'do what you love' is good advice?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-dream-05",
+          "contentType": "question",
+          "text": "Have you ever wished you could unknow how the thing you love actually gets made?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-dream-06",
+          "contentType": "question",
+          "text": "Have you ever turned down paid work to keep something just for yourself?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-dream-07",
+          "contentType": "question",
+          "text": "Do you think the perfect job is a myth sold to keep people striving?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-dream-08",
+          "contentType": "question",
+          "text": "Has a job ever made you resent something you used to enjoy?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-dream-09",
+          "contentType": "question",
+          "text": "Would you take a pay cut to do work you actually loved?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-dream-10",
+          "contentType": "question",
+          "text": "Is there a craft you keep just as play, on purpose?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "quitting",
+      "name": "the quitting",
+      "items": [
+        {
+          "id": "quit-quitting-01",
+          "contentType": "question",
+          "text": "Have you ever drafted a resignation in your head, word for word?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-quitting-02",
+          "contentType": "question",
+          "text": "Do you fantasize about quitting more than you'd admit out loud?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-quitting-03",
+          "contentType": "question",
+          "text": "Is there a number that would make you walk away tomorrow?",
+          "vibe": "clarity",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-quitting-04",
+          "contentType": "question",
+          "text": "Have you stayed in a job only because leaving felt scarier than staying?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-quitting-05",
+          "contentType": "question",
+          "text": "Do you know exactly what would make you finally quit?",
+          "vibe": "clarity",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-quitting-06",
+          "contentType": "question",
+          "text": "Have you ever rehearsed the conversation where you tell someone you're done?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-quitting-07",
+          "contentType": "question",
+          "text": "Would you quit today if you knew you'd land on your feet?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-quitting-08",
+          "contentType": "question",
+          "text": "Have you ever quit something and immediately known it was right?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "quit-quitting-09",
+          "contentType": "question",
+          "text": "Is there something you're waiting for before you'll let yourself leave?",
+          "vibe": "clarity",
+          "difficulty": 3
+        },
+        {
+          "id": "quit-quitting-10",
+          "contentType": "question",
+          "text": "Have you ever talked yourself out of quitting when you probably should have?",
+          "vibe": "honesty",
+          "difficulty": 3
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "work",
+    "career",
+    "purpose",
+    "ambition",
+    "burnout"
+  ]
+}

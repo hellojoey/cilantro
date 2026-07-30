@@ -6,6 +6,13 @@
   "color": "#6B7280",
   "seedCost": 200,
   "tier": 2,
+  "tags": [
+    "technology",
+    "tech",
+    "screens",
+    "screen-time",
+    "internet"
+  ],
   "root": {
     "id": "ai-root",
     "text": "Do you want the world AI is building?",
@@ -22,6 +29,132 @@
           "contentType": "question",
           "text": "Has AI already changed how you think, not just how you work?",
           "vibe": "reflection",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-daily-1",
+          "contentType": "question",
+          "text": "Do you still know anyone's phone number by heart?",
+          "vibe": "memory",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-2",
+          "contentType": "question",
+          "text": "When maps reroutes you, do you follow it without checking if it's right?",
+          "vibe": "trust",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-3",
+          "contentType": "question",
+          "text": "Could you go a whole day without asking a search box something you used to just wonder about?",
+          "vibe": "curiosity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-4",
+          "contentType": "question",
+          "text": "Do you let autocomplete finish your sentences even when the words aren't quite yours?",
+          "vibe": "expression",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-5",
+          "contentType": "question",
+          "text": "Can you tell when the feed is choosing what you see?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-6",
+          "contentType": "question",
+          "text": "Have you ever thanked a voice assistant like it could hear that you meant it?",
+          "vibe": "warmth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-7",
+          "contentType": "question",
+          "text": "If every recommendation vanished tomorrow, would you actually know what you like?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-daily-8",
+          "contentType": "question",
+          "text": "Do you double-check an AI summary before you take its word?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-9",
+          "contentType": "question",
+          "text": "Has a small automatic convenience ever made you feel a little more useless?",
+          "vibe": "discomfort",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-daily-10",
+          "contentType": "question",
+          "text": "Would your ordinary day feel harder or just quieter without any of it?",
+          "vibe": "reflection",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-11",
+          "contentType": "question",
+          "text": "Do you reach for a chatbot now instead of asking a friend the quick questions you used to?",
+          "vibe": "connection",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-12",
+          "contentType": "question",
+          "text": "Have you let an app pick what you'll eat for dinner more than once this week?",
+          "vibe": "daily",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-13",
+          "contentType": "question",
+          "text": "Would you notice if your email quietly started drafting replies in your voice?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-14",
+          "contentType": "question",
+          "text": "When your phone fixes a word, do you still remember how you spelled it?",
+          "vibe": "memory",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-15",
+          "contentType": "question",
+          "text": "Do you lean on translation apps to talk to people you couldn't otherwise reach?",
+          "vibe": "connection",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-daily-16",
+          "contentType": "question",
+          "text": "Would you feel exposed if someone read everything you've typed into a search bar this month?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-daily-17",
+          "contentType": "question",
+          "text": "Has your calendar's suggestions ever known your day better than you did?",
+          "vibe": "discomfort",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-daily-18",
+          "contentType": "question",
+          "text": "If your playlists stopped guessing your mood, would you miss being understood by a machine?",
+          "vibe": "solace",
           "difficulty": 3
         }
       ]
@@ -43,6 +176,132 @@
           "text": "Is there a part of your work you'd refuse to hand to AI, even if it did it better?",
           "vibe": "identity",
           "difficulty": 3
+        },
+        {
+          "id": "ai-work-1",
+          "contentType": "question",
+          "text": "Would you let AI write the first draft of something you'd normally sweat over?",
+          "vibe": "craft",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-work-2",
+          "contentType": "question",
+          "text": "If AI did your job twice as fast, would you use the saved time for better work or just more of it?",
+          "vibe": "priority",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-3",
+          "contentType": "question",
+          "text": "Do you feel a little proud when you finish something hard without any AI help?",
+          "vibe": "skill",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-work-4",
+          "contentType": "question",
+          "text": "Would you tell a client or boss that AI did most of the work you're taking credit for?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-5",
+          "contentType": "question",
+          "text": "Is there a skill you spent years earning that AI can now fake in seconds?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-6",
+          "contentType": "question",
+          "text": "Would you hire someone who openly leans on AI for the parts they're weak at?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-7",
+          "contentType": "question",
+          "text": "Do you still want to get good at things a machine already does better?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-8",
+          "contentType": "question",
+          "text": "Would you rather your work be a little slower but entirely your own?",
+          "vibe": "craft",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-9",
+          "contentType": "question",
+          "text": "Has AI made you value the messy, human parts of your job more?",
+          "vibe": "appreciation",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-10",
+          "contentType": "question",
+          "text": "If AI could do your whole job tomorrow, would part of you be relieved?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-11",
+          "contentType": "question",
+          "text": "Do you keep AI's name off the finished work even when it did the heavy lifting?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-12",
+          "contentType": "question",
+          "text": "Would you feel cheated if a coworker got promoted on work an AI mostly made?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-13",
+          "contentType": "question",
+          "text": "Is there a task you secretly hope AI never gets good at, so it stays yours?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-14",
+          "contentType": "question",
+          "text": "Would you paste a client's private details into an AI to get an answer faster?",
+          "vibe": "boundaries",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-work-15",
+          "contentType": "question",
+          "text": "When AI drafts it and you just edit, does it still feel like you made it?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-16",
+          "contentType": "question",
+          "text": "If AI handled the boring 80 percent, would the 20 percent left still feel worth doing?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-work-17",
+          "contentType": "question",
+          "text": "Would you tell a younger person to still learn the thing AI already does for you?",
+          "vibe": "skill",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-work-18",
+          "contentType": "question",
+          "text": "Do you check the AI's output more carefully than you'd check your own?",
+          "vibe": "trust",
+          "difficulty": 1
         }
       ]
     },
@@ -56,6 +315,132 @@
           "text": "Would you want to know if art that moved you was made by a machine?",
           "vibe": "truth",
           "difficulty": 3
+        },
+        {
+          "id": "ai-art-1",
+          "contentType": "question",
+          "text": "Would you hang an AI-generated print on your wall if you genuinely loved how it looked?",
+          "vibe": "taste",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-art-2",
+          "contentType": "question",
+          "text": "If a song wrecked you and then you learned AI wrote it, would it still count as a favorite?",
+          "vibe": "resonance",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-3",
+          "contentType": "question",
+          "text": "Would you use AI to design a tattoo you'll wear the rest of your life?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-4",
+          "contentType": "question",
+          "text": "If you prompted an image into existence, would you comfortably call yourself its artist?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-5",
+          "contentType": "question",
+          "text": "Would you give a friend a slightly clumsy handmade card over a flawless AI-made one?",
+          "vibe": "warmth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-art-6",
+          "contentType": "question",
+          "text": "Is the effort a person poured into a piece part of why it moves you at all?",
+          "vibe": "appreciation",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-7",
+          "contentType": "question",
+          "text": "Would you pay a struggling human artist when the AI version costs nothing?",
+          "vibe": "generosity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-8",
+          "contentType": "question",
+          "text": "Would it sting to find out your favorite album's cover was made by a machine?",
+          "vibe": "emotion",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-art-9",
+          "contentType": "question",
+          "text": "If no one could ever tell the difference, would it still matter to you who made it?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-10",
+          "contentType": "question",
+          "text": "Do you think a machine can make something that's actually about being alive?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-11",
+          "contentType": "question",
+          "text": "Would you use AI to write a poem for someone you love?",
+          "vibe": "love",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-12",
+          "contentType": "question",
+          "text": "Would you read a whole novel knowing a machine wrote it?",
+          "vibe": "immersion",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-art-13",
+          "contentType": "question",
+          "text": "Would it bother you to hear a dead singer's voice revived by AI for a new song?",
+          "vibe": "mortality",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-14",
+          "contentType": "question",
+          "text": "Do you think making art still matters if a machine can make it faster?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-15",
+          "contentType": "question",
+          "text": "Would you rather learn to draw yourself than generate the picture in seconds?",
+          "vibe": "craft",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-16",
+          "contentType": "question",
+          "text": "Would you sign your name to something an AI generated?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-art-17",
+          "contentType": "question",
+          "text": "Would you enter an AI-made piece in a contest against human artists?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-art-18",
+          "contentType": "question",
+          "text": "When you make something yourself, is the point the finished thing or the making of it?",
+          "vibe": "reflection",
+          "difficulty": 2
         }
       ]
     },
@@ -68,6 +453,132 @@
           "contentType": "question",
           "text": "Do you trust yourself to tell AI writing from human writing?",
           "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-1",
+          "contentType": "question",
+          "text": "If a video showed someone you trust saying something ugly, would you believe it now?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-2",
+          "contentType": "question",
+          "text": "Have you ever second-guessed whether a photo you were looking at was even real?",
+          "vibe": "truth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-truth-3",
+          "contentType": "question",
+          "text": "Would you recognize your own voice if AI cloned it in a scam call to your mom?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-4",
+          "contentType": "question",
+          "text": "Do you still trust a phone call from a familiar number to actually be that person?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-5",
+          "contentType": "question",
+          "text": "When a headline outrages you, do you now check whether a machine wrote it to?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-6",
+          "contentType": "question",
+          "text": "Would it shake you to learn a video that moved you to tears was fake?",
+          "vibe": "emotion",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-7",
+          "contentType": "question",
+          "text": "Do you feel more suspicious of everything you see online than you did a year ago?",
+          "vibe": "perspective",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-truth-8",
+          "contentType": "question",
+          "text": "Would you want a way to prove a photo of you is real, not something someone made?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-9",
+          "contentType": "question",
+          "text": "If you couldn't tell real from fake anymore, would you stop trying to?",
+          "vibe": "surrender",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-10",
+          "contentType": "question",
+          "text": "Do you trust your own gut to spot a fake more than you trust a fact-checker?",
+          "vibe": "intuition",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-11",
+          "contentType": "question",
+          "text": "If a friend forwarded you a shocking clip of a politician, would you share it before checking it was real?",
+          "vibe": "truth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-truth-12",
+          "contentType": "question",
+          "text": "Do you still assume a face on video is proof that person was actually there?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-13",
+          "contentType": "question",
+          "text": "Would you believe a screenshot of a text your partner supposedly sent you?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-14",
+          "contentType": "question",
+          "text": "Have you started trusting people you know in person more because you can't trust the screen?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-truth-15",
+          "contentType": "question",
+          "text": "If you could no longer prove what you actually said, would you speak more carefully?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-16",
+          "contentType": "question",
+          "text": "Do you quietly assume some of the strangers you talk to online aren't people at all?",
+          "vibe": "truth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-truth-17",
+          "contentType": "question",
+          "text": "Would it change how you grieve if someone made a talking AI version of a person you lost?",
+          "vibe": "mortality",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-truth-18",
+          "contentType": "question",
+          "text": "When you're not sure something's real, do you just decide it doesn't matter?",
+          "vibe": "truth",
           "difficulty": 3
         }
       ]
@@ -89,6 +600,132 @@
           "text": "Do you talk to AI more honestly than you talk to some people?",
           "vibe": "honesty",
           "difficulty": 3
+        },
+        {
+          "id": "ai-people-1",
+          "contentType": "question",
+          "text": "Would you let an app remind you to check in on the people you love?",
+          "vibe": "connection",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-people-2",
+          "contentType": "question",
+          "text": "Would you use AI to draft a text breaking up with someone?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-3",
+          "contentType": "question",
+          "text": "If a lonely parent found company in an AI companion, would you be glad or uneasy?",
+          "vibe": "emotion",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-4",
+          "contentType": "question",
+          "text": "Would it hurt to learn a friend's heartfelt message to you was written by a machine?",
+          "vibe": "wounds",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-5",
+          "contentType": "question",
+          "text": "Would you let AI write the apology you owe someone?",
+          "vibe": "forgiveness",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-6",
+          "contentType": "question",
+          "text": "Would you keep dating someone who talks to an AI more openly than to you?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-7",
+          "contentType": "question",
+          "text": "If an AI kept an aging relative company through the night, would it ease your guilt?",
+          "vibe": "discomfort",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-8",
+          "contentType": "question",
+          "text": "Would you trust a chatbot to walk your kid through a feeling you weren't there for?",
+          "vibe": "trust",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-9",
+          "contentType": "question",
+          "text": "Would you rather feel understood by an AI than misunderstood by a person?",
+          "vibe": "belonging",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-10",
+          "contentType": "question",
+          "text": "Is there a part of caring for someone you'd never hand to a machine?",
+          "vibe": "love",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-11",
+          "contentType": "question",
+          "text": "Would you use AI to write the toast at your best friend's wedding?",
+          "vibe": "friendship",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-12",
+          "contentType": "question",
+          "text": "Would you rely on AI to track your friends' birthdays and what's going on in their lives?",
+          "vibe": "connection",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-people-13",
+          "contentType": "question",
+          "text": "If your child confided in an AI before they came to you, would that hurt?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-14",
+          "contentType": "question",
+          "text": "Would you let AI coach you through a hard conversation before you actually had it?",
+          "vibe": "courage",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-15",
+          "contentType": "question",
+          "text": "Would you feel genuinely less lonely if an AI checked in on you every night?",
+          "vibe": "solitude",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-people-16",
+          "contentType": "question",
+          "text": "Would you let an AI screen your matches and decide who you meet?",
+          "vibe": "trust",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-people-17",
+          "contentType": "question",
+          "text": "Do you think a machine could ever care about you in a way that actually counts?",
+          "vibe": "love",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-people-18",
+          "contentType": "question",
+          "text": "Would you rather get a clumsy message a friend wrote than a perfect one AI polished?",
+          "vibe": "warmth",
+          "difficulty": 2
         }
       ]
     },
@@ -109,6 +746,132 @@
           "text": "Do you think the people building AI understand what they're building?",
           "vibe": "perspective",
           "difficulty": 3
+        },
+        {
+          "id": "ai-power-1",
+          "contentType": "question",
+          "text": "Do you feel like you had any say in how much AI showed up in your daily life?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-2",
+          "contentType": "question",
+          "text": "Would you trust a handful of tech companies to decide what AI does with your data?",
+          "vibe": "trust",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-power-3",
+          "contentType": "question",
+          "text": "If a company could switch off a tool you depend on tomorrow, does that worry you?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-4",
+          "contentType": "question",
+          "text": "Do you know who profits when you use a free AI app all day?",
+          "vibe": "clarity",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-power-5",
+          "contentType": "question",
+          "text": "Would you pay for AI if it meant your conversations stayed truly private?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-6",
+          "contentType": "question",
+          "text": "Do you believe your vote still matters in a world where AI shapes what you see?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-power-7",
+          "contentType": "question",
+          "text": "Would you want the people building AI to have to answer to you personally?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-8",
+          "contentType": "question",
+          "text": "If AI decided who got a loan or a job, would you want to see how it chose?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-9",
+          "contentType": "question",
+          "text": "Do you quietly assume the biggest winners from AI won't be people like you?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-power-10",
+          "contentType": "question",
+          "text": "Would you sign a petition to slow AI down if it cost you a tool you love?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-power-11",
+          "contentType": "question",
+          "text": "Do you actually read what you're agreeing to when an AI app asks for your data?",
+          "vibe": "honesty",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-power-12",
+          "contentType": "question",
+          "text": "Would you trust your government to rein in AI more than the companies building it?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-13",
+          "contentType": "question",
+          "text": "If an AI denied you something that mattered, would you know who to appeal to?",
+          "vibe": "clarity",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-14",
+          "contentType": "question",
+          "text": "Would you rather a slower AI you had a say in than a fast one you didn't?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-15",
+          "contentType": "question",
+          "text": "Does it bother you that a handful of people you'll never meet are deciding this for everyone?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-power-16",
+          "contentType": "question",
+          "text": "Would you give up a tool you love to keep AI out of a choice that affects your kid?",
+          "vibe": "love",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-power-17",
+          "contentType": "question",
+          "text": "Could you name one person actually on the hook if an AI wrecked your life?",
+          "vibe": "truth",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-power-18",
+          "contentType": "question",
+          "text": "If nothing you did could change where AI is headed, would you still want to have tried?",
+          "vibe": "purpose",
+          "difficulty": 3
         }
       ]
     },
@@ -122,13 +885,266 @@
           "text": "Do you believe AI will take more from your life than it gives?",
           "vibe": "fear",
           "difficulty": 3
+        },
+        {
+          "id": "ai-fear-1",
+          "contentType": "question",
+          "text": "Does the speed AI is moving at scare you more than what it can actually do?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-2",
+          "contentType": "question",
+          "text": "Do you ever feel like the world is changing faster than you can keep up with?",
+          "vibe": "fear",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-fear-3",
+          "contentType": "question",
+          "text": "If AI could be paused for five years, would you want that?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-4",
+          "contentType": "question",
+          "text": "Is there a version of the future with AI that genuinely frightens you?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-5",
+          "contentType": "question",
+          "text": "Do you worry your kids will inherit a world you don't recognize?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-fear-6",
+          "contentType": "question",
+          "text": "Have you ever lost sleep over where all this is heading?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-7",
+          "contentType": "question",
+          "text": "Do you push the scary AI headlines out of your mind because there's nothing you can do?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-fear-8",
+          "contentType": "question",
+          "text": "Would you feel safer if someone hit the brakes, even if it meant fewer new tools for you?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-9",
+          "contentType": "question",
+          "text": "Is the thing you're most afraid of losing something you can even name yet?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-fear-10",
+          "contentType": "question",
+          "text": "Do you feel more excited than scared when a new AI thing drops?",
+          "vibe": "fear",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-fear-11",
+          "contentType": "question",
+          "text": "When a friend brings up AI wiping out jobs, do you change the subject because it scares you?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-12",
+          "contentType": "question",
+          "text": "Is there a specific person you're afraid AI will replace, and is it you?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-fear-13",
+          "contentType": "question",
+          "text": "Do you feel the ground shifting under a plan you made just a couple years ago?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-14",
+          "contentType": "question",
+          "text": "Would you actually read a warning label on AI if one existed?",
+          "vibe": "fear",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-fear-15",
+          "contentType": "question",
+          "text": "Do you catch yourself hoping the scariest predictions are just hype?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-16",
+          "contentType": "question",
+          "text": "If AI keeps this pace, do you think you'll still recognize your own line of work in ten years?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-fear-17",
+          "contentType": "question",
+          "text": "Is there something quietly human you're scared we'll forget how to do?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-fear-18",
+          "contentType": "question",
+          "text": "When you imagine your grandkids using AI, does it feel more like a gift or a warning?",
+          "vibe": "fear",
+          "difficulty": 2
         }
       ]
     },
     {
       "key": "hope",
       "name": "hope",
-      "items": []
+      "items": [
+        {
+          "id": "ai-hope-1",
+          "contentType": "question",
+          "text": "Is there a disease you'd genuinely celebrate if AI helped cure it?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-2",
+          "contentType": "question",
+          "text": "Would you want AI to free up hours so you could spend them with people you love?",
+          "vibe": "honesty",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-hope-3",
+          "contentType": "question",
+          "text": "Would you want AI to explain hard things until they finally clicked for you?",
+          "vibe": "learning",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-hope-4",
+          "contentType": "question",
+          "text": "Would you learn a language you've always wanted if AI tutored you patiently every day?",
+          "vibe": "growth",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-5",
+          "contentType": "question",
+          "text": "Would you want AI to take the dangerous jobs no one should risk their life on?",
+          "vibe": "kindness",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-6",
+          "contentType": "question",
+          "text": "Would you happily let AI plan the trip so you could just enjoy it?",
+          "vibe": "carefree",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-hope-7",
+          "contentType": "question",
+          "text": "Would you want AI to spot the illness in you a year before a doctor could?",
+          "vibe": "health",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-8",
+          "contentType": "question",
+          "text": "Would you welcome AI handling the paperwork so you could do the work you love?",
+          "vibe": "purpose",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-hope-9",
+          "contentType": "question",
+          "text": "Do you have a specific dream AI could actually help you reach?",
+          "vibe": "dreams",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-hope-10",
+          "contentType": "question",
+          "text": "Would you want AI to help you talk with a grandparent in a language you never learned?",
+          "vibe": "connection",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-11",
+          "contentType": "question",
+          "text": "If AI cleared the dull parts of your week, do you know what you'd fill the space with?",
+          "vibe": "purpose",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-hope-12",
+          "contentType": "question",
+          "text": "Do you let yourself picture a good future with AI?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-hope-13",
+          "contentType": "question",
+          "text": "Would you want AI to give a kid anywhere the same great teacher a rich kid gets?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-14",
+          "contentType": "question",
+          "text": "Would you want AI to handle the forms and taxes so you never dread that week again?",
+          "vibe": "daily",
+          "difficulty": 1
+        },
+        {
+          "id": "ai-hope-15",
+          "contentType": "question",
+          "text": "Would you want AI to help you finally make the thing you keep saying you'll get to someday?",
+          "vibe": "dreams",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-16",
+          "contentType": "question",
+          "text": "Would you want AI working on a problem too big for any single lifetime to crack?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "ai-hope-17",
+          "contentType": "question",
+          "text": "Do you believe the good future they're promising is actually meant for someone like you?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "ai-hope-18",
+          "contentType": "question",
+          "text": "If AI gave you back the hours, do you trust yourself to spend them on what matters?",
+          "vibe": "truth",
+          "difficulty": 3
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,474 @@
+{
+  "id": "enough",
+  "name": "Enough",
+  "description": "You think about money every day. This is what you think.",
+  "icon": "💵",
+  "color": "#059669",
+  "seedCost": 250,
+  "tier": 2,
+  "root": {
+    "id": "enough-root",
+    "text": "Could you ever have enough?",
+    "vibe": "truth",
+    "difficulty": 3
+  },
+  "branches": [
+    {
+      "key": "number",
+      "name": "the number",
+      "items": [
+        {
+          "id": "enough-seed-01",
+          "contentType": "question",
+          "text": "Is there a specific number that would make you feel truly safe?",
+          "vibe": "clarity",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-02",
+          "contentType": "question",
+          "text": "Does the amount you would need to feel safe keep moving as you get closer to it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-03",
+          "contentType": "question",
+          "text": "Could you cover a sudden emergency without panicking?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-04",
+          "contentType": "question",
+          "text": "Do you check your bank balance more when you're anxious?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-05",
+          "contentType": "question",
+          "text": "Have you avoided opening a bill because you were afraid to look?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-alt-number-04",
+          "contentType": "question",
+          "text": "Has a number in your account ever changed your mood for a whole day?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-07",
+          "contentType": "question",
+          "text": "Have you lost sleep over money this year?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-08",
+          "contentType": "question",
+          "text": "Do you feel safer with money you can't easily touch or spend?",
+          "vibe": "comfort",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-09",
+          "contentType": "question",
+          "text": "Would learning your exact net worth right now unsettle you?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-10",
+          "contentType": "question",
+          "text": "Do you trust yourself to handle a financial emergency if one hit tomorrow?",
+          "vibe": "trust",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-11",
+          "contentType": "question",
+          "text": "Have you built a cushion of savings you've never actually had to use?",
+          "vibe": "patience",
+          "difficulty": 1
+        },
+        {
+          "id": "enough-seed-12",
+          "contentType": "question",
+          "text": "Do you believe you could lose everything and still be okay?",
+          "vibe": "courage",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "mirror",
+      "name": "the mirror",
+      "items": [
+        {
+          "id": "enough-seed-13",
+          "contentType": "question",
+          "text": "Do you compare your finances to how much other people have?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-14",
+          "contentType": "question",
+          "text": "Have you ever envied someone's spending in a way you'd never admit out loud?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-15",
+          "contentType": "question",
+          "text": "Does someone else's raise or bonus ever sting more than it should?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-16",
+          "contentType": "question",
+          "text": "Do you know what your closest friends earn?",
+          "vibe": "curiosity",
+          "difficulty": 1
+        },
+        {
+          "id": "enough-seed-17",
+          "contentType": "question",
+          "text": "Would you feel proud showing someone your bank balance right now?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-18",
+          "contentType": "question",
+          "text": "Have you ever exaggerated your financial situation to seem more successful?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-19",
+          "contentType": "question",
+          "text": "Does a stranger's expensive purchase change how you see them?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-20",
+          "contentType": "question",
+          "text": "Have you ever wanted something mainly because someone else had it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-21",
+          "contentType": "question",
+          "text": "Do you feel behind when you see what people your age have?",
+          "vibe": "discomfort",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-22",
+          "contentType": "question",
+          "text": "Is your self-worth ever tied to your bank balance?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-23",
+          "contentType": "question",
+          "text": "Have you ever downplayed a purchase so you wouldn't seem better off than someone?",
+          "vibe": "vulnerability",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-24",
+          "contentType": "question",
+          "text": "Would you tell a close friend your exact salary if they asked?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "getting",
+      "name": "the getting",
+      "items": [
+        {
+          "id": "enough-seed-25",
+          "contentType": "question",
+          "text": "Do you believe hard work reliably leads to more money?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-26",
+          "contentType": "question",
+          "text": "Have you ever taken a job mainly for the paycheck, not the work itself?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-27",
+          "contentType": "question",
+          "text": "Do you think luck plays a bigger role than effort in who ends up rich?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-28",
+          "contentType": "question",
+          "text": "Have you ever resented how little your work pays compared to how hard it is?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-29",
+          "contentType": "question",
+          "text": "Do you believe the wealthiest people you know earned what they have?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-30",
+          "contentType": "question",
+          "text": "Would you take a real risk, with real odds of losing everything, for a shot at much more?",
+          "vibe": "courage",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-31",
+          "contentType": "question",
+          "text": "Have you ever pushed yourself past a healthy limit chasing more money?",
+          "vibe": "grit",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-32",
+          "contentType": "question",
+          "text": "Do you think you're paid fairly for what you do?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-33",
+          "contentType": "question",
+          "text": "Have you ever asked for a raise you believed you deserved?",
+          "vibe": "courage",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-34",
+          "contentType": "question",
+          "text": "Have you ever done something you weren't proud of purely for a paycheck?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-35",
+          "contentType": "question",
+          "text": "Do you believe you could be significantly richer if you simply tried harder?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-36",
+          "contentType": "question",
+          "text": "Would you take money from a source you don't respect?",
+          "vibe": "boundaries",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "spending",
+      "name": "the spending",
+      "items": [
+        {
+          "id": "enough-seed-37",
+          "contentType": "question",
+          "text": "Have you ever felt guilty after buying something you wanted?",
+          "vibe": "shadow",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-38",
+          "contentType": "question",
+          "text": "Do your purchases say something true about who you are?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-39",
+          "contentType": "question",
+          "text": "Have you ever bought something specifically because you were sad?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-40",
+          "contentType": "question",
+          "text": "Do you spend more freely on others than on yourself?",
+          "vibe": "generosity",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-41",
+          "contentType": "question",
+          "text": "Have you ever hidden a purchase from someone close to you?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-42",
+          "contentType": "question",
+          "text": "Have you ever bought something to impress someone who wasn't even paying attention?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-43",
+          "contentType": "question",
+          "text": "Do you know roughly how much you spent last month?",
+          "vibe": "honesty",
+          "difficulty": 1
+        },
+        {
+          "id": "enough-seed-44",
+          "contentType": "question",
+          "text": "Have you ever regretted a purchase you couldn't return?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-45",
+          "contentType": "question",
+          "text": "Do you treat yourself without guilt?",
+          "vibe": "permission",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-46",
+          "contentType": "question",
+          "text": "Do you think about what a purchase says about you before you make it?",
+          "vibe": "reflection",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-47",
+          "contentType": "question",
+          "text": "Have you ever spent money you didn't have to keep up appearances?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-48",
+          "contentType": "question",
+          "text": "Have you ever talked yourself out of something you could actually afford?",
+          "vibe": "discipline",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "giving",
+      "name": "the giving",
+      "items": [
+        {
+          "id": "enough-seed-49",
+          "contentType": "question",
+          "text": "Do you tip even when the service was mediocre?",
+          "vibe": "generosity",
+          "difficulty": 1
+        },
+        {
+          "id": "enough-seed-50",
+          "contentType": "question",
+          "text": "Have you ever given money to family out of obligation rather than generosity?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-51",
+          "contentType": "question",
+          "text": "Do you believe people with more owe something to people with less?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-52",
+          "contentType": "question",
+          "text": "Have you ever lied about being unable to help financially?",
+          "vibe": "shadow",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-53",
+          "contentType": "question",
+          "text": "Do you feel resentful when someone asks to borrow money?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-54",
+          "contentType": "question",
+          "text": "Have you ever given more than you could comfortably afford?",
+          "vibe": "generosity",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-55",
+          "contentType": "question",
+          "text": "Do you keep track of money you've lent to people you love?",
+          "vibe": "boundaries",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-56",
+          "contentType": "question",
+          "text": "Have you ever said yes to a request for money when you wanted to say no?",
+          "vibe": "boundaries",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-57",
+          "contentType": "question",
+          "text": "Do you give differently depending on who's watching?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "enough-seed-58",
+          "contentType": "question",
+          "text": "Do you believe you give enough, given what you have?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "enough-seed-59",
+          "contentType": "question",
+          "text": "Would you split a bill evenly even if you ordered less than everyone else?",
+          "vibe": "boundaries",
+          "difficulty": 1
+        },
+        {
+          "id": "enough-seed-60",
+          "contentType": "question",
+          "text": "Do you feel a duty to support your family financially, whether or not you can?",
+          "vibe": "boundaries",
+          "difficulty": 3
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "money",
+    "spending",
+    "security",
+    "generosity",
+    "envy"
+  ]
+}

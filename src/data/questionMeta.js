@@ -2,6 +2,8 @@
 // Drafted by AI on Jul 14, 2026; shown in the fine print panel. Pending Joey's review.
 
 // Batch bake Jul 15, 2026: entries below the "Baked from batch run" marker were added by scripts/bake-fine-print.mjs.
+// Garden bake Jul 19, 2026: entries below the "Garden AI drafts baked" marker were added by scripts/bake-garden-questions.mjs.
+// Garden bake Jul 29, 2026: entries below the "Pitch-garden banks baked" marker were added by scripts/integrate-pitch-gardens.mjs.
 export const questionMeta = {
   'Did you feel at peace today?':
     { tags: ['peace', 'emotions', 'mindfulness'], gardens: ['still'] },
@@ -4164,6 +4166,1194 @@ export const questionMeta = {
     { tags: ['selfcare', 'body', 'daily-habits'], gardens: [] },
   'Did you end today feeling cared for by yourself?':
     { tags: ['self-care', 'reflection', 'well-being'], gardens: [] },
+
+  // ── Garden AI drafts baked (Jul 19, 2026) ──
+  'Do you still know anyone\'s phone number by heart?':
+    { tags: ['ai', 'daily', 'phone', 'memory'], gardens: [] },
+  'When maps reroutes you, do you follow it without checking if it\'s right?':
+    { tags: ['ai', 'daily', 'maps', 'navigation'], gardens: [] },
+  'Could you go a whole day without asking a search box something you used to just wonder about?':
+    { tags: ['ai', 'daily', 'search', 'curiosity'], gardens: [] },
+  'Do you let autocomplete finish your sentences even when the words aren\'t quite yours?':
+    { tags: ['ai', 'daily', 'autocomplete', 'words'], gardens: [] },
+  'Can you tell when the feed is choosing what you see?':
+    { tags: ['ai', 'daily', 'feed', 'attention'], gardens: [] },
+  'Have you ever thanked a voice assistant like it could hear that you meant it?':
+    { tags: ['ai', 'daily', 'assistant', 'habit'], gardens: [] },
+  'If every recommendation vanished tomorrow, would you actually know what you like?':
+    { tags: ['ai', 'daily', 'recommendations', 'taste'], gardens: [] },
+  'Do you double-check an AI summary before you take its word?':
+    { tags: ['ai', 'daily', 'summary', 'trust'], gardens: [] },
+  'Has a small automatic convenience ever made you feel a little more useless?':
+    { tags: ['ai', 'daily', 'convenience', 'worth'], gardens: [] },
+  'Would your ordinary day feel harder or just quieter without any of it?':
+    { tags: ['ai', 'daily', 'routine', 'dependence'], gardens: [] },
+  'Do you reach for a chatbot now instead of asking a friend the quick questions you used to?':
+    { tags: ['ai', 'daily', 'chatbot', 'friends'], gardens: [] },
+  'Have you let an app pick what you\'ll eat for dinner more than once this week?':
+    { tags: ['ai', 'daily', 'food', 'recommendations'], gardens: [] },
+  'Would you notice if your email quietly started drafting replies in your voice?':
+    { tags: ['ai', 'daily', 'email', 'voice'], gardens: [] },
+  'When your phone fixes a word, do you still remember how you spelled it?':
+    { tags: ['ai', 'daily', 'autocorrect', 'memory'], gardens: [] },
+  'Do you lean on translation apps to talk to people you couldn\'t otherwise reach?':
+    { tags: ['ai', 'daily', 'translation', 'connection'], gardens: [] },
+  'Would you feel exposed if someone read everything you\'ve typed into a search bar this month?':
+    { tags: ['ai', 'daily', 'search', 'privacy'], gardens: [] },
+  'Has your calendar\'s suggestions ever known your day better than you did?':
+    { tags: ['ai', 'daily', 'calendar', 'control'], gardens: [] },
+  'If your playlists stopped guessing your mood, would you miss being understood by a machine?':
+    { tags: ['ai', 'daily', 'music', 'mood'], gardens: [] },
+  'Would you let AI write the first draft of something you\'d normally sweat over?':
+    { tags: ['ai', 'work', 'writing'], gardens: [] },
+  'If AI did your job twice as fast, would you use the saved time for better work or just more of it?':
+    { tags: ['ai', 'work', 'time'], gardens: [] },
+  'Do you feel a little proud when you finish something hard without any AI help?':
+    { tags: ['ai', 'work', 'pride'], gardens: [] },
+  'Would you tell a client or boss that AI did most of the work you\'re taking credit for?':
+    { tags: ['ai', 'work', 'credit'], gardens: [] },
+  'Is there a skill you spent years earning that AI can now fake in seconds?':
+    { tags: ['ai', 'work', 'skill'], gardens: [] },
+  'Would you hire someone who openly leans on AI for the parts they\'re weak at?':
+    { tags: ['ai', 'work', 'hiring'], gardens: [] },
+  'Do you still want to get good at things a machine already does better?':
+    { tags: ['ai', 'work', 'mastery'], gardens: [] },
+  'Would you rather your work be a little slower but entirely your own?':
+    { tags: ['ai', 'work', 'ownership'], gardens: [] },
+  'Has AI made you value the messy, human parts of your job more?':
+    { tags: ['ai', 'work', 'humanity'], gardens: [] },
+  'If AI could do your whole job tomorrow, would part of you be relieved?':
+    { tags: ['ai', 'work', 'relief'], gardens: [] },
+  'Do you keep AI\'s name off the finished work even when it did the heavy lifting?':
+    { tags: ['ai', 'work', 'credit'], gardens: [] },
+  'Would you feel cheated if a coworker got promoted on work an AI mostly made?':
+    { tags: ['ai', 'work', 'fairness'], gardens: [] },
+  'Is there a task you secretly hope AI never gets good at, so it stays yours?':
+    { tags: ['ai', 'work', 'craft'], gardens: [] },
+  'Would you paste a client\'s private details into an AI to get an answer faster?':
+    { tags: ['ai', 'work', 'trust'], gardens: [] },
+  'When AI drafts it and you just edit, does it still feel like you made it?':
+    { tags: ['ai', 'work', 'authorship'], gardens: [] },
+  'If AI handled the boring 80 percent, would the 20 percent left still feel worth doing?':
+    { tags: ['ai', 'work', 'meaning'], gardens: [] },
+  'Would you tell a younger person to still learn the thing AI already does for you?':
+    { tags: ['ai', 'work', 'learning'], gardens: [] },
+  'Do you check the AI\'s output more carefully than you\'d check your own?':
+    { tags: ['ai', 'work', 'verification'], gardens: [] },
+  'Would you hang an AI-generated print on your wall if you genuinely loved how it looked?':
+    { tags: ['ai', 'art', 'home'], gardens: [] },
+  'If a song wrecked you and then you learned AI wrote it, would it still count as a favorite?':
+    { tags: ['ai', 'art', 'music'], gardens: [] },
+  'Would you use AI to design a tattoo you\'ll wear the rest of your life?':
+    { tags: ['ai', 'art', 'tattoo'], gardens: [] },
+  'If you prompted an image into existence, would you comfortably call yourself its artist?':
+    { tags: ['ai', 'art', 'identity'], gardens: [] },
+  'Would you give a friend a slightly clumsy handmade card over a flawless AI-made one?':
+    { tags: ['ai', 'art', 'gift'], gardens: [] },
+  'Is the effort a person poured into a piece part of why it moves you at all?':
+    { tags: ['ai', 'art', 'effort'], gardens: [] },
+  'Would you pay a struggling human artist when the AI version costs nothing?':
+    { tags: ['ai', 'art', 'money'], gardens: [] },
+  'Would it sting to find out your favorite album\'s cover was made by a machine?':
+    { tags: ['ai', 'art', 'album'], gardens: [] },
+  'If no one could ever tell the difference, would it still matter to you who made it?':
+    { tags: ['ai', 'art', 'authenticity'], gardens: [] },
+  'Do you think a machine can make something that\'s actually about being alive?':
+    { tags: ['ai', 'art', 'meaning'], gardens: [] },
+  'Would you use AI to write a poem for someone you love?':
+    { tags: ['ai', 'art', 'poem', 'love'], gardens: [] },
+  'Would you read a whole novel knowing a machine wrote it?':
+    { tags: ['ai', 'art', 'novel', 'reading'], gardens: [] },
+  'Would it bother you to hear a dead singer\'s voice revived by AI for a new song?':
+    { tags: ['ai', 'art', 'music', 'voice'], gardens: [] },
+  'Do you think making art still matters if a machine can make it faster?':
+    { tags: ['ai', 'art', 'meaning'], gardens: [] },
+  'Would you rather learn to draw yourself than generate the picture in seconds?':
+    { tags: ['ai', 'art', 'drawing', 'skill'], gardens: [] },
+  'Would you sign your name to something an AI generated?':
+    { tags: ['ai', 'art', 'identity', 'credit'], gardens: [] },
+  'Would you enter an AI-made piece in a contest against human artists?':
+    { tags: ['ai', 'art', 'contest'], gardens: [] },
+  'When you make something yourself, is the point the finished thing or the making of it?':
+    { tags: ['ai', 'art', 'creation', 'making'], gardens: [] },
+  'If a video showed someone you trust saying something ugly, would you believe it now?':
+    { tags: ['ai', 'truth', 'deepfake', 'trust'], gardens: [] },
+  'Have you ever second-guessed whether a photo you were looking at was even real?':
+    { tags: ['ai', 'truth', 'photo', 'reality'], gardens: [] },
+  'Would you recognize your own voice if AI cloned it in a scam call to your mom?':
+    { tags: ['ai', 'voice', 'deepfake', 'family'], gardens: [] },
+  'Do you still trust a phone call from a familiar number to actually be that person?':
+    { tags: ['ai', 'voice', 'trust', 'phone'], gardens: [] },
+  'When a headline outrages you, do you now check whether a machine wrote it to?':
+    { tags: ['ai', 'truth', 'news', 'reality'], gardens: [] },
+  'Would it shake you to learn a video that moved you to tears was fake?':
+    { tags: ['ai', 'deepfake', 'emotion', 'truth'], gardens: [] },
+  'Do you feel more suspicious of everything you see online than you did a year ago?':
+    { tags: ['ai', 'truth', 'reality', 'suspicion'], gardens: [] },
+  'Would you want a way to prove a photo of you is real, not something someone made?':
+    { tags: ['ai', 'deepfake', 'identity', 'proof'], gardens: [] },
+  'If you couldn\'t tell real from fake anymore, would you stop trying to?':
+    { tags: ['ai', 'truth', 'reality', 'surrender'], gardens: [] },
+  'Do you trust your own gut to spot a fake more than you trust a fact-checker?':
+    { tags: ['ai', 'truth', 'intuition', 'trust'], gardens: [] },
+  'If a friend forwarded you a shocking clip of a politician, would you share it before checking it was real?':
+    { tags: ['ai', 'truth', 'deepfake', 'sharing'], gardens: [] },
+  'Do you still assume a face on video is proof that person was actually there?':
+    { tags: ['ai', 'truth', 'video', 'proof'], gardens: [] },
+  'Would you believe a screenshot of a text your partner supposedly sent you?':
+    { tags: ['ai', 'truth', 'screenshot', 'trust'], gardens: [] },
+  'Have you started trusting people you know in person more because you can\'t trust the screen?':
+    { tags: ['ai', 'truth', 'people', 'trust'], gardens: [] },
+  'If you could no longer prove what you actually said, would you speak more carefully?':
+    { tags: ['ai', 'truth', 'voice', 'proof'], gardens: [] },
+  'Do you quietly assume some of the strangers you talk to online aren\'t people at all?':
+    { tags: ['ai', 'truth', 'online', 'strangers'], gardens: [] },
+  'Would it change how you grieve if someone made a talking AI version of a person you lost?':
+    { tags: ['ai', 'truth', 'grief', 'memory'], gardens: [] },
+  'When you\'re not sure something\'s real, do you just decide it doesn\'t matter?':
+    { tags: ['ai', 'truth', 'doubt', 'meaning'], gardens: [] },
+  'Would you let an app remind you to check in on the people you love?':
+    { tags: ['ai', 'people', 'care'], gardens: [] },
+  'Would you use AI to draft a text breaking up with someone?':
+    { tags: ['ai', 'people', 'dating'], gardens: [] },
+  'If a lonely parent found company in an AI companion, would you be glad or uneasy?':
+    { tags: ['ai', 'people', 'loneliness'], gardens: [] },
+  'Would it hurt to learn a friend\'s heartfelt message to you was written by a machine?':
+    { tags: ['ai', 'people', 'friendship'], gardens: [] },
+  'Would you let AI write the apology you owe someone?':
+    { tags: ['ai', 'people', 'apology'], gardens: [] },
+  'Would you keep dating someone who talks to an AI more openly than to you?':
+    { tags: ['ai', 'people', 'dating'], gardens: [] },
+  'If an AI kept an aging relative company through the night, would it ease your guilt?':
+    { tags: ['ai', 'people', 'care'], gardens: [] },
+  'Would you trust a chatbot to walk your kid through a feeling you weren\'t there for?':
+    { tags: ['ai', 'people', 'kids'], gardens: [] },
+  'Would you rather feel understood by an AI than misunderstood by a person?':
+    { tags: ['ai', 'people', 'connection'], gardens: [] },
+  'Is there a part of caring for someone you\'d never hand to a machine?':
+    { tags: ['ai', 'people', 'care'], gardens: [] },
+  'Would you use AI to write the toast at your best friend\'s wedding?':
+    { tags: ['ai', 'people', 'wedding', 'friendship'], gardens: [] },
+  'Would you rely on AI to track your friends\' birthdays and what\'s going on in their lives?':
+    { tags: ['ai', 'people', 'friends', 'memory'], gardens: [] },
+  'If your child confided in an AI before they came to you, would that hurt?':
+    { tags: ['ai', 'people', 'kids', 'parenting'], gardens: [] },
+  'Would you let AI coach you through a hard conversation before you actually had it?':
+    { tags: ['ai', 'people', 'conversation'], gardens: [] },
+  'Would you feel genuinely less lonely if an AI checked in on you every night?':
+    { tags: ['ai', 'people', 'loneliness', 'companionship'], gardens: [] },
+  'Would you let an AI screen your matches and decide who you meet?':
+    { tags: ['ai', 'people', 'dating'], gardens: [] },
+  'Do you think a machine could ever care about you in a way that actually counts?':
+    { tags: ['ai', 'people', 'care', 'companionship'], gardens: [] },
+  'Would you rather get a clumsy message a friend wrote than a perfect one AI polished?':
+    { tags: ['ai', 'people', 'friendship', 'honesty'], gardens: [] },
+  'Do you feel like you had any say in how much AI showed up in your daily life?':
+    { tags: ['ai', 'power', 'consent'], gardens: [] },
+  'Would you trust a handful of tech companies to decide what AI does with your data?':
+    { tags: ['ai', 'power', 'data', 'companies'], gardens: [] },
+  'If a company could switch off a tool you depend on tomorrow, does that worry you?':
+    { tags: ['ai', 'power', 'control', 'dependence'], gardens: [] },
+  'Do you know who profits when you use a free AI app all day?':
+    { tags: ['ai', 'power', 'profit'], gardens: [] },
+  'Would you pay for AI if it meant your conversations stayed truly private?':
+    { tags: ['ai', 'power', 'privacy', 'money'], gardens: [] },
+  'Do you believe your vote still matters in a world where AI shapes what you see?':
+    { tags: ['ai', 'power', 'democracy', 'influence'], gardens: [] },
+  'Would you want the people building AI to have to answer to you personally?':
+    { tags: ['ai', 'power', 'accountability'], gardens: [] },
+  'If AI decided who got a loan or a job, would you want to see how it chose?':
+    { tags: ['ai', 'power', 'decisions', 'fairness'], gardens: [] },
+  'Do you quietly assume the biggest winners from AI won\'t be people like you?':
+    { tags: ['ai', 'power', 'benefit', 'inequality'], gardens: [] },
+  'Would you sign a petition to slow AI down if it cost you a tool you love?':
+    { tags: ['ai', 'power', 'choice', 'sacrifice'], gardens: [] },
+  'Do you actually read what you\'re agreeing to when an AI app asks for your data?':
+    { tags: ['ai', 'power', 'privacy', 'consent'], gardens: [] },
+  'Would you trust your government to rein in AI more than the companies building it?':
+    { tags: ['ai', 'power', 'regulation', 'government'], gardens: [] },
+  'If an AI denied you something that mattered, would you know who to appeal to?':
+    { tags: ['ai', 'power', 'accountability', 'decision'], gardens: [] },
+  'Would you rather a slower AI you had a say in than a fast one you didn\'t?':
+    { tags: ['ai', 'power', 'control', 'say'], gardens: [] },
+  'Does it bother you that a handful of people you\'ll never meet are deciding this for everyone?':
+    { tags: ['ai', 'power', 'control', 'stakes'], gardens: [] },
+  'Would you give up a tool you love to keep AI out of a choice that affects your kid?':
+    { tags: ['ai', 'power', 'family', 'boundaries'], gardens: [] },
+  'Could you name one person actually on the hook if an AI wrecked your life?':
+    { tags: ['ai', 'power', 'accountability'], gardens: [] },
+  'If nothing you did could change where AI is headed, would you still want to have tried?':
+    { tags: ['ai', 'power', 'agency', 'say'], gardens: [] },
+  'Does the speed AI is moving at scare you more than what it can actually do?':
+    { tags: ['ai', 'fear', 'speed'], gardens: [] },
+  'Do you ever feel like the world is changing faster than you can keep up with?':
+    { tags: ['ai', 'fear', 'change'], gardens: [] },
+  'If AI could be paused for five years, would you want that?':
+    { tags: ['ai', 'fear', 'pause'], gardens: [] },
+  'Is there a version of the future with AI that genuinely frightens you?':
+    { tags: ['ai', 'fear', 'future'], gardens: [] },
+  'Do you worry your kids will inherit a world you don\'t recognize?':
+    { tags: ['ai', 'fear', 'children', 'future'], gardens: [] },
+  'Have you ever lost sleep over where all this is heading?':
+    { tags: ['ai', 'fear', 'worry'], gardens: [] },
+  'Do you push the scary AI headlines out of your mind because there\'s nothing you can do?':
+    { tags: ['ai', 'fear', 'helplessness'], gardens: [] },
+  'Would you feel safer if someone hit the brakes, even if it meant fewer new tools for you?':
+    { tags: ['ai', 'fear', 'brakes'], gardens: [] },
+  'Is the thing you\'re most afraid of losing something you can even name yet?':
+    { tags: ['ai', 'fear', 'loss'], gardens: [] },
+  'Do you feel more excited than scared when a new AI thing drops?':
+    { tags: ['ai', 'fear', 'excitement'], gardens: [] },
+  'When a friend brings up AI wiping out jobs, do you change the subject because it scares you?':
+    { tags: ['ai', 'fear', 'jobs'], gardens: [] },
+  'Is there a specific person you\'re afraid AI will replace, and is it you?':
+    { tags: ['ai', 'fear', 'work'], gardens: [] },
+  'Do you feel the ground shifting under a plan you made just a couple years ago?':
+    { tags: ['ai', 'fear', 'future'], gardens: [] },
+  'Would you actually read a warning label on AI if one existed?':
+    { tags: ['ai', 'fear', 'safety'], gardens: [] },
+  'Do you catch yourself hoping the scariest predictions are just hype?':
+    { tags: ['ai', 'fear', 'hype'], gardens: [] },
+  'If AI keeps this pace, do you think you\'ll still recognize your own line of work in ten years?':
+    { tags: ['ai', 'fear', 'work'], gardens: [] },
+  'Is there something quietly human you\'re scared we\'ll forget how to do?':
+    { tags: ['ai', 'fear', 'loss'], gardens: [] },
+  'When you imagine your grandkids using AI, does it feel more like a gift or a warning?':
+    { tags: ['ai', 'fear', 'legacy'], gardens: [] },
+  'Is there a disease you\'d genuinely celebrate if AI helped cure it?':
+    { tags: ['ai', 'hope', 'health', 'cure'], gardens: [] },
+  'Would you want AI to free up hours so you could spend them with people you love?':
+    { tags: ['ai', 'hope', 'time'], gardens: [] },
+  'Would you want AI to explain hard things until they finally clicked for you?':
+    { tags: ['ai', 'hope', 'learning'], gardens: [] },
+  'Would you learn a language you\'ve always wanted if AI tutored you patiently every day?':
+    { tags: ['ai', 'hope', 'language', 'learning'], gardens: [] },
+  'Would you want AI to take the dangerous jobs no one should risk their life on?':
+    { tags: ['ai', 'hope', 'work', 'safety'], gardens: [] },
+  'Would you happily let AI plan the trip so you could just enjoy it?':
+    { tags: ['ai', 'hope', 'travel'], gardens: [] },
+  'Would you want AI to spot the illness in you a year before a doctor could?':
+    { tags: ['ai', 'hope', 'health'], gardens: [] },
+  'Would you welcome AI handling the paperwork so you could do the work you love?':
+    { tags: ['ai', 'hope', 'work'], gardens: [] },
+  'Do you have a specific dream AI could actually help you reach?':
+    { tags: ['ai', 'hope', 'dreams'], gardens: [] },
+  'Would you want AI to help you talk with a grandparent in a language you never learned?':
+    { tags: ['ai', 'hope', 'family', 'language'], gardens: [] },
+  'If AI cleared the dull parts of your week, do you know what you\'d fill the space with?':
+    { tags: ['ai', 'hope', 'time', 'purpose'], gardens: [] },
+  'Do you let yourself picture a good future with AI?':
+    { tags: ['ai', 'hope', 'future'], gardens: [] },
+  'Would you want AI to give a kid anywhere the same great teacher a rich kid gets?':
+    { tags: ['ai'], gardens: [] },
+  'Would you want AI to handle the forms and taxes so you never dread that week again?':
+    { tags: ['ai', 'hope', 'paperwork', 'relief'], gardens: [] },
+  'Would you want AI to help you finally make the thing you keep saying you\'ll get to someday?':
+    { tags: ['ai', 'hope', 'creation', 'dreams'], gardens: [] },
+  'Would you want AI working on a problem too big for any single lifetime to crack?':
+    { tags: ['ai', 'hope', 'science', 'future'], gardens: [] },
+  'Do you believe the good future they\'re promising is actually meant for someone like you?':
+    { tags: ['ai', 'hope', 'future', 'doubt'], gardens: [] },
+  'If AI gave you back the hours, do you trust yourself to spend them on what matters?':
+    { tags: ['ai', 'hope', 'time', 'priority'], gardens: [] },
+
+  // ── Pitch-garden banks baked (Jul 29, 2026) ──
+  'Is the greatest of all time simply whoever won the most?':
+    { tags: ['rings', 'winning'], gardens: [] },
+  'Can you be the GOAT without being the most talented player?':
+    { tags: ['rings', 'talent'], gardens: [] },
+  'Would six-for-six in the Finals settle it for you?':
+    { tags: ['rings', 'finals'], gardens: [] },
+  'Do you dock a player\'s legacy if their title came with a superteam around them?':
+    { tags: ['rings', 'superteam', 'legacy'], gardens: [] },
+  'Is a Finals loss on the resume worse than never getting there at all?':
+    { tags: ['rings', 'finals', 'losing'], gardens: [] },
+  'Have you changed your GOAT pick because of a single championship run?':
+    { tags: ['rings', 'bias'], gardens: [] },
+  'Would one historic collapse erase an otherwise perfect resume for you?':
+    { tags: ['rings', 'losing', 'legacy'], gardens: [] },
+  'Do you remember a legend\'s losses as vividly as their championships?':
+    { tags: ['rings', 'memory'], gardens: [] },
+  'Does winning it without a true second star impress you more than winning with one?':
+    { tags: ['rings', 'superteam', 'talent'], gardens: [] },
+  'Would a player with zero championships still make your personal GOAT list?':
+    { tags: ['rings', 'championships'], gardens: [] },
+  'Is twenty great years better than five perfect ones?':
+    { tags: ['numbers', 'longevity', 'peak'], gardens: [] },
+  'Do the stats tell you more than watching ever could?':
+    { tags: ['numbers', 'eye-test'], gardens: [] },
+  'Do you believe there\'s a record that will never be broken?':
+    { tags: ['numbers', 'records'], gardens: [] },
+  'Would you adjust a legend\'s stats to account for a slower, easier era?':
+    { tags: ['numbers', 'era-adjustment'], gardens: [] },
+  'Does a gaudy stat line in garbage time cheapen it for you?':
+    { tags: ['numbers', 'stats', 'context'], gardens: [] },
+  'Do advanced analytics change your GOAT case more than the classic box score?':
+    { tags: ['numbers', 'analytics'], gardens: [] },
+  'Have you ever looked up a stat mid-argument to prove your GOAT case?':
+    { tags: ['numbers', 'argument'], gardens: [] },
+  'Do you discount stats piled up on a bad team with nothing on the line?':
+    { tags: ['numbers', 'context'], gardens: [] },
+  'Is a career built on showing up for every single game underrated in the numbers?':
+    { tags: ['numbers', 'durability'], gardens: [] },
+  'Would you trust an advanced stat that contradicted what your eyes saw?':
+    { tags: ['numbers', 'analytics', 'eye-test'], gardens: [] },
+  'Does dominating a weaker era count for less?':
+    { tags: ['eras', 'competition'], gardens: [] },
+  'Will someone alive today make this whole debate obsolete?':
+    { tags: ['eras', 'future'], gardens: [] },
+  'Would your childhood favorite still dominate if they played today?':
+    { tags: ['eras', 'nostalgia'], gardens: [] },
+  'Do today\'s athletes benefit from training and medicine old legends never had?':
+    { tags: ['eras', 'training'], gardens: [] },
+  'Should a rule change that favors today\'s style count against the old guard?':
+    { tags: ['eras', 'rules'], gardens: [] },
+  'Is the league deeper and more competitive today than it was decades ago?':
+    { tags: ['eras', 'competition'], gardens: [] },
+  'Does nostalgia make the players you grew up on look better than they were?':
+    { tags: ['eras', 'nostalgia', 'bias'], gardens: [] },
+  'Have you ever caught yourself grading an old highlight on a curve?':
+    { tags: ['eras', 'nostalgia'], gardens: [] },
+  'Do rule changes that opened up scoring make recent numbers less impressive to you?':
+    { tags: ['eras', 'rules', 'scoring'], gardens: [] },
+  'Would a dominant player from a rougher, more physical era struggle to adjust to today\'s rules?':
+    { tags: ['eras', 'rules', 'adjustment'], gardens: [] },
+  'Can the GOAT be someone you\'d never want as a teammate?':
+    { tags: ['aura', 'character'], gardens: [] },
+  'Does what a player does off the court belong in the conversation?':
+    { tags: ['aura', 'character'], gardens: [] },
+  'Have you ever gotten chills watching a highlight you\'ve seen a hundred times?':
+    { tags: ['aura', 'moments'], gardens: [] },
+  'Do you believe some athletes have a gear that only shows up when everything is on the line?':
+    { tags: ['aura', 'clutch'], gardens: [] },
+  'Did an opponent\'s reputation ever beat them before the game even started?':
+    { tags: ['aura', 'intimidation'], gardens: [] },
+  'Is there a competitor you wouldn\'t want walking into the room against you?':
+    { tags: ['aura', 'intimidation'], gardens: [] },
+  'Do you believe killer instinct is something you either have or don\'t?':
+    { tags: ['aura', 'killer-instinct'], gardens: [] },
+  'Have you ever felt a game was over the moment a certain player touched the ball?':
+    { tags: ['aura', 'moments'], gardens: [] },
+  'Does a legend\'s trash talk add to their legend for you?':
+    { tags: ['aura', 'personality'], gardens: [] },
+  'Is there a single moment burned into your memory that alone could justify someone\'s GOAT case?':
+    { tags: ['aura', 'moments', 'memory'], gardens: [] },
+  'Is your GOAT pick really about who you grew up watching?':
+    { tags: ['mirror', 'bias'], gardens: [] },
+  'Would you publicly change your GOAT pick if new evidence came out tomorrow?':
+    { tags: ['mirror', 'bias'], gardens: [] },
+  'Is your pick the same one you\'d have made ten years ago?':
+    { tags: ['mirror', 'consistency'], gardens: [] },
+  'Would you defend your pick to a room full of people who disagree?':
+    { tags: ['mirror', 'loyalty'], gardens: [] },
+  'Do you root for your pick\'s highlights more than you actually watch the game itself?':
+    { tags: ['mirror', 'fandom'], gardens: [] },
+  'Would your pick change if you\'d been born in a different country?':
+    { tags: ['mirror', 'bias'], gardens: [] },
+  'Is loyalty to the player you grew up with stronger than loyalty to the facts?':
+    { tags: ['mirror', 'loyalty', 'bias'], gardens: [] },
+  'Do you want the GOAT to be someone you\'d actually enjoy having dinner with?':
+    { tags: ['mirror', 'personality'], gardens: [] },
+  'Would it bother you if your pick was proven wrong by every objective measure?':
+    { tags: ['mirror', 'bias'], gardens: [] },
+  'Do you actually want this argument to end?':
+    { tags: ['mirror', 'argument'], gardens: [] },
+  'Is there really a greatest of all time?':
+    { tags: [], gardens: [] },
+  'Do you think consciousness is something your brain produces and nothing more?':
+    { tags: ['consciousness', 'science', 'mortality'], gardens: [] },
+  'Would a complete map of your brain explain everything about who you are?':
+    { tags: ['consciousness', 'identity', 'science'], gardens: [] },
+  'Do you believe near-death experiences are evidence of something beyond the brain?':
+    { tags: ['near-death-experience', 'beliefs', 'science'], gardens: [] },
+  'Have you heard a near-death account that changed how you think about death?':
+    { tags: ['near-death-experience', 'mortality'], gardens: [] },
+  'Do you trust science to eventually explain what happens to consciousness when we die?':
+    { tags: ['science', 'consciousness', 'mortality'], gardens: [] },
+  'Is \'we don\'t know\' a satisfying enough answer for you about what happens after death?':
+    { tags: ['science', 'mortality'], gardens: [] },
+  'Would you trust a machine that claimed to detect awareness after the heart stops?':
+    { tags: ['science', 'consciousness'], gardens: [] },
+  'Has anything you\'ve read about the brain ever changed your beliefs about the afterlife?':
+    { tags: ['science', 'beliefs'], gardens: [] },
+  'Do you think there are questions about death that science will never be able to answer?':
+    { tags: ['science', 'mortality'], gardens: [] },
+  'Do you believe some experiences go beyond what any brain scan could capture?':
+    { tags: ['consciousness', 'science'], gardens: [] },
+  'Do you think a person who\'s had a near-death experience knows something you don\'t?':
+    { tags: ['near-death-experience', 'knowledge'], gardens: [] },
+  'Do you think \'you\' are really just a pattern in the brain that stops when it stops?':
+    { tags: ['identity', 'consciousness', 'mortality'], gardens: [] },
+  'Is your belief about the afterlife the one you were raised with?':
+    { tags: ['faith', 'upbringing'], gardens: [] },
+  'Do you believe in a literal heaven?':
+    { tags: ['faith', 'heaven', 'beliefs'], gardens: [] },
+  'Do you believe in a literal hell?':
+    { tags: ['faith', 'hell', 'beliefs'], gardens: [] },
+  'Do you believe people are reincarnated after they die?':
+    { tags: ['faith', 'reincarnation', 'beliefs'], gardens: [] },
+  'Do you believe death is simply the end, with nothing after?':
+    { tags: ['faith', 'beliefs', 'mortality'], gardens: [] },
+  'Do you consider yourself spiritual even if you\'re not religious?':
+    { tags: ['spirituality', 'identity'], gardens: [] },
+  'Do you think good and bad deeds are settled in an afterlife?':
+    { tags: ['faith', 'beliefs'], gardens: [] },
+  'Would you feel like a hypocrite performing religious rites you don\'t fully believe in?':
+    { tags: ['faith', 'honesty'], gardens: [] },
+  'Have you kept a belief about the afterlife mostly to yourself?':
+    { tags: ['faith', 'honesty'], gardens: [] },
+  'Would you want a religious funeral, even if your beliefs don\'t fully match it?':
+    { tags: ['faith', 'ritual'], gardens: [] },
+  'Have you switched your belief about the afterlife as an adult?':
+    { tags: ['faith', 'growth'], gardens: [] },
+  'Do you think a person can be good without believing in any afterlife?':
+    { tags: ['faith', 'beliefs'], gardens: [] },
+  'Have you ever felt the presence of someone who\'s gone?':
+    { tags: ['grief', 'presence'], gardens: [] },
+  'Do you talk to people you\'ve lost?':
+    { tags: ['grief', 'connection'], gardens: [] },
+  'Have you ever felt like a loved one who died sent you a sign?':
+    { tags: ['grief', 'signs'], gardens: [] },
+  'Do you keep something of a person who died as if it still connects you to them?':
+    { tags: ['grief', 'memory'], gardens: [] },
+  'Have you dreamed about someone after they died in a way that felt like more than a dream?':
+    { tags: ['grief', 'dreams'], gardens: [] },
+  'Have you asked a person who died for help or guidance since they\'ve been gone?':
+    { tags: ['grief', 'solace'], gardens: [] },
+  'Do you believe the dead can hear you?':
+    { tags: ['grief', 'beliefs'], gardens: [] },
+  'Have you talked to someone who\'s gone about something you never got to say?':
+    { tags: ['grief', 'solace'], gardens: [] },
+  'Would you visit a medium to try to reach someone who\'s died?':
+    { tags: ['grief', 'decision'], gardens: [] },
+  'Has grief ever felt like the closest thing you\'ve had to proof of an afterlife?':
+    { tags: ['grief', 'wonder'], gardens: [] },
+  'Have you felt closer to a person after they died than you did before they died?':
+    { tags: ['grief', 'connection'], gardens: [] },
+  'Do you find it easier to be honest with someone once they\'re gone?':
+    { tags: ['grief', 'honesty'], gardens: [] },
+  'Would you want to know, for certain, what happens after death?':
+    { tags: ['mortality', 'truth'], gardens: [] },
+  'Does the idea of simply not existing frighten you?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Have you made peace with not knowing?':
+    { tags: ['mortality', 'acceptance'], gardens: [] },
+  'Have you ever chosen not to learn more about death because you were afraid of what you\'d find?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Is it okay for a belief to be useful even if you can\'t prove it\'s true?':
+    { tags: ['beliefs', 'truth'], gardens: [] },
+  'Do you avoid thinking about your own death when you can?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Has fear of death ever stopped you from doing something you wanted to do?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Would you keep believing something comforting about death even if you learned it wasn\'t true?':
+    { tags: ['beliefs', 'comfort'], gardens: [] },
+  'Do you think about your own death often?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Would you take a pill that erased your fear of death, if one existed?':
+    { tags: ['mortality', 'fear'], gardens: [] },
+  'Do you try to confront the idea of your own death instead of avoiding it?':
+    { tags: ['mortality', 'perspective'], gardens: [] },
+  'Have you ever felt relief, not fear, when thinking about death?':
+    { tags: ['mortality', 'peace'], gardens: [] },
+  'Do you live as if this life is the only one you get?':
+    { tags: ['mortality', 'intention'], gardens: [] },
+  'Would your life change if you knew there was nothing after?':
+    { tags: ['mortality', 'decision'], gardens: [] },
+  'Have you written down what you want done with your body after you die?':
+    { tags: ['mortality', 'planning'], gardens: [] },
+  'Have you told someone what kind of funeral you want?':
+    { tags: ['mortality', 'ritual'], gardens: [] },
+  'Have you put off something important because you assumed you\'d have more time?':
+    { tags: ['mortality', 'intention'], gardens: [] },
+  'Does thinking about your own death make you want to live differently right now?':
+    { tags: ['mortality', 'intention'], gardens: [] },
+  'Have you forgiven someone sooner because you knew either of you could die first?':
+    { tags: ['mortality', 'forgiveness'], gardens: [] },
+  'Do you say \'I love you\' more because you know it won\'t last forever?':
+    { tags: ['mortality', 'love'], gardens: [] },
+  'Would you take more risks if you were certain something came after this life?':
+    { tags: ['mortality', 'decision'], gardens: [] },
+  'Have you said goodbye to someone as if it might be the last time, just in case?':
+    { tags: ['mortality', 'love'], gardens: [] },
+  'Would knowing you had one year left change how you spend today?':
+    { tags: ['mortality', 'decision'], gardens: [] },
+  'Do your daily habits look like the habits of someone who believes this life is all there is?':
+    { tags: ['mortality', 'honesty'], gardens: [] },
+  'Is being remembered enough of an afterlife for you?':
+    { tags: ['legacy', 'memory'], gardens: [] },
+  'Do you want children, or already have them, partly so something of you continues?':
+    { tags: ['legacy', 'children'], gardens: [] },
+  'Have you created something you hope outlives you?':
+    { tags: ['legacy', 'creation'], gardens: [] },
+  'Does it matter to you whether you\'re remembered after you\'re gone?':
+    { tags: ['legacy', 'memory'], gardens: [] },
+  'Would you be at peace being forgotten within a generation?':
+    { tags: ['legacy', 'acceptance'], gardens: [] },
+  'Do you think about how you\'ll be remembered when you make hard decisions?':
+    { tags: ['legacy', 'reflection'], gardens: [] },
+  'Have you written or recorded something specifically for people to have after you\'re gone?':
+    { tags: ['legacy', 'memory'], gardens: [] },
+  'Do you feel like your parents or grandparents live on through you?':
+    { tags: ['legacy', 'family'], gardens: [] },
+  'Have you done something specifically so you\'d be remembered for it?':
+    { tags: ['legacy', 'ambition'], gardens: [] },
+  'Do you think about who will keep your photos and belongings after you\'re gone?':
+    { tags: ['legacy', 'memory'], gardens: [] },
+  'Would knowing you\'ll be completely forgotten change how you\'re living now?':
+    { tags: ['legacy', 'decision'], gardens: [] },
+  'Do you feel like part of a person continues in the work they left behind?':
+    { tags: ['legacy', 'work'], gardens: [] },
+  'Do you believe some part of you continues after your body dies?':
+    { tags: [], gardens: [] },
+  'Do you know enough about this war to defend your opinion of it?':
+    { tags: [], gardens: [] },
+  'Is "it\'s complicated" an honest answer for you, or an escape?':
+    { tags: [], gardens: [] },
+  'Could you name when this current war began, without looking it up?':
+    { tags: ['timeline', 'dates'], gardens: [] },
+  'Have you read a primary document from either side, in its own words, rather than someone else\'s summary of it?':
+    { tags: ['primary-sources', 'sourcing'], gardens: [] },
+  'Could you find Gaza, Israel, and the West Bank on a blank map?':
+    { tags: ['maps', 'geography'], gardens: [] },
+  'Do you know how the casualty numbers you\'ve seen in the news are actually counted?':
+    { tags: ['casualties', 'methodology'], gardens: [] },
+  'Have you compared more than one casualty count and looked at where they disagree?':
+    { tags: ['casualties', 'methodology'], gardens: [] },
+  'Do you know which group currently controls Gaza day to day?':
+    { tags: ['governance'], gardens: [] },
+  'Do you know what UNRWA is and what it does?':
+    { tags: ['institutions'], gardens: [] },
+  'Could you name the political coalition currently in power in Israel?':
+    { tags: ['governance'], gardens: [] },
+  'Could you name one hostage or one prisoner held in this war, by name?':
+    { tags: ['names'], gardens: [] },
+  'Do you know what the word "corridor" refers to in coverage of this war?':
+    { tags: ['terminology', 'geography'], gardens: [] },
+  'Have you sought out a news source that people around you would call biased, just to see what it says?':
+    { tags: ['sourcing', 'media-literacy'], gardens: [] },
+  'Could you explain what people mean by "the blockade," and roughly when it began?':
+    { tags: ['blockade', 'timeline'], gardens: [] },
+  'Has any international court or body ruled on part of this war, as far as you know?':
+    { tags: ['international-law'], gardens: [] },
+  'Have you read the actual text of a resolution or ruling about this conflict, rather than just a headline about it?':
+    { tags: ['primary-sources', 'international-law'], gardens: [] },
+  'Do you know what year outside powers first proposed dividing this land?':
+    { tags: ['history', 'timeline'], gardens: [] },
+  'Could you explain what "occupation" means as a legal term, apart from how it gets used in arguments?':
+    { tags: ['terminology', 'international-law'], gardens: [] },
+  'Have you fact-checked a claim from a source you already agree with, not just ones you don\'t?':
+    { tags: ['fact-checking', 'self-honesty'], gardens: [] },
+  'Could you describe, in a sentence, what "the Nakba" refers to?':
+    { tags: ['history', 'terminology'], gardens: [] },
+  'Could you describe, in a sentence, what "October 7" refers to?':
+    { tags: ['history', 'terminology'], gardens: [] },
+  'Do you know roughly how many hostages were taken on October 7, without looking it up?':
+    { tags: ['numbers'], gardens: [] },
+  'Do you know roughly how many people have died in this war, without looking it up?':
+    { tags: ['numbers', 'casualties'], gardens: [] },
+  'Have you watched footage from this war that the outlets you usually follow didn\'t show you?':
+    { tags: ['media-literacy'], gardens: [] },
+  'Do you know what "proportionality" means in the laws of war?':
+    { tags: ['terminology', 'international-law'], gardens: [] },
+  'Could you explain, in your own words, what a two-state solution actually proposes?':
+    { tags: ['solutions', 'terminology'], gardens: [] },
+  'Could you explain, in your own words, what a one-state solution actually proposes?':
+    { tags: ['solutions', 'terminology'], gardens: [] },
+  'Have you ever changed a factual claim you made about this war after checking it?':
+    { tags: ['fact-checking', 'self-honesty'], gardens: [] },
+  'Does where you get your news decide what you believe about Gaza?':
+    { tags: [], gardens: [] },
+  'Can you hold grief for both peoples at once?':
+    { tags: [], gardens: [] },
+  'Do you separate a people from their government?':
+    { tags: [], gardens: [] },
+  'Would you feel differently about this war if you knew someone living it?':
+    { tags: [], gardens: [] },
+  'Have you stayed quiet about this war to keep the peace somewhere in your life?':
+    { tags: [], gardens: [] },
+  'Does this war belong in your voting decisions?':
+    { tags: [], gardens: [] },
+  'Have you changed your mind about anything in this war since it began?':
+    { tags: [], gardens: [] },
+  'Do you believe peace there is possible in your lifetime?':
+    { tags: [], gardens: [] },
+  'Could anything change your mind about this war?':
+    { tags: [], gardens: [] },
+  'Is there a specific number that would make you feel truly safe?':
+    { tags: ['money', 'security', 'clarity'], gardens: [] },
+  'Does the amount you would need to feel safe keep moving as you get closer to it?':
+    { tags: ['money', 'desire', 'honesty'], gardens: [] },
+  'Could you cover a sudden emergency without panicking?':
+    { tags: ['money', 'security', 'resilience'], gardens: [] },
+  'Do you check your bank balance more when you\'re anxious?':
+    { tags: ['money', 'anxiety', 'habits'], gardens: [] },
+  'Have you avoided opening a bill because you were afraid to look?':
+    { tags: ['money', 'avoidance', 'fear'], gardens: [] },
+  'Has a number in your account ever changed your mood for a whole day?':
+    { tags: ['money', 'emotion', 'habits'], gardens: [] },
+  'Have you lost sleep over money this year?':
+    { tags: ['money', 'fear', 'sleep'], gardens: [] },
+  'Do you feel safer with money you can\'t easily touch or spend?':
+    { tags: ['money', 'security', 'habits'], gardens: [] },
+  'Would learning your exact net worth right now unsettle you?':
+    { tags: ['money', 'net-worth', 'honesty'], gardens: [] },
+  'Do you trust yourself to handle a financial emergency if one hit tomorrow?':
+    { tags: ['money', 'trust', 'security'], gardens: [] },
+  'Have you built a cushion of savings you\'ve never actually had to use?':
+    { tags: ['money', 'savings', 'patience'], gardens: [] },
+  'Do you believe you could lose everything and still be okay?':
+    { tags: ['money', 'resilience', 'courage'], gardens: [] },
+  'Do you compare your finances to how much other people have?':
+    { tags: ['money', 'comparison', 'honesty'], gardens: [] },
+  'Have you ever envied someone\'s spending in a way you\'d never admit out loud?':
+    { tags: ['money', 'envy', 'self-honesty'], gardens: [] },
+  'Does someone else\'s raise or bonus ever sting more than it should?':
+    { tags: ['money', 'envy', 'honesty'], gardens: [] },
+  'Do you know what your closest friends earn?':
+    { tags: ['money', 'friendship', 'curiosity'], gardens: [] },
+  'Would you feel proud showing someone your bank balance right now?':
+    { tags: ['money', 'vulnerability', 'honesty'], gardens: [] },
+  'Have you ever exaggerated your financial situation to seem more successful?':
+    { tags: ['money', 'status', 'honesty'], gardens: [] },
+  'Does a stranger\'s expensive purchase change how you see them?':
+    { tags: ['money', 'status', 'perception'], gardens: [] },
+  'Have you ever wanted something mainly because someone else had it?':
+    { tags: ['money', 'envy', 'desire'], gardens: [] },
+  'Do you feel behind when you see what people your age have?':
+    { tags: ['money', 'comparison', 'discomfort'], gardens: [] },
+  'Is your self-worth ever tied to your bank balance?':
+    { tags: ['money', 'self-worth', 'identity'], gardens: [] },
+  'Have you ever downplayed a purchase so you wouldn\'t seem better off than someone?':
+    { tags: ['money', 'status', 'vulnerability'], gardens: [] },
+  'Would you tell a close friend your exact salary if they asked?':
+    { tags: ['money', 'vulnerability', 'honesty'], gardens: [] },
+  'Do you believe hard work reliably leads to more money?':
+    { tags: ['money', 'work', 'belief'], gardens: [] },
+  'Have you ever taken a job mainly for the paycheck, not the work itself?':
+    { tags: ['money', 'work', 'honesty'], gardens: [] },
+  'Do you think luck plays a bigger role than effort in who ends up rich?':
+    { tags: ['money', 'luck', 'perspective'], gardens: [] },
+  'Have you ever resented how little your work pays compared to how hard it is?':
+    { tags: ['money', 'work', 'shadow'], gardens: [] },
+  'Do you believe the wealthiest people you know earned what they have?':
+    { tags: ['money', 'perspective', 'wealth'], gardens: [] },
+  'Would you take a real risk, with real odds of losing everything, for a shot at much more?':
+    { tags: ['money', 'risk', 'courage'], gardens: [] },
+  'Have you ever pushed yourself past a healthy limit chasing more money?':
+    { tags: ['money', 'work', 'grit'], gardens: [] },
+  'Do you think you\'re paid fairly for what you do?':
+    { tags: ['money', 'work', 'honesty'], gardens: [] },
+  'Have you ever asked for a raise you believed you deserved?':
+    { tags: ['money', 'work', 'courage'], gardens: [] },
+  'Have you ever done something you weren\'t proud of purely for a paycheck?':
+    { tags: ['money', 'work', 'shadow'], gardens: [] },
+  'Do you believe you could be significantly richer if you simply tried harder?':
+    { tags: ['money', 'belief', 'ambition'], gardens: [] },
+  'Would you take money from a source you don\'t respect?':
+    { tags: ['money', 'ethics', 'boundaries'], gardens: [] },
+  'Have you ever felt guilty after buying something you wanted?':
+    { tags: ['money', 'guilt', 'spending'], gardens: [] },
+  'Do your purchases say something true about who you are?':
+    { tags: ['money', 'identity', 'spending'], gardens: [] },
+  'Have you ever bought something specifically because you were sad?':
+    { tags: ['money', 'spending', 'shadow'], gardens: [] },
+  'Do you spend more freely on others than on yourself?':
+    { tags: ['money', 'generosity', 'spending'], gardens: [] },
+  'Have you ever hidden a purchase from someone close to you?':
+    { tags: ['money', 'honesty', 'spending'], gardens: [] },
+  'Have you ever bought something to impress someone who wasn\'t even paying attention?':
+    { tags: ['money', 'status', 'spending'], gardens: [] },
+  'Do you know roughly how much you spent last month?':
+    { tags: ['money', 'awareness', 'spending'], gardens: [] },
+  'Have you ever regretted a purchase you couldn\'t return?':
+    { tags: ['money', 'regret', 'spending'], gardens: [] },
+  'Do you treat yourself without guilt?':
+    { tags: ['money', 'permission', 'spending'], gardens: [] },
+  'Do you think about what a purchase says about you before you make it?':
+    { tags: ['money', 'reflection', 'spending'], gardens: [] },
+  'Have you ever spent money you didn\'t have to keep up appearances?':
+    { tags: ['money', 'status', 'debt'], gardens: [] },
+  'Have you ever talked yourself out of something you could actually afford?':
+    { tags: ['money', 'discipline', 'spending'], gardens: [] },
+  'Do you tip even when the service was mediocre?':
+    { tags: ['money', 'generosity', 'giving'], gardens: [] },
+  'Have you ever given money to family out of obligation rather than generosity?':
+    { tags: ['money', 'family', 'obligation'], gardens: [] },
+  'Do you believe people with more owe something to people with less?':
+    { tags: ['money', 'generosity', 'perspective'], gardens: [] },
+  'Have you ever lied about being unable to help financially?':
+    { tags: ['money', 'honesty', 'giving'], gardens: [] },
+  'Do you feel resentful when someone asks to borrow money?':
+    { tags: ['money', 'boundaries', 'honesty'], gardens: [] },
+  'Have you ever given more than you could comfortably afford?':
+    { tags: ['money', 'generosity', 'sacrifice'], gardens: [] },
+  'Do you keep track of money you\'ve lent to people you love?':
+    { tags: ['money', 'boundaries', 'relationships'], gardens: [] },
+  'Have you ever said yes to a request for money when you wanted to say no?':
+    { tags: ['money', 'boundaries', 'honesty'], gardens: [] },
+  'Do you give differently depending on who\'s watching?':
+    { tags: ['money', 'honesty', 'status'], gardens: [] },
+  'Do you believe you give enough, given what you have?':
+    { tags: ['money', 'generosity', 'truth'], gardens: [] },
+  'Would you split a bill evenly even if you ordered less than everyone else?':
+    { tags: ['money', 'fairness', 'boundaries'], gardens: [] },
+  'Do you feel a duty to support your family financially, whether or not you can?':
+    { tags: ['money', 'family', 'obligation'], gardens: [] },
+  'Could you ever have enough?':
+    { tags: [], gardens: [] },
+  'Do you believe there\'s exactly one person who could have made you truly happy?':
+    { tags: ['soulmates', 'beliefs'], gardens: [] },
+  'Have you ever felt like timing alone kept you from someone right for you?':
+    { tags: ['timing', 'near-misses'], gardens: [] },
+  'Do you think a dating app could actually find you the right person?':
+    { tags: ['dating', 'technology'], gardens: [] },
+  'Have you ever settled for someone because you were tired of looking?':
+    { tags: ['settling', 'honesty'], gardens: [] },
+  'Do you believe the right person appears at the right time, not before?':
+    { tags: ['timing', 'beliefs'], gardens: [] },
+  'Have you ever walked away from someone who might have been right for you?':
+    { tags: ['near-misses', 'regret'], gardens: [] },
+  'Do you think finding the right person takes more luck than effort?':
+    { tags: ['luck', 'beliefs'], gardens: [] },
+  'Have you ever stopped looking for love because you stopped believing you\'d find it?':
+    { tags: ['beliefs', 'hope'], gardens: [] },
+  'Do you believe two people can be right for each other at the wrong time?':
+    { tags: ['timing', 'beliefs'], gardens: [] },
+  'Have you ever chased someone who was never going to choose you back?':
+    { tags: ['honesty', 'love'], gardens: [] },
+  'Do you believe you have to lose the wrong person before you can find the right one?':
+    { tags: ['beliefs', 'growth'], gardens: [] },
+  'Is looking for the right person something you\'ve quietly given up on?':
+    { tags: ['beliefs', 'honesty'], gardens: [] },
+  'Do you believe love is a choice you make daily, not just a feeling?':
+    { tags: ['beliefs', 'commitment'], gardens: [] },
+  'Have you ever kept loving someone after the spark faded?':
+    { tags: ['love', 'honesty'], gardens: [] },
+  'Do you believe real love is supposed to feel exciting all the time?':
+    { tags: ['beliefs', 'expectations'], gardens: [] },
+  'Have you ever done the work of loving someone on a day you didn\'t feel like it?':
+    { tags: ['commitment', 'patience'], gardens: [] },
+  'Do you think boredom in a relationship means something is wrong?':
+    { tags: ['beliefs', 'relationships'], gardens: [] },
+  'Have you ever fallen out of love with someone slowly, without noticing at first?':
+    { tags: ['love', 'honesty'], gardens: [] },
+  'Do you believe you can fall back in love with the same person more than once?':
+    { tags: ['love', 'beliefs'], gardens: [] },
+  'Have you ever stayed with someone past the point you were still actively choosing them?':
+    { tags: ['commitment', 'honesty'], gardens: [] },
+  'Do you believe wanting out sometimes is normal, even in a good relationship?':
+    { tags: ['relationships', 'acceptance'], gardens: [] },
+  'Do you believe you owe a relationship your best effort, even on the hard days?':
+    { tags: ['commitment', 'discipline'], gardens: [] },
+  'Do you believe the right relationship should still take real, ongoing work?':
+    { tags: ['beliefs', 'commitment'], gardens: [] },
+  'Have you ever worked to become the kind of partner someone needed?':
+    { tags: ['growth', 'commitment'], gardens: [] },
+  'Do you believe how a couple fights matters more than how often they do?':
+    { tags: ['conflict', 'beliefs'], gardens: [] },
+  'Have you ever said something in an argument you couldn\'t take back?':
+    { tags: ['conflict', 'honesty'], gardens: [] },
+  'Have you ever gone to bed angry, on purpose?':
+    { tags: ['conflict', 'honesty'], gardens: [] },
+  'Is there something you\'ve never told a partner because you were afraid of the fight it would start?':
+    { tags: ['honesty', 'conflict'], gardens: [] },
+  'Do you believe a relationship with no visible conflict is hiding something?':
+    { tags: ['conflict', 'beliefs'], gardens: [] },
+  'Have you ever apologized first, even when you weren\'t sure you were wrong?':
+    { tags: ['conflict', 'reconciliation'], gardens: [] },
+  'Have you ever forgiven something in a relationship you once swore you wouldn\'t?':
+    { tags: ['forgiveness', 'conflict'], gardens: [] },
+  'Do you believe some arguments are really about something else entirely?':
+    { tags: ['conflict', 'beliefs'], gardens: [] },
+  'Have you ever broken a dealbreaker for the right person?':
+    { tags: ['conflict', 'honesty'], gardens: [] },
+  'Is there an argument from years ago that still bothers you when you think about it?':
+    { tags: ['conflict', 'memory'], gardens: [] },
+  'Have you ever kept score in a relationship, even quietly?':
+    { tags: ['conflict', 'honesty'], gardens: [] },
+  'Have you ever repaired something in a relationship you once thought was unfixable?':
+    { tags: ['reconciliation', 'growth'], gardens: [] },
+  'Do you believe you\'re a whole person without a partner?':
+    { tags: ['solitude', 'identity'], gardens: [] },
+  'Have you ever felt lonelier next to someone than you did alone?':
+    { tags: ['solitude', 'honesty'], gardens: [] },
+  'Have you ever stayed single because you preferred your own company?':
+    { tags: ['solitude', 'honesty'], gardens: [] },
+  'Do you believe wanting a partner is different from needing one?':
+    { tags: ['solitude', 'beliefs'], gardens: [] },
+  'Have you ever been afraid of who you\'d be if someone else stopped defining you?':
+    { tags: ['identity', 'fear'], gardens: [] },
+  'Do you believe you could build a full life alone, if it came to that?':
+    { tags: ['solitude', 'self-belief'], gardens: [] },
+  'Do you genuinely enjoy your own company these days?':
+    { tags: ['solitude', 'comfort'], gardens: [] },
+  'Have you ever used a relationship to avoid being alone with yourself?':
+    { tags: ['solitude', 'honesty'], gardens: [] },
+  'Do you believe some people are meant to be alone, and that it\'s not a tragedy?':
+    { tags: ['solitude', 'acceptance'], gardens: [] },
+  'Have you ever grieved a version of your life where you ended up with someone?':
+    { tags: ['solitude', 'grief'], gardens: [] },
+  'Have you ever felt more like yourself single than you did in a relationship?':
+    { tags: ['solitude', 'identity'], gardens: [] },
+  'Do you know how to comfort yourself without waiting for someone else to do it?':
+    { tags: ['solitude', 'self-care'], gardens: [] },
+  'Do you believe staying together long enough becomes its own kind of love?':
+    { tags: ['love', 'commitment'], gardens: [] },
+  'Have you ever watched a long relationship change into something neither person expected?':
+    { tags: ['relationships', 'growth'], gardens: [] },
+  'Do you believe you\'ll be a fundamentally different person in twenty years?':
+    { tags: ['growth', 'identity'], gardens: [] },
+  'Have you ever wondered if you and a partner were growing in different directions?':
+    { tags: ['relationships', 'honesty'], gardens: [] },
+  'Have you ever imagined who would be there at the very end of your life?':
+    { tags: ['mortality', 'love'], gardens: [] },
+  'Do you believe love can outlast the reason you first fell into it?':
+    { tags: ['love', 'beliefs'], gardens: [] },
+  'Do you believe companionship matters more than passion once you\'re older?':
+    { tags: ['relationships', 'beliefs'], gardens: [] },
+  'Have you ever pictured yourself old, with a specific person still beside you?':
+    { tags: ['love', 'mortality'], gardens: [] },
+  'Have you ever loved someone longer than you were sure it was working?':
+    { tags: ['honesty', 'commitment'], gardens: [] },
+  'Have you ever thought about who would grieve you the longest?':
+    { tags: ['mortality', 'legacy'], gardens: [] },
+  'Have you ever seen a couple decades in and still wanted what they have?':
+    { tags: ['relationships', 'wonder'], gardens: [] },
+  'Do you believe it\'s possible to know someone completely, even after decades together?':
+    { tags: ['relationships', 'beliefs'], gardens: [] },
+  'Do you believe in the one?':
+    { tags: [], gardens: [] },
+  'Were you raised inside a religious tradition, even loosely?':
+    { tags: ['upbringing', 'tradition'], gardens: [] },
+  'Do you still practice any part of the faith or tradition you were raised in?':
+    { tags: ['upbringing', 'practice'], gardens: [] },
+  'Have you kept a holiday going more for family than for belief?':
+    { tags: ['holidays', 'family'], gardens: [] },
+  'Have you told your family what you actually believe now?':
+    { tags: ['family', 'honesty'], gardens: [] },
+  'Would telling your family your real beliefs about God change how they see you?':
+    { tags: ['family', 'fear'], gardens: [] },
+  'Do you think your beliefs about God would surprise the person who raised you?':
+    { tags: ['upbringing', 'family'], gardens: [] },
+  'Did anyone in your childhood make it feel unsafe to say what you actually believed?':
+    { tags: ['upbringing', 'safety'], gardens: [] },
+  'Have you ever hidden what you truly believe about God to keep peace in a room?':
+    { tags: ['honesty', 'family'], gardens: [] },
+  'Have you ever rejected something you were taught about God and felt good about it?':
+    { tags: ['upbringing', 'courage'], gardens: [] },
+  'Do you feel any guilt about how different your beliefs are now from what you were raised with?':
+    { tags: ['guilt', 'upbringing'], gardens: [] },
+  'Have you gone through a religious rite of passage that didn\'t match what you actually believed at the time?':
+    { tags: ['ritual', 'upbringing'], gardens: [] },
+  'Do you think where you were born decided what you believe about God more than anything you\'ve reasoned through?':
+    { tags: ['upbringing', 'perspective'], gardens: [] },
+  'Have you ever lost a belief about God that you once held firmly?':
+    { tags: ['doubt', 'loss'], gardens: [] },
+  'Have you ever nearly believed something about God that you had always resisted?':
+    { tags: ['doubt', 'wonder'], gardens: [] },
+  'Have you ever prayed for something and not gotten it?':
+    { tags: ['prayer', 'disappointment'], gardens: [] },
+  'Does doubt ever visit you even when you feel most certain?':
+    { tags: ['doubt', 'certainty'], gardens: [] },
+  'Have you ever wanted to believe something about God you couldn\'t make yourself believe?':
+    { tags: ['doubt', 'longing'], gardens: [] },
+  'Have you ever caught yourself praying, even without being sure anyone was listening?':
+    { tags: ['prayer', 'doubt'], gardens: [] },
+  'Has a personal crisis ever tested what you believe about God?':
+    { tags: ['crisis', 'doubt'], gardens: [] },
+  'Have you ever envied someone else\'s certainty about God, whichever direction it pointed?':
+    { tags: ['envy', 'certainty'], gardens: [] },
+  'Do the questions about God that hit you at 3am feel different from the ones you have in daylight?':
+    { tags: ['doubt', 'night'], gardens: [] },
+  'Have you ever been afraid of what it would mean if you were wrong about God?':
+    { tags: ['fear', 'doubt'], gardens: [] },
+  'Has doubt ever felt like it betrayed your family, your community, or yourself?':
+    { tags: ['doubt', 'belonging'], gardens: [] },
+  'Would you bet money on what you currently believe about God?':
+    { tags: ['conviction', 'honesty'], gardens: [] },
+  'Do you think belief in evolution and belief in God can coexist in the same mind?':
+    { tags: ['science', 'evolution'], gardens: [] },
+  'Have you ever needed a scientific explanation before you\'d let yourself accept something as real?':
+    { tags: ['science', 'evidence'], gardens: [] },
+  'Do you think the universe needs an author to explain why anything exists at all?':
+    { tags: ['science', 'origins'], gardens: [] },
+  'Have you ever witnessed something you couldn\'t explain, and simply let it stay unexplained?':
+    { tags: ['mystery', 'science'], gardens: [] },
+  'Would a scientific explanation for something you\'d once called a miracle change how you feel about it?':
+    { tags: ['miracles', 'science'], gardens: [] },
+  'Is there a piece of evidence that would make you believe in God if you saw it?':
+    { tags: ['evidence', 'belief'], gardens: [] },
+  'Is there a piece of evidence that would make you stop believing in God if you saw it?':
+    { tags: ['evidence', 'doubt'], gardens: [] },
+  'Do you think science will ever fully settle the question of God?':
+    { tags: ['science', 'unanswerable'], gardens: [] },
+  'Have you ever changed your mind about a scientific fact because it clashed with what you believed?':
+    { tags: ['science', 'honesty'], gardens: [] },
+  'Does staring at the night sky ever change what you believe, even briefly?':
+    { tags: ['wonder', 'cosmos'], gardens: [] },
+  'Do you think a rigorous scientist can also be a devout believer?':
+    { tags: ['science', 'coexistence'], gardens: [] },
+  'Do you believe there are real questions science will never be equipped to answer?':
+    { tags: ['science', 'limits'], gardens: [] },
+  'Do you pray, in any form, on a regular basis?':
+    { tags: ['prayer', 'habit'], gardens: [] },
+  'Have you ever prayed in a hospital waiting room?':
+    { tags: ['prayer', 'crisis'], gardens: [] },
+  'Have you ever made a deal with God in a moment of panic?':
+    { tags: ['prayer', 'panic'], gardens: [] },
+  'Does gratitude feel different to you when you direct it at someone, versus at no one in particular?':
+    { tags: ['gratitude', 'prayer'], gardens: [] },
+  'Do you have a ritual, religious or not, that steadies you when things fall apart?':
+    { tags: ['ritual', 'comfort'], gardens: [] },
+  'Have you ever gone through the motions of a practice you didn\'t fully believe in?':
+    { tags: ['ritual', 'honesty'], gardens: [] },
+  'Do you feel like anyone or anything hears you when you pray?':
+    { tags: ['prayer', 'belief'], gardens: [] },
+  'Would you keep a spiritual practice even if you were certain no one was listening?':
+    { tags: ['ritual', 'intention'], gardens: [] },
+  'Have you ever felt most spiritual in a place with no religious symbols at all?':
+    { tags: ['spirituality', 'nature'], gardens: [] },
+  'Have you ever sat in a religious service that wasn\'t your own and felt something real there?':
+    { tags: ['interfaith', 'wonder'], gardens: [] },
+  'Have you ever asked for forgiveness from something bigger than yourself?':
+    { tags: ['forgiveness', 'prayer'], gardens: [] },
+  'Have you ever lit a candle, said a blessing, or performed a small ritual for someone who has died?':
+    { tags: ['ritual', 'grief'], gardens: [] },
+  'Do you belong to a religious community right now?':
+    { tags: ['community', 'belonging'], gardens: [] },
+  'Have you ever left a religious community while keeping the beliefs that brought you there?':
+    { tags: ['community', 'faith'], gardens: [] },
+  'Has a scandal involving religious leaders ever changed how you see faith itself?':
+    { tags: ['scandal', 'institution'], gardens: [] },
+  'Have you ever lost trust in a religious leader without losing your faith?':
+    { tags: ['clergy', 'trust'], gardens: [] },
+  'Could you belong to a religious community again after leaving one?':
+    { tags: ['community', 'return'], gardens: [] },
+  'Do you think organized religion does more good in the world than harm?':
+    { tags: ['institution', 'perspective'], gardens: [] },
+  'Have you ever found more meaning in a religious community\'s rituals than in its actual doctrine?':
+    { tags: ['ritual', 'doctrine'], gardens: [] },
+  'Would you raise a child inside a religious community even if you weren\'t sure you believed what it teaches?':
+    { tags: ['community', 'parenting'], gardens: [] },
+  'Have you ever felt like an outsider inside your own religious community?':
+    { tags: ['belonging', 'community'], gardens: [] },
+  'Do you think you could keep your faith if you never set foot in a religious building again?':
+    { tags: ['faith', 'institution'], gardens: [] },
+  'Is there a religious institution you respect even though you don\'t belong to it?':
+    { tags: ['respect', 'interfaith'], gardens: [] },
+  'Have you ever chosen not to affiliate with any religious institution specifically to protect your own faith?':
+    { tags: ['institution', 'faith'], gardens: [] },
+  'Do you think morality needs God to be real?':
+    { tags: ['morality', 'god'], gardens: [] },
+  'Would you behave differently if you knew for certain God existed?':
+    { tags: ['morality', 'certainty'], gardens: [] },
+  'Would you behave differently if you knew for certain God didn\'t exist?':
+    { tags: ['morality', 'certainty'], gardens: [] },
+  'Do you think a person\'s morality says more about them than their beliefs about God?':
+    { tags: ['morality', 'identity'], gardens: [] },
+  'Have you ever done the right thing mainly because you thought God was watching?':
+    { tags: ['morality', 'motivation'], gardens: [] },
+  'Do you think your conscience is something you were given, rather than something that evolved?':
+    { tags: ['conscience', 'origins'], gardens: [] },
+  'Have you ever held yourself to a moral standard you can\'t fully explain the origin of?':
+    { tags: ['morality', 'reflection'], gardens: [] },
+  'Would you still try to be a good person if you were certain no one, human or divine, was ever watching?':
+    { tags: ['morality', 'integrity'], gardens: [] },
+  'Does suffering in the world make it harder for you to believe what you believe about God?':
+    { tags: ['suffering', 'belief'], gardens: [] },
+  'Do you think people are basically good, independent of what they believe about God?':
+    { tags: ['morality', 'humanity'], gardens: [] },
+  'Have you ever judged someone\'s morals based on whether they believed in God?':
+    { tags: ['bias', 'morality'], gardens: [] },
+  'Do you think a person can find ultimate meaning in their life without believing in God?':
+    { tags: ['meaning', 'purpose'], gardens: [] },
+  'Do you believe in God?':
+    { tags: [], gardens: [] },
+  'Is there a job above yours that you actually want?':
+    { tags: ['ambition', 'career'], gardens: [] },
+  'Would you take a promotion that meant doing less of what you actually enjoy?':
+    { tags: ['ambition', 'decision-making', 'work'], gardens: [] },
+  'Do you know what winning looks like in the work you do?':
+    { tags: ['ambition', 'clarity', 'work'], gardens: [] },
+  'Have you ever turned down more responsibility on purpose?':
+    { tags: ['boundaries', 'ambition'], gardens: [] },
+  'Would you take a smaller role for a calmer life?':
+    { tags: ['priority', 'ambition', 'balance'], gardens: [] },
+  'Do you compare your progress to people who started where you did?':
+    { tags: ['ambition', 'comparison', 'honesty'], gardens: [] },
+  'Is there a ceiling you\'ve quietly stopped pushing against?':
+    { tags: ['ambition', 'honesty'], gardens: [] },
+  'Would you still want to rise if no one ever found out?':
+    { tags: ['ambition', 'identity'], gardens: [] },
+  'Would you trade a bigger title for more control over your own time?':
+    { tags: ['ambition', 'priority', 'time'], gardens: [] },
+  'Have you ever felt prouder of a title than of the work behind it?':
+    { tags: ['ambition', 'honesty', 'identity'], gardens: [] },
+  'Should work have to mean something?':
+    { tags: ['purpose', 'meaning', 'work'], gardens: [] },
+  'Would you be embarrassed to tell a stranger exactly what you do all day?':
+    { tags: ['honesty', 'identity', 'work'], gardens: [] },
+  'Do you believe the work itself should matter, not just the outcome?':
+    { tags: ['purpose', 'work'], gardens: [] },
+  'Would you still feel useful if what you do vanished tomorrow?':
+    { tags: ['identity', 'purpose'], gardens: [] },
+  'Do you need to believe in what you\'re doing to do it well?':
+    { tags: ['purpose', 'work'], gardens: [] },
+  'Have you ever felt more like yourself doing unpaid work than paid work?':
+    { tags: ['identity', 'purpose', 'work'], gardens: [] },
+  'Have you ever lied about what you do because the truth felt small?':
+    { tags: ['honesty', 'identity', 'work'], gardens: [] },
+  'Is there dignity in work you\'d never choose for yourself?':
+    { tags: ['purpose', 'perspective', 'work'], gardens: [] },
+  'Have you ever felt worthless on a day you got nothing done?':
+    { tags: ['self-worth', 'honesty', 'work'], gardens: [] },
+  'Are you proud of how you answer \'what do you do\'?':
+    { tags: ['identity', 'purpose'], gardens: [] },
+  'Has work taken something from you that you didn\'t agree to give?':
+    { tags: ['boundaries', 'burnout', 'work'], gardens: [] },
+  'Have you missed something important in someone else\'s life because of work?':
+    { tags: ['sacrifice', 'relationships', 'work'], gardens: [] },
+  'Has work ever cost you your health and you kept going anyway?':
+    { tags: ['burnout', 'health', 'honesty'], gardens: [] },
+  'Would the people who love you say work has taken too much of you?':
+    { tags: ['burnout', 'relationships', 'truth'], gardens: [] },
+  'Have you ever cried about work somewhere no one could see?':
+    { tags: ['burnout', 'vulnerability', 'work'], gardens: [] },
+  'Is there a relationship that\'s thinner because of what you gave to work?':
+    { tags: ['sacrifice', 'relationships', 'work'], gardens: [] },
+  'Would you recognize burnout in yourself before someone else pointed it out?':
+    { tags: ['burnout', 'clarity', 'self-awareness'], gardens: [] },
+  'Has work ever made you a worse partner, parent, or friend for a while?':
+    { tags: ['burnout', 'relationships', 'honesty'], gardens: [] },
+  'Have you skipped something that mattered to your health for something that didn\'t?':
+    { tags: ['health', 'boundaries', 'priority'], gardens: [] },
+  'Have you ever kept working past the point it was doing you any good?':
+    { tags: ['burnout', 'persistence', 'work'], gardens: [] },
+  'Do you believe a dream job actually exists?':
+    { tags: ['passion', 'work', 'truth'], gardens: [] },
+  'Has turning a hobby into work ever ruined it for you?':
+    { tags: ['passion', 'work', 'honesty'], gardens: [] },
+  'Would you risk loving something less by making it your job?':
+    { tags: ['passion', 'fear', 'work'], gardens: [] },
+  'Do you think \'do what you love\' is good advice?':
+    { tags: ['passion', 'perspective', 'work'], gardens: [] },
+  'Have you ever wished you could unknow how the thing you love actually gets made?':
+    { tags: ['passion', 'truth'], gardens: [] },
+  'Have you ever turned down paid work to keep something just for yourself?':
+    { tags: ['passion', 'boundaries'], gardens: [] },
+  'Do you think the perfect job is a myth sold to keep people striving?':
+    { tags: ['ambition', 'truth', 'work'], gardens: [] },
+  'Has a job ever made you resent something you used to enjoy?':
+    { tags: ['passion', 'honesty', 'work'], gardens: [] },
+  'Would you take a pay cut to do work you actually loved?':
+    { tags: ['passion', 'money', 'decision-making'], gardens: [] },
+  'Is there a craft you keep just as play, on purpose?':
+    { tags: ['passion', 'boundaries', 'play'], gardens: [] },
+  'Have you ever drafted a resignation in your head, word for word?':
+    { tags: ['quitting', 'honesty', 'work'], gardens: [] },
+  'Do you fantasize about quitting more than you\'d admit out loud?':
+    { tags: ['quitting', 'honesty'], gardens: [] },
+  'Is there a number that would make you walk away tomorrow?':
+    { tags: ['quitting', 'money', 'clarity'], gardens: [] },
+  'Have you stayed in a job only because leaving felt scarier than staying?':
+    { tags: ['quitting', 'fear', 'work'], gardens: [] },
+  'Do you know exactly what would make you finally quit?':
+    { tags: ['quitting', 'clarity'], gardens: [] },
+  'Have you ever rehearsed the conversation where you tell someone you\'re done?':
+    { tags: ['quitting', 'honesty'], gardens: [] },
+  'Would you quit today if you knew you\'d land on your feet?':
+    { tags: ['quitting', 'fear', 'decision-making'], gardens: [] },
+  'Have you ever quit something and immediately known it was right?':
+    { tags: ['quitting', 'truth'], gardens: [] },
+  'Is there something you\'re waiting for before you\'ll let yourself leave?':
+    { tags: ['quitting', 'clarity', 'fear'], gardens: [] },
+  'Have you ever talked yourself out of quitting when you probably should have?':
+    { tags: ['quitting', 'honesty'], gardens: [] },
+  'Would you keep working if you never had to?':
+    { tags: [], gardens: [] },
+  'Is there a show you rewatch and enjoy every time, snob opinions be damned?':
+    { tags: ['television', 'guilty-pleasures', 'comfort'], gardens: [] },
+  'Do you think "guilty pleasure" is a real category?':
+    { tags: ['taste', 'guilt', 'self-perception'], gardens: [] },
+  'Have you ever turned off a song fast because someone walked in?':
+    { tags: ['music', 'guilty-pleasures', 'privacy'], gardens: [] },
+  'Would you buy a book with an embarrassing cover in public?':
+    { tags: ['books', 'guilt', 'self-perception'], gardens: [] },
+  'Do you feel the need to justify liking something before you admit you like it?':
+    { tags: ['taste', 'self-perception', 'guilt'], gardens: [] },
+  'Have you ever lied about loving something popular, just to seem above it?':
+    { tags: ['taste', 'identity', 'guilt'], gardens: [] },
+  'Is the thing you\'re most embarrassed to love also one of the things you love the most?':
+    { tags: ['guilty-pleasures', 'guilt', 'self-perception'], gardens: [] },
+  'Would your guilty pleasure survive becoming everyone\'s favorite?':
+    { tags: ['guilty-pleasures', 'fandom', 'identity'], gardens: [] },
+  'Do you keep any favorite things secret from people whose opinion you care about?':
+    { tags: ['privacy', 'guilt', 'identity'], gardens: [] },
+  'Have you ever apologized before recommending something you love?':
+    { tags: ['taste', 'guilt', 'playful'], gardens: [] },
+  'Would you judge a first date by their coffee order?':
+    { tags: ['dating', 'food', 'first-impressions'], gardens: [] },
+  'Have you side-eyed someone\'s bookshelf or record collection when visiting their home?':
+    { tags: ['books', 'music', 'home'], gardens: [] },
+  'Do you feel a quiet thrill when someone likes something you introduced them to first?':
+    { tags: ['taste', 'self-image', 'connection'], gardens: [] },
+  'Have you gone quiet about loving something the moment it got popular?':
+    { tags: ['fandom', 'self-image', 'identity'], gardens: [] },
+  'Does having no opinion feel safer to you than having a bad one?':
+    { tags: ['taste', 'self-perception', 'fear'], gardens: [] },
+  'Do you soften your opinion of something once you learn someone you respect loves it?':
+    { tags: ['taste', 'self-perception', 'trust'], gardens: [] },
+  'Have you ever picked a restaurant to impress someone rather than to actually eat well?':
+    { tags: ['dining', 'food', 'self-image'], gardens: [] },
+  'Do you perform having good taste more than you actually feel it?':
+    { tags: ['taste', 'identity', 'self-image'], gardens: [] },
+  'Have you ever lost a little respect for someone over what they ordered?':
+    { tags: ['food', 'dining', 'judgment'], gardens: [] },
+  'Do you trust your first impression of someone\'s taste more than getting to know them?':
+    { tags: ['taste', 'first-impressions', 'judgment'], gardens: [] },
+  'Would your taste survive if you deleted every recommendation algorithm you use?':
+    { tags: ['taste', 'identity'], gardens: [] },
+  'Is there a favorite of yours you can trace directly back to a parent or sibling?':
+    { tags: ['inheritance', 'family', 'identity'], gardens: [] },
+  'Have you ever adopted a favorite thing just because someone you admired loved it?':
+    { tags: ['taste', 'identity', 'self-perception'], gardens: [] },
+  'Would you know your own taste if no one was ever going to see it?':
+    { tags: ['taste', 'identity', 'privacy'], gardens: [] },
+  'Has an algorithm ever introduced you to a new favorite before a person did?':
+    { tags: ['taste', 'music', 'movies'], gardens: [] },
+  'Do you think most of what you like, you\'d have found on your own eventually?':
+    { tags: ['taste', 'identity'], gardens: [] },
+  'Have you ever kept liking something specifically to prove it wasn\'t just a phase?':
+    { tags: ['taste', 'identity', 'self-perception'], gardens: [] },
+  'Would you still call it your taste if a machine predicted it before you felt it?':
+    { tags: ['taste', 'identity'], gardens: [] },
+  'Do you think the people closest to you shaped more of your taste than you did?':
+    { tags: ['taste', 'family', 'identity'], gardens: [] },
+  'Is there a taste of yours you\'ve never actually questioned where it came from?':
+    { tags: ['taste', 'identity', 'self-perception'], gardens: [] },
+  'Would a truly terrible taste in home decor ever be a dealbreaker for you?':
+    { tags: ['home', 'decor', 'relationships'], gardens: [] },
+  'Have you ever lost interest in someone after learning their favorite book?':
+    { tags: ['books', 'dating', 'judgment'], gardens: [] },
+  'Does someone\'s taste in food tell you something real about who they are?':
+    { tags: ['food', 'character', 'taste'], gardens: [] },
+  'Have you ever been more attracted to someone because of what they were reading?':
+    { tags: ['books', 'attraction', 'dating'], gardens: [] },
+  'Does a person\'s style tell you something true about their character?':
+    { tags: ['style', 'character', 'judgment'], gardens: [] },
+  'Would finding out someone hates your favorite thing change how you see them?':
+    { tags: ['taste', 'relationships', 'identity'], gardens: [] },
+  'Have you ever ended things with someone partly over taste, even if you wouldn\'t admit it out loud?':
+    { tags: ['relationships', 'taste', 'honesty'], gardens: [] },
+  'Do you think you can actually tell someone\'s character from their favorite show?':
+    { tags: ['television', 'character', 'judgment'], gardens: [] },
+  'Is there a taste difference you know would end a relationship for you?':
+    { tags: ['relationships', 'taste', 'decision'], gardens: [] },
+  'Does loving the same "bad" thing as someone else make you feel closer to them?':
+    { tags: ['connection', 'guilty-pleasures', 'relationships'], gardens: [] },
+  'Is there such a thing as bad taste?':
+    { tags: [], gardens: [] },
 
 };
 

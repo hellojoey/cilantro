@@ -1,0 +1,473 @@
+{
+  "id": "theone",
+  "name": "Do You Believe in the One?",
+  "description": "Every love song is a theory. Which one is yours?",
+  "icon": "💘",
+  "color": "#DB2777",
+  "seedCost": 250,
+  "tier": 2,
+  "root": {
+    "id": "theone-root",
+    "text": "Do you believe in the one?",
+    "vibe": "intuition",
+    "difficulty": 3
+  },
+  "branches": [
+    {
+      "key": "finding",
+      "name": "the finding",
+      "items": [
+        {
+          "id": "theone-seed-01",
+          "contentType": "question",
+          "text": "Do you believe there's exactly one person who could have made you truly happy?",
+          "vibe": "intuition",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-02",
+          "contentType": "question",
+          "text": "Have you ever felt like timing alone kept you from someone right for you?",
+          "vibe": "reflection",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-03",
+          "contentType": "question",
+          "text": "Do you think a dating app could actually find you the right person?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-04",
+          "contentType": "question",
+          "text": "Have you ever settled for someone because you were tired of looking?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-05",
+          "contentType": "question",
+          "text": "Do you believe the right person appears at the right time, not before?",
+          "vibe": "intuition",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-06",
+          "contentType": "question",
+          "text": "Have you ever walked away from someone who might have been right for you?",
+          "vibe": "reflection",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-07",
+          "contentType": "question",
+          "text": "Do you think finding the right person takes more luck than effort?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-08",
+          "contentType": "question",
+          "text": "Have you ever stopped looking for love because you stopped believing you'd find it?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-09",
+          "contentType": "question",
+          "text": "Do you believe two people can be right for each other at the wrong time?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-10",
+          "contentType": "question",
+          "text": "Have you ever chased someone who was never going to choose you back?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-11",
+          "contentType": "question",
+          "text": "Do you believe you have to lose the wrong person before you can find the right one?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-12",
+          "contentType": "question",
+          "text": "Is looking for the right person something you've quietly given up on?",
+          "vibe": "honesty",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "keeping",
+      "name": "the keeping",
+      "items": [
+        {
+          "id": "theone-seed-13",
+          "contentType": "question",
+          "text": "Do you believe love is a choice you make daily, not just a feeling?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-14",
+          "contentType": "question",
+          "text": "Have you ever kept loving someone after the spark faded?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-15",
+          "contentType": "question",
+          "text": "Do you believe real love is supposed to feel exciting all the time?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-16",
+          "contentType": "question",
+          "text": "Have you ever done the work of loving someone on a day you didn't feel like it?",
+          "vibe": "patience",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-17",
+          "contentType": "question",
+          "text": "Do you think boredom in a relationship means something is wrong?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-18",
+          "contentType": "question",
+          "text": "Have you ever fallen out of love with someone slowly, without noticing at first?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-19",
+          "contentType": "question",
+          "text": "Do you believe you can fall back in love with the same person more than once?",
+          "vibe": "intuition",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-20",
+          "contentType": "question",
+          "text": "Have you ever stayed with someone past the point you were still actively choosing them?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-21",
+          "contentType": "question",
+          "text": "Do you believe wanting out sometimes is normal, even in a good relationship?",
+          "vibe": "acceptance",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-22",
+          "contentType": "question",
+          "text": "Do you believe you owe a relationship your best effort, even on the hard days?",
+          "vibe": "discipline",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-23",
+          "contentType": "question",
+          "text": "Do you believe the right relationship should still take real, ongoing work?",
+          "vibe": "perspective",
+          "difficulty": 1
+        },
+        {
+          "id": "theone-seed-24",
+          "contentType": "question",
+          "text": "Have you ever worked to become the kind of partner someone needed?",
+          "vibe": "growth",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "fights",
+      "name": "the fights",
+      "items": [
+        {
+          "id": "theone-seed-25",
+          "contentType": "question",
+          "text": "Do you believe how a couple fights matters more than how often they do?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-26",
+          "contentType": "question",
+          "text": "Have you ever said something in an argument you couldn't take back?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-27",
+          "contentType": "question",
+          "text": "Have you ever gone to bed angry, on purpose?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-28",
+          "contentType": "question",
+          "text": "Is there something you've never told a partner because you were afraid of the fight it would start?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-29",
+          "contentType": "question",
+          "text": "Do you believe a relationship with no visible conflict is hiding something?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-30",
+          "contentType": "question",
+          "text": "Have you ever apologized first, even when you weren't sure you were wrong?",
+          "vibe": "humility",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-31",
+          "contentType": "question",
+          "text": "Have you ever forgiven something in a relationship you once swore you wouldn't?",
+          "vibe": "forgiveness",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-32",
+          "contentType": "question",
+          "text": "Do you believe some arguments are really about something else entirely?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-33",
+          "contentType": "question",
+          "text": "Have you ever broken a dealbreaker for the right person?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-34",
+          "contentType": "question",
+          "text": "Is there an argument from years ago that still bothers you when you think about it?",
+          "vibe": "memory",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-35",
+          "contentType": "question",
+          "text": "Have you ever kept score in a relationship, even quietly?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-36",
+          "contentType": "question",
+          "text": "Have you ever repaired something in a relationship you once thought was unfixable?",
+          "vibe": "growth",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "alone",
+      "name": "the alone",
+      "items": [
+        {
+          "id": "theone-seed-37",
+          "contentType": "question",
+          "text": "Do you believe you're a whole person without a partner?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-38",
+          "contentType": "question",
+          "text": "Have you ever felt lonelier next to someone than you did alone?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-39",
+          "contentType": "question",
+          "text": "Have you ever stayed single because you preferred your own company?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-40",
+          "contentType": "question",
+          "text": "Do you believe wanting a partner is different from needing one?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-41",
+          "contentType": "question",
+          "text": "Have you ever been afraid of who you'd be if someone else stopped defining you?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-42",
+          "contentType": "question",
+          "text": "Do you believe you could build a full life alone, if it came to that?",
+          "vibe": "intuition",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-43",
+          "contentType": "question",
+          "text": "Do you genuinely enjoy your own company these days?",
+          "vibe": "solitude",
+          "difficulty": 1
+        },
+        {
+          "id": "theone-seed-44",
+          "contentType": "question",
+          "text": "Have you ever used a relationship to avoid being alone with yourself?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-45",
+          "contentType": "question",
+          "text": "Do you believe some people are meant to be alone, and that it's not a tragedy?",
+          "vibe": "acceptance",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-46",
+          "contentType": "question",
+          "text": "Have you ever grieved a version of your life where you ended up with someone?",
+          "vibe": "reflection",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-47",
+          "contentType": "question",
+          "text": "Have you ever felt more like yourself single than you did in a relationship?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-48",
+          "contentType": "question",
+          "text": "Do you know how to comfort yourself without waiting for someone else to do it?",
+          "vibe": "selfcare",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "longgame",
+      "name": "the long game",
+      "items": [
+        {
+          "id": "theone-longgame-a5",
+          "contentType": "question",
+          "text": "Do you believe staying together long enough becomes its own kind of love?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-50",
+          "contentType": "question",
+          "text": "Have you ever watched a long relationship change into something neither person expected?",
+          "vibe": "reflection",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-51",
+          "contentType": "question",
+          "text": "Do you believe you'll be a fundamentally different person in twenty years?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-52",
+          "contentType": "question",
+          "text": "Have you ever wondered if you and a partner were growing in different directions?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-53",
+          "contentType": "question",
+          "text": "Have you ever imagined who would be there at the very end of your life?",
+          "vibe": "mortality",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-54",
+          "contentType": "question",
+          "text": "Do you believe love can outlast the reason you first fell into it?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-55",
+          "contentType": "question",
+          "text": "Do you believe companionship matters more than passion once you're older?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-56",
+          "contentType": "question",
+          "text": "Have you ever pictured yourself old, with a specific person still beside you?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "theone-seed-57",
+          "contentType": "question",
+          "text": "Have you ever loved someone longer than you were sure it was working?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-58",
+          "contentType": "question",
+          "text": "Have you ever thought about who would grieve you the longest?",
+          "vibe": "mortality",
+          "difficulty": 3
+        },
+        {
+          "id": "theone-seed-59",
+          "contentType": "question",
+          "text": "Have you ever seen a couple decades in and still wanted what they have?",
+          "vibe": "wonder",
+          "difficulty": 1
+        },
+        {
+          "id": "theone-seed-60",
+          "contentType": "question",
+          "text": "Do you believe it's possible to know someone completely, even after decades together?",
+          "vibe": "perspective",
+          "difficulty": 2
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "love",
+    "relationships",
+    "connection",
+    "dating"
+  ]
+}

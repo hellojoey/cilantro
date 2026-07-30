@@ -1,9 +1,10 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useNavigate, useParams, Link, Navigate } from 'react-router-dom';
 import { useCilantro } from '../context/CilantroContext';
-import { gardens } from '../data/questions';
+import { gardens, questions } from '../data/questions';
+import { getQuestionMeta } from '../data/questionMeta';
 import { getPostsByTopic } from '../data/blog';
-import { firstUnansweredIndex } from '../utils/gardenCoverage';
+import { nextUnansweredIndex, joinedFromBank, joinedLabel } from '../utils/gardenCoverage';
 import { gardenVerdict } from '../utils/gardenVerdict';
 import GardenContentCard from './GardenContentCard';
 
@@ -45,19 +46,35 @@ function GardenView({ gardenId }) {
   const nonEmptyBranches = garden ? garden.branches.filter((b) => b.items.length > 0) : [];
   const hasOverview = garden ? (Boolean(garden.root) || nonEmptyBranches.length > 1) : false;
 
+  // Where a rootless single-branch garden opens. -1 means its one branch is
+  // already fully covered (possible now that garden questions also come up in
+  // free play), so it opens on the overview instead of re-asking item one.
+  const soloStart =
+    !hasOverview && garden && nonEmptyBranches[0]
+      ? nextUnansweredIndex(nonEmptyBranches[0], getGardenCoverage(garden.id).answeredIds)
+      : -1;
+  const opensInFlow = !hasOverview && soloStart !== -1;
+
   // view: 'overview' | 'flow' | 'root-readback' | 'root-question' | 'root-closing'
-  const [view, setView] = useState(hasOverview ? 'overview' : 'flow');
+  const [view, setView] = useState(opensInFlow ? 'flow' : 'overview');
   const [branchKey, setBranchKey] = useState(() =>
-    hasOverview ? null : (nonEmptyBranches[0]?.key ?? null)
+    opensInFlow ? (nonEmptyBranches[0]?.key ?? null) : null
   );
-  const [index, setIndex] = useState(() => {
-    if (hasOverview || !nonEmptyBranches[0] || !garden) return 0;
-    return firstUnansweredIndex(nonEmptyBranches[0], getGardenCoverage(garden.id).answeredIds);
-  });
+  const [index, setIndex] = useState(() => (opensInFlow ? soloStart : 0));
   const [localTransitioning, setLocalTransitioning] = useState(false);
   // Revisiting an already-answered root shows the branch readback alongside the
   // closing line; the fresh post-answer screen lands on just the closing punch.
   const [rootRevisit, setRootRevisit] = useState(false);
+
+  // Bank questions that share this garden's topic tags — the garden's territory
+  // beyond its authored arc. Informational: it never enters the branch/root math.
+  const joined = useMemo(
+    () =>
+      garden
+        ? joinedFromBank(garden, questions, getQuestionMeta, answers)
+        : { total: 0, answered: 0, examples: [] },
+    [garden, answers]
+  );
 
   // Guard: unknown garden id → redirect back to the gardens list.
   if (!garden) {
@@ -94,14 +111,18 @@ function GardenView({ gardenId }) {
       </Link>
     ) : null;
 
+  const joinedLine = joinedLabel(joined);
+
   const activeBranch = branchKey ? garden.branches.find((b) => b.key === branchKey) : null;
 
   // ── Navigation helpers ──
   const enterBranch = (key) => {
     const branch = garden.branches.find((b) => b.key === key);
     if (!branch || branch.items.length === 0) return;
+    const start = nextUnansweredIndex(branch, coverage.answeredIds);
+    if (start === -1) return; // nothing left here — the overview already says so
     setBranchKey(key);
-    setIndex(firstUnansweredIndex(branch, coverage.answeredIds));
+    setIndex(start);
     setView('flow');
   };
 
@@ -116,12 +137,17 @@ function GardenView({ gardenId }) {
     }
   };
 
+  // Step to the next item this branch still owes, not simply the next in line:
+  // anything already answered — here or out in the free-play rotation — is
+  // stepped over, so the flow can never append a duplicate answer row.
   const advanceInFlow = () => {
-    if (!activeBranch || index >= activeBranch.items.length - 1) {
+    if (!activeBranch) {
       leaveFlow();
-    } else {
-      setIndex((i) => i + 1);
+      return;
     }
+    const next = nextUnansweredIndex(activeBranch, coverage.answeredIds, index + 1);
+    if (next === -1) leaveFlow();
+    else setIndex(next);
   };
 
   // ── Flow handlers (card advances keep the 400/300ms beat) ──
@@ -182,6 +208,10 @@ function GardenView({ gardenId }) {
     }
     const branchTotal = activeBranch.items.length;
     const currentItem = activeBranch.items[index];
+    if (!currentItem) {
+      // Defensive: the branch emptied out from under the flow.
+      return <Navigate to="/gardens" replace />;
+    }
     const progress = ((index + 1) / branchTotal) * 100;
 
     return (
@@ -428,6 +458,13 @@ function GardenView({ gardenId }) {
               {overallDone}/{overallTotal}
             </span>
           </div>
+
+          {/* The garden's reach into the bank. Deliberately quiet, and outside
+              the ratio above: the arc you close is the authored one. */}
+          {joinedLine && (
+            <p className="mt-2 text-[11px] text-sub opacity-70 retint">{joinedLine}</p>
+          )}
+
           {notesLink && <div className="mt-3">{notesLink}</div>}
 
           {/* Branch waypoints (empty branches hidden) */}

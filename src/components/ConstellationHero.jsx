@@ -154,7 +154,7 @@ function HeroStat({ value, suffix, label }) {
 }
 
 export default function ConstellationHero({ onSignOut }) {
-  const { answers, user, dailyStreak, gardens } = useCilantro();
+  const { answers, user, dailyStreak, gardens, getGardenCoverage } = useCilantro();
   const [selectedId, setSelectedId] = useState(null);
   const boxRef = useRef(null);
   const { width: W, height: H } = useMeasuredBox(boxRef);
@@ -186,13 +186,16 @@ export default function ConstellationHero({ onSignOut }) {
   // Gardens the user has actually explored (started or completed). Only current
   // gardens count — stale garden_states rows for retired gardens must not
   // inflate the total.
-  // Derived from answers, not the legacy gardenCompletions counter — answers
+  // Derived from coverage, not the legacy gardenCompletions counter — answers
   // are the cross-device source of truth (garden-roots principle), and stale
   // ids from retired gardens can't inflate the count because only current
-  // gardens are checked.
-  const gardensExplored = (gardens || []).filter((g) =>
-    answers.some((a) => a.gardenId === g.id)
-  ).length;
+  // gardens are checked. Coverage rather than a raw gardenId scan because a
+  // garden question can now be answered out in the free-play rotation: that
+  // answer carries no gardenId, and it still means you have been in this garden.
+  const gardensExplored = (gardens || []).filter((g) => {
+    const c = getGardenCoverage(g.id);
+    return Boolean(c && (c.answered > 0 || c.rootAnswer));
+  }).length;
 
   const memberSince = user?.memberSince
     ? new Date(user.memberSince).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })

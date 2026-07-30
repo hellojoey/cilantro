@@ -9,6 +9,7 @@ import {
   filterWall,
   gardenProgress,
 } from '../utils/wallData';
+import { joinedFromBank } from '../utils/gardenCoverage';
 import PageShell from './PageShell';
 import Shelf from './wall/Shelf';
 import WallSearch from './wall/WallSearch';
@@ -56,6 +57,14 @@ export default function Gardens() {
     () => closeToClosing(gardens, getGardenCoverage, CLOSING_THRESHOLD),
     [getGardenCoverage]
   );
+
+  // Each garden's reach into the bank, by shared topic tag. Kept separate from
+  // progressById: this count is context, never part of a garden's percentage.
+  const joinedById = useMemo(() => {
+    const map = {};
+    for (const g of gardens) map[g.id] = joinedFromBank(g, questions, getQuestionMeta, answers);
+    return map;
+  }, [answers]);
 
   // One query, every shelf.
   const filtered = useMemo(() => filterWall(query, gardens, topics), [query, topics]);
@@ -107,6 +116,7 @@ export default function Gardens() {
                     key={garden.id}
                     garden={garden}
                     progress={progressById[garden.id] || gardenProgress(garden, null)}
+                    joined={joinedById[garden.id] || null}
                     index={i}
                   />
                 ))}

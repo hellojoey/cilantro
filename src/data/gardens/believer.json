@@ -1,0 +1,563 @@
+{
+  "id": "believer",
+  "name": "The Believer",
+  "description": "Every easy question before the only hard one.",
+  "icon": "🙏",
+  "color": "#8B6F47",
+  "seedCost": 350,
+  "tier": 3,
+  "root": {
+    "id": "believer-root",
+    "text": "Do you believe in God?",
+    "vibe": "truth",
+    "difficulty": 3
+  },
+  "branches": [
+    {
+      "key": "raising",
+      "name": "the raising",
+      "items": [
+        {
+          "id": "believer-raising-1",
+          "contentType": "question",
+          "text": "Were you raised inside a religious tradition, even loosely?",
+          "vibe": "identity",
+          "difficulty": 1
+        },
+        {
+          "id": "believer-raising-2",
+          "contentType": "question",
+          "text": "Do you still practice any part of the faith or tradition you were raised in?",
+          "vibe": "identity",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-3",
+          "contentType": "question",
+          "text": "Have you kept a holiday going more for family than for belief?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-4",
+          "contentType": "question",
+          "text": "Have you told your family what you actually believe now?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-raising-5",
+          "contentType": "question",
+          "text": "Would telling your family your real beliefs about God change how they see you?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-raising-6",
+          "contentType": "question",
+          "text": "Do you think your beliefs about God would surprise the person who raised you?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-7",
+          "contentType": "question",
+          "text": "Did anyone in your childhood make it feel unsafe to say what you actually believed?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-raising-8",
+          "contentType": "question",
+          "text": "Have you ever hidden what you truly believe about God to keep peace in a room?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-9",
+          "contentType": "question",
+          "text": "Have you ever rejected something you were taught about God and felt good about it?",
+          "vibe": "courage",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-10",
+          "contentType": "question",
+          "text": "Do you feel any guilt about how different your beliefs are now from what you were raised with?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-raising-11",
+          "contentType": "question",
+          "text": "Have you gone through a religious rite of passage that didn't match what you actually believed at the time?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-raising-12",
+          "contentType": "question",
+          "text": "Do you think where you were born decided what you believe about God more than anything you've reasoned through?",
+          "vibe": "perspective",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "doubt",
+      "name": "the doubt",
+      "items": [
+        {
+          "id": "believer-doubt-1",
+          "contentType": "question",
+          "text": "Have you ever lost a belief about God that you once held firmly?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-2",
+          "contentType": "question",
+          "text": "Have you ever nearly believed something about God that you had always resisted?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-3",
+          "contentType": "question",
+          "text": "Have you ever prayed for something and not gotten it?",
+          "vibe": "solace",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-doubt-4",
+          "contentType": "question",
+          "text": "Does doubt ever visit you even when you feel most certain?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-5",
+          "contentType": "question",
+          "text": "Have you ever wanted to believe something about God you couldn't make yourself believe?",
+          "vibe": "vulnerability",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-6",
+          "contentType": "question",
+          "text": "Have you ever caught yourself praying, even without being sure anyone was listening?",
+          "vibe": "vulnerability",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-doubt-7",
+          "contentType": "question",
+          "text": "Has a personal crisis ever tested what you believe about God?",
+          "vibe": "discomfort",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-8",
+          "contentType": "question",
+          "text": "Have you ever envied someone else's certainty about God, whichever direction it pointed?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-doubt-9",
+          "contentType": "question",
+          "text": "Do the questions about God that hit you at 3am feel different from the ones you have in daylight?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-doubt-10",
+          "contentType": "question",
+          "text": "Have you ever been afraid of what it would mean if you were wrong about God?",
+          "vibe": "fear",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-11",
+          "contentType": "question",
+          "text": "Has doubt ever felt like it betrayed your family, your community, or yourself?",
+          "vibe": "wounds",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-doubt-12",
+          "contentType": "question",
+          "text": "Would you bet money on what you currently believe about God?",
+          "vibe": "honesty",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "science",
+      "name": "the science",
+      "items": [
+        {
+          "id": "believer-science-1",
+          "contentType": "question",
+          "text": "Do you think belief in evolution and belief in God can coexist in the same mind?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-2",
+          "contentType": "question",
+          "text": "Have you ever needed a scientific explanation before you'd let yourself accept something as real?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-3",
+          "contentType": "question",
+          "text": "Do you think the universe needs an author to explain why anything exists at all?",
+          "vibe": "wonder",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-science-4",
+          "contentType": "question",
+          "text": "Have you ever witnessed something you couldn't explain, and simply let it stay unexplained?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-5",
+          "contentType": "question",
+          "text": "Would a scientific explanation for something you'd once called a miracle change how you feel about it?",
+          "vibe": "truth",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-6",
+          "contentType": "question",
+          "text": "Is there a piece of evidence that would make you believe in God if you saw it?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-science-7",
+          "contentType": "question",
+          "text": "Is there a piece of evidence that would make you stop believing in God if you saw it?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-science-8",
+          "contentType": "question",
+          "text": "Do you think science will ever fully settle the question of God?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-science-9",
+          "contentType": "question",
+          "text": "Have you ever changed your mind about a scientific fact because it clashed with what you believed?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-10",
+          "contentType": "question",
+          "text": "Does staring at the night sky ever change what you believe, even briefly?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-science-11",
+          "contentType": "question",
+          "text": "Do you think a rigorous scientist can also be a devout believer?",
+          "vibe": "perspective",
+          "difficulty": 1
+        },
+        {
+          "id": "believer-science-12",
+          "contentType": "question",
+          "text": "Do you believe there are real questions science will never be equipped to answer?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "practice",
+      "name": "the practice",
+      "items": [
+        {
+          "id": "believer-practice-1",
+          "contentType": "question",
+          "text": "Do you pray, in any form, on a regular basis?",
+          "vibe": "intention",
+          "difficulty": 1
+        },
+        {
+          "id": "believer-practice-2",
+          "contentType": "question",
+          "text": "Have you ever prayed in a hospital waiting room?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-3",
+          "contentType": "question",
+          "text": "Have you ever made a deal with God in a moment of panic?",
+          "vibe": "fear",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-4",
+          "contentType": "question",
+          "text": "Does gratitude feel different to you when you direct it at someone, versus at no one in particular?",
+          "vibe": "gratitude",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-5",
+          "contentType": "question",
+          "text": "Do you have a ritual, religious or not, that steadies you when things fall apart?",
+          "vibe": "comfort",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-6",
+          "contentType": "question",
+          "text": "Have you ever gone through the motions of a practice you didn't fully believe in?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-7",
+          "contentType": "question",
+          "text": "Do you feel like anyone or anything hears you when you pray?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-practice-8",
+          "contentType": "question",
+          "text": "Would you keep a spiritual practice even if you were certain no one was listening?",
+          "vibe": "intention",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-practice-9",
+          "contentType": "question",
+          "text": "Have you ever felt most spiritual in a place with no religious symbols at all?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-10",
+          "contentType": "question",
+          "text": "Have you ever sat in a religious service that wasn't your own and felt something real there?",
+          "vibe": "wonder",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-11",
+          "contentType": "question",
+          "text": "Have you ever asked for forgiveness from something bigger than yourself?",
+          "vibe": "forgiveness",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-practice-12",
+          "contentType": "question",
+          "text": "Have you ever lit a candle, said a blessing, or performed a small ritual for someone who has died?",
+          "vibe": "love",
+          "difficulty": 2
+        }
+      ]
+    },
+    {
+      "key": "institution",
+      "name": "the institution",
+      "items": [
+        {
+          "id": "believer-institution-1",
+          "contentType": "question",
+          "text": "Do you belong to a religious community right now?",
+          "vibe": "belonging",
+          "difficulty": 1
+        },
+        {
+          "id": "believer-institution-2",
+          "contentType": "question",
+          "text": "Have you ever left a religious community while keeping the beliefs that brought you there?",
+          "vibe": "letting_go",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-institution-3",
+          "contentType": "question",
+          "text": "Has a scandal involving religious leaders ever changed how you see faith itself?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-institution-4",
+          "contentType": "question",
+          "text": "Have you ever lost trust in a religious leader without losing your faith?",
+          "vibe": "trust",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-institution-5",
+          "contentType": "question",
+          "text": "Could you belong to a religious community again after leaving one?",
+          "vibe": "growth",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-institution-6",
+          "contentType": "question",
+          "text": "Do you think organized religion does more good in the world than harm?",
+          "vibe": "perspective",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-institution-7",
+          "contentType": "question",
+          "text": "Have you ever found more meaning in a religious community's rituals than in its actual doctrine?",
+          "vibe": "belonging",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-institution-8",
+          "contentType": "question",
+          "text": "Would you raise a child inside a religious community even if you weren't sure you believed what it teaches?",
+          "vibe": "decision",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-institution-9",
+          "contentType": "question",
+          "text": "Have you ever felt like an outsider inside your own religious community?",
+          "vibe": "belonging",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-institution-10",
+          "contentType": "question",
+          "text": "Do you think you could keep your faith if you never set foot in a religious building again?",
+          "vibe": "identity",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-institution-11",
+          "contentType": "question",
+          "text": "Is there a religious institution you respect even though you don't belong to it?",
+          "vibe": "humility",
+          "difficulty": 1
+        },
+        {
+          "id": "believer-institution-12",
+          "contentType": "question",
+          "text": "Have you ever chosen not to affiliate with any religious institution specifically to protect your own faith?",
+          "vibe": "identity",
+          "difficulty": 3
+        }
+      ]
+    },
+    {
+      "key": "goodness",
+      "name": "good without God",
+      "items": [
+        {
+          "id": "believer-goodness-1",
+          "contentType": "question",
+          "text": "Do you think morality needs God to be real?",
+          "vibe": "knowledge",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-goodness-2",
+          "contentType": "question",
+          "text": "Would you behave differently if you knew for certain God existed?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-goodness-3",
+          "contentType": "question",
+          "text": "Would you behave differently if you knew for certain God didn't exist?",
+          "vibe": "honesty",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-goodness-4",
+          "contentType": "question",
+          "text": "Do you think a person's morality says more about them than their beliefs about God?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-5",
+          "contentType": "question",
+          "text": "Have you ever done the right thing mainly because you thought God was watching?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-6",
+          "contentType": "question",
+          "text": "Do you think your conscience is something you were given, rather than something that evolved?",
+          "vibe": "knowledge",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-7",
+          "contentType": "question",
+          "text": "Have you ever held yourself to a moral standard you can't fully explain the origin of?",
+          "vibe": "reflection",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-8",
+          "contentType": "question",
+          "text": "Would you still try to be a good person if you were certain no one, human or divine, was ever watching?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-9",
+          "contentType": "question",
+          "text": "Does suffering in the world make it harder for you to believe what you believe about God?",
+          "vibe": "truth",
+          "difficulty": 3
+        },
+        {
+          "id": "believer-goodness-10",
+          "contentType": "question",
+          "text": "Do you think people are basically good, independent of what they believe about God?",
+          "vibe": "perspective",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-11",
+          "contentType": "question",
+          "text": "Have you ever judged someone's morals based on whether they believed in God?",
+          "vibe": "honesty",
+          "difficulty": 2
+        },
+        {
+          "id": "believer-goodness-12",
+          "contentType": "question",
+          "text": "Do you think a person can find ultimate meaning in their life without believing in God?",
+          "vibe": "purpose",
+          "difficulty": 3
+        }
+      ]
+    }
+  ],
+  "tags": [
+    "beliefs",
+    "gratitude",
+    "meaning",
+    "values"
+  ]
+}
