@@ -1,101 +1,139 @@
-import React from 'react';
-import { useNavigate } from 'react-router-dom';
+import React, { useMemo, useState } from 'react';
 import { useCilantro } from '../context/CilantroContext';
-import { gardens } from '../data/questions';
+import { gardens, questions } from '../data/questions';
+import { getQuestionMeta } from '../data/questionMeta';
+import {
+  topicIndex,
+  yourTopicStats,
+  closeToClosing,
+  filterWall,
+  gardenProgress,
+} from '../utils/wallData';
+import PageShell from './PageShell';
+import Shelf from './wall/Shelf';
+import WallSearch from './wall/WallSearch';
+import ClosingCard from './wall/ClosingCard';
+import GardenTile from './wall/GardenTile';
+import TopicTile from './wall/TopicTile';
+
+// Gardens — the discovery wall.
+//
+// Three shelves, one search field:
+//   1. close to closing — gardens already ≥40% explored and not yet finished
+//   2. the gardens      — every garden as key art
+//   3. explore by topic — the busiest tags in the bank, as a masonry grid
+//
+// All the arithmetic lives in utils/wallData.js (pure, covered by
+// scripts/test-wall-data.mjs); this file only arranges it. Every displayed
+// number is derived from the data — no invented streaks, no claimed stances.
+
+// How far into a garden counts as "close to closing" (fraction, inclusive).
+const CLOSING_THRESHOLD = 0.4;
+
+// The bank carries 775 distinct tags. The wall is a shop window, not the index,
+// so it shows the busiest few.
+const TOPIC_LIMIT = 30;
 
 export default function Gardens() {
-  const navigate = useNavigate();
-  const { getGardenCoverage } = useCilantro();
+  const { getGardenCoverage, answers } = useCilantro();
+  const [query, setQuery] = useState('');
+
+  // The bank never changes at runtime, so the topic index is computed once.
+  const topics = useMemo(
+    () => topicIndex(questions, getQuestionMeta).slice(0, TOPIC_LIMIT),
+    []
+  );
+
+  const stats = useMemo(() => yourTopicStats(answers, getQuestionMeta), [answers]);
+
+  const progressById = useMemo(() => {
+    const map = {};
+    for (const g of gardens) map[g.id] = gardenProgress(g, getGardenCoverage(g.id));
+    return map;
+  }, [getGardenCoverage]);
+
+  const closing = useMemo(
+    () => closeToClosing(gardens, getGardenCoverage, CLOSING_THRESHOLD),
+    [getGardenCoverage]
+  );
+
+  // One query, every shelf.
+  const filtered = useMemo(() => filterWall(query, gardens, topics), [query, topics]);
+  const visibleGardenIds = useMemo(
+    () => new Set(filtered.gardens.map((g) => g.id)),
+    [filtered]
+  );
+  const visibleClosing = closing.filter((c) => visibleGardenIds.has(c.garden.id));
+
+  const resultLabel = filtered.active
+    ? `${filtered.gardens.length} ${filtered.gardens.length === 1 ? 'garden' : 'gardens'}, ` +
+      `${filtered.topics.length} ${filtered.topics.length === 1 ? 'topic' : 'topics'}`
+    : '';
 
   return (
-    <div className="min-h-screen bg-canvas flex flex-col">
-      <header className="pt-8 pb-4 px-6">
-        <div className="max-w-sm mx-auto flex justify-between items-center">
-          <button
-            onClick={() => navigate('/')}
-            className="text-sub hover:text-ink transition-colors text-sm font-rounded font-semibold"
-            aria-label="Go back to home"
-          >
-            ← back
-          </button>
-          <h1 className="text-2xl font-rounded font-semibold tracking-wide text-deep">
-            gardens
-          </h1>
-          <div className="w-12" aria-hidden="true"></div>
-        </div>
-      </header>
+    <PageShell title="gardens" backTo="/" width="wide">
+      <p className="text-center text-sub mb-6 retint">
+        pick a garden, or follow a topic wherever it leads
+      </p>
 
-      <main className="flex-1 px-6 pb-8 overflow-auto">
-        <div className="max-w-sm mx-auto">
-          <p className="text-center text-sub mb-8">
-            pick a topic and explore where you land
-          </p>
+      <WallSearch value={query} onChange={setQuery} resultLabel={resultLabel} />
 
-          <div className="space-y-4">
-            {gardens.map((garden) => {
-              // Rooted gardens count the root as a +1 item at both ends of the
-              // ratio; rootless gardens are just answered/total.
-              const coverage = getGardenCoverage(garden.id);
-              const rooted = Boolean(garden.root);
-              const progress = coverage.answered + (rooted && coverage.rootAnswer ? 1 : 0);
-              const total = coverage.total + (rooted ? 1 : 0);
-              const started = progress > 0;
-              const complete = total > 0 && progress >= total;
-              const progressPercent = total > 0 ? (progress / total) * 100 : 0;
+      {filtered.empty ? (
+        <p className="text-center text-sub retint mt-16 mb-10">
+          nothing here matches “{query.trim()}” — try a different word
+        </p>
+      ) : (
+        <>
+          {/* ── Shelf 1: the tease. Omitted entirely when empty. ── */}
+          {visibleClosing.length > 0 && (
+            <Shelf
+              title="close to closing"
+              note={filtered.active ? null : 'you are already deep in these'}
+            >
+              <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+                {visibleClosing.map((entry, i) => (
+                  <ClosingCard key={entry.garden.id} entry={entry} index={i} />
+                ))}
+              </div>
+            </Shelf>
+          )}
 
-              return (
-                <button
-                  key={garden.id}
-                  onClick={() => navigate(`/gardens/${garden.id}`)}
-                  className="w-full bg-card border-2 border-ink rounded-xl shadow-chunk-sm retint p-6 transition-all text-left hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-chunk-xs"
-                  aria-label={`Explore the ${garden.name} garden`}
-                >
-                  <div className="flex items-center gap-4">
-                    <div
-                      className="w-12 h-12 rounded-xl flex items-center justify-center text-2xl"
-                      style={{ backgroundColor: garden.color + '26' }}
-                      aria-hidden="true"
-                    >
-                      {garden.icon}
-                    </div>
-                    <div className="flex-1">
-                      <h3 className="text-ink font-rounded font-semibold">{garden.name}</h3>
-                      <p className="text-xs text-sub mt-1">{garden.description}</p>
-                    </div>
-                    <span className="text-sub" aria-hidden="true">
-                      <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M9 5l7 7-7 7" />
-                      </svg>
-                    </span>
-                  </div>
+          {/* ── Shelf 2: every garden, as key art. ── */}
+          {filtered.gardens.length > 0 && (
+            <Shelf title="the gardens">
+              <div className="grid gap-4 grid-cols-2 lg:grid-cols-4">
+                {filtered.gardens.map((garden, i) => (
+                  <GardenTile
+                    key={garden.id}
+                    garden={garden}
+                    progress={progressById[garden.id] || gardenProgress(garden, null)}
+                    index={i}
+                  />
+                ))}
+              </div>
+            </Shelf>
+          )}
 
-                  {started && (
-                    <div className="mt-3 flex items-center gap-2">
-                      <div
-                        className="flex-1 h-1 bg-soft rounded-full overflow-hidden retint"
-                        role="progressbar"
-                        aria-valuenow={progress}
-                        aria-valuemin={0}
-                        aria-valuemax={total}
-                        aria-label={`${garden.name} progress`}
-                      >
-                        <div
-                          className="h-full rounded-full transition-all"
-                          style={{ width: `${progressPercent}%`, backgroundColor: garden.color }}
-                        />
-                      </div>
-                      <span className="text-xs text-sub">
-                        {progress}/{total}
-                        {complete && ' ✓'}
-                      </span>
-                    </div>
-                  )}
-                </button>
-              );
-            })}
-          </div>
-        </div>
-      </main>
-    </div>
+          {/* ── Shelf 3: the masonry topic wall. ──
+              CSS multi-column rather than a row-span grid: paired with
+              hash-picked tile heights it gives a real Pinterest stagger with no
+              grid holes, and it degrades to two honest columns at 375px. */}
+          {filtered.topics.length > 0 && (
+            <Shelf
+              title="explore by topic"
+              note={
+                filtered.active ? null : `the ${filtered.topics.length} busiest in the bank`
+              }
+            >
+              <div className="columns-2 sm:columns-3 lg:columns-4 xl:columns-5 gap-3">
+                {filtered.topics.map((topic, i) => (
+                  <TopicTile key={topic.tag} topic={topic} stats={stats[topic.tag]} index={i} />
+                ))}
+              </div>
+            </Shelf>
+          )}
+        </>
+      )}
+    </PageShell>
   );
 }
